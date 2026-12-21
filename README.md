@@ -8,6 +8,8 @@ python3 install.py
 
 打开新的 Codex 对话。第一次安装只需安装总入口，子 Skill 的指令与资产已随包收录。已有安装可使用 `python3 install.py --replace`，安装器会保留旧目录备份。
 
+[查看全部 15 个设计 Skill 的来源和版本](references/sources.md)
+
 ## 调用示例
 
 - `用 $cc-inspiration 的 PC Liquid glass 做一个桌面网页导航和滑块。`

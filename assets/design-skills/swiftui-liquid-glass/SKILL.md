@@ -88,3 +88,7 @@ Button("Confirm") { }
 ## Resources
 - Reference guide: `references/liquid-glass.md`
 - Prefer Apple docs for up-to-date API details, and use web search to consult current Apple Developer documentation in addition to the references above.
+
+## 来源与版本
+
+上游提交 `9eb71b6f0`。收录自 OpenAI Build iOS Apps 插件；Apple 原生 API 的参考文档见 references/liquid-glass.md。 [openai/plugins](https://github.com/openai/plugins/tree/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/build-ios-apps/skills/swiftui-liquid-glass)

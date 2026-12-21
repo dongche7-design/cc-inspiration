@@ -122,3 +122,7 @@ Symptom → cause → fix, with the measurements: [references/browser-quirks.md]
 - `references/patterns.md` — code for each pattern and framework wiring
 - `references/browser-quirks.md` — compatibility, performance, measurements
 - `references/optics.md` — map encoding, filter graph, parameters, writing a filter by hand
+
+## 来源与版本
+
+上游提交 `d5db099ef`。CC 定制了网页导航选中逻辑和滑块的柔和回弹。升级时单独对照本包 cc-default.md 和离线样例。 [gentpan/liquidglass](https://github.com/gentpan/liquidglass/tree/d5db099ef00828496aa2733e4f35542c05a0b1f8/skill/liquid-glass-web)

@@ -16,7 +16,7 @@ description: "CC 的灵感与设计系统入口：分类展示、检索和收藏
 
 - 要找设计 Skill、选风格时，按任务平台与目标推荐匹配项，展示收藏名、适用场景、支持方式和 `$调用名`，由用户选择。要求完整清单时展示全部。实现、研究参考、旧样例按各自元数据说明。
 - 用户指定收藏名、别名或调用名并给出任务时，从上述两个索引匹配 id、name、aliases、skill（忽略大小写、空格及连字符）；直接读取相对于本入口目录的 skill_entry，按其指引生成，不再询问选哪套。
-- “用 SwiftUI liquid-glass 生成”进入 iOS 26+ Apple SwiftUI liquid-glass；“用 gentpan / PC Liquid glass”进入带 CC 默认手感的网页版；“用 Mobbin 设计系统”进入 Mobbin Style。仅说 Liquid Glass 时按目标是桌面网页还是 SwiftUI 判断，缺少目标平台再问。找真实产品参考时仍使用 Mobbin 网站入口。
+- “用 SwiftUI liquid-glass 生成”进入 iOS 26+ Apple SwiftUI liquid-glass；“用 PC Glass / gentpan / PC Liquid glass”进入带 CC 默认手感的网页版；“用 Mobbin 设计系统”进入 Mobbin Style。仅说 Liquid Glass 时按目标是桌面网页还是 SwiftUI 判断，缺少目标平台再问。找真实产品参考时仍使用 Mobbin 网站入口。
 - 新增设计系统时一并提供独立 SKILL.md、登记 skill 和 skill_entry，并在用户级 Skill 目录建立对应调用入口。复用同一份系统资产和指南。
 
 ## 先选择入口

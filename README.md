@@ -1,23 +1,26 @@
 # CC 的灵感
 
-在 Codex 中查找灵感网站，或者直接从总入口调用随包提供的 15 个设计 Skill。下载仓库 ZIP 并解压，或克隆仓库。在仓库根目录运行：
+想找设计参考，或者想用喜欢的风格做个页面，都可以直接跟 Codex 说。
 
-```sh
-python3 install.py
-```
+## 怎么装
 
-打开新的 Codex 对话。第一次安装只需安装总入口，子 Skill 的指令与资产已随包收录。已有安装可使用 `python3 install.py --replace`，安装器会保留旧目录备份。
+把这句话发给 Codex：
+
+> 帮我装一下「CC 的灵感」，仓库是 https://github.com/dongche7-design/cc-inspiration 。
+
+装好后开个新对话，15 个设计 Skill 都可以从「CC 的灵感」里调用。想自己装的话，下载 ZIP 并解压，在仓库目录运行 `python3 install.py`。更新已有安装用 `python3 install.py --replace`，原目录会备份。
+
+## 装好后怎么说
+
+- “用 CC 的灵感里的 PC Glass，帮我做个网页导航。”
+- “用 PC Glass 帮我改一下这个导航。”把现有页面或文件一起给 Codex 就行。
+- “用 SwiftUI liquid-glass 给我的 iPhone 播放器做个工具栏。”
+- “用摩比的风格改一下这个 HTML。”
+- “我想做个记录心情的页面，帮我从 CC 的灵感里挑个合适的风格。”
+
+PC Glass 是 PC Liquid glass 的简称，默认用 CC 调好的 gentpan 手感：点击后导航才切换，拖动时滑块拉长，松手后轻轻回弹。[离线样例](assets/design-skills/liquid-glass-web/assets/pc-liquid-glass.html) · [手感参数](assets/design-skills/liquid-glass-web/references/cc-default.md)
 
 [查看全部 15 个设计 Skill 的来源和版本](references/sources.md)
-
-## 调用示例
-
-- `用 $cc-inspiration 的 PC Liquid glass 做一个桌面网页导航和滑块。`
-- `用 $cc-inspiration 的 SwiftUI liquid-glass 为 iOS 26+ 生成播放器工具栏。`
-- `用 $cc-inspiration 的 Mobbin Style 改这个 HTML。`
-- `用 $cc-inspiration 推荐适合情绪记录的设计 Skill。`
-
-PC Liquid glass 默认使用 CC 确认的 gentpan 参数：导航只在确认后移动；拖动时滑块拉长，释放后柔和回弹。[打开离线样例](assets/design-skills/liquid-glass-web/assets/pc-liquid-glass.html) · [查看参数](assets/design-skills/liquid-glass-web/references/cc-default.md)
 
 ## 设计 Skill
 

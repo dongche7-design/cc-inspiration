@@ -1,0 +1,23 @@
+{
+  "type": "design",
+  "designSystems": [],
+  "primaryDesignSystem": null,
+  "assets": {
+    "Mobbin Style 页面与动效": {
+      "versions": [
+        {
+          "path": "preview.html",
+          "createdAt": "2026-12-04T04:33:30.640Z",
+          "status": "needs-review",
+          "subtitle": "首屏、模块布局、加载与页面转场",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-12-04T04:33:30.641Z",
+  "updatedAt": "2026-12-04T04:33:30.641Z"
+}

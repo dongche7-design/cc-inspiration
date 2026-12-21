@@ -1,0 +1,35 @@
+{
+  "type": "design",
+  "designSystems": [],
+  "primaryDesignSystem": null,
+  "assets": {
+    "Mobbin Style 交互组件预览": {
+      "versions": [
+        {
+          "path": "site/index.html",
+          "createdAt": "2026-12-03T15:37:18.641Z",
+          "status": "needs-review",
+          "viewport": {
+            "width": 1440,
+            "height": 1080
+          }
+        }
+      ]
+    },
+    "Mobbin Style 离线组件审查": {
+      "versions": [
+        {
+          "path": "preview.html",
+          "createdAt": "2026-12-03T15:37:18.704Z",
+          "status": "needs-review",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          }
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-12-03T15:37:18.642Z",
+  "updatedAt": "2026-12-03T15:44:30.689Z"
+}

@@ -1,0 +1,48 @@
+{
+  "type": "design",
+  "designSystems": [],
+  "primaryDesignSystem": null,
+  "assets": {
+    "Mobbin HTML 完整风格参考包": {
+      "versions": [
+        {
+          "path": "preview.html",
+          "createdAt": "2026-12-04T02:19:30.248Z",
+          "status": "needs-review",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        }
+      ]
+    },
+    "Mobbin HTML 单文件骨架": {
+      "versions": [
+        {
+          "path": "starter.single.html",
+          "createdAt": "2026-12-04T02:19:30.314Z",
+          "status": "needs-review",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        }
+      ]
+    },
+    "Mobbin Style 页面与动效": {
+      "versions": [
+        {
+          "path": "motion-preview.html",
+          "createdAt": "2026-12-04T04:33:30.708Z",
+          "status": "needs-review",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          }
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-12-04T02:19:30.251Z",
+  "updatedAt": "2026-12-04T04:33:30.709Z"
+}

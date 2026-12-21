@@ -1,0 +1,57 @@
+{
+  "id": "Toolbar",
+  "label": "底部功能栏",
+  "usage": "将一组编辑操作放在画布边缘，图标下方显示工具名称，用选中态标明当前工具。",
+  "api": "items, onSelect",
+  "kind": "components",
+  "scenario": "需要在多种工具间反复切换时使用，例如裁剪、添加文字和调整滤镜。单个操作用一个按钮即可。",
+  "refs": [
+    "creator"
+  ],
+  "deps": [
+    "Icon"
+  ],
+  "category": "操作",
+  "controls": {},
+  "exportName": "BottomBar",
+  "scope": "编辑工具型，底部展示一组图标和工具名称。",
+  "referenceType": "BottomBar",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "items",
+      "label": "选项",
+      "type": "[图标名, 标签][]"
+    },
+    {
+      "key": "onSelect",
+      "label": "选择回调",
+      "type": "函数"
+    }
+  ],
+  "tokens": [
+    "fill"
+  ],
+  "tokenRefs": [
+    "component.BottomBar.fill",
+    "component.Icon.size",
+    "semantic.color.text.inverse"
+  ],
+  "example": "<BottomBar items={tools} onSelect={setTool} />",
+  "visible": {
+    "icons": [
+      "music",
+      "type",
+      "layers",
+      "sliders-horizontal"
+    ],
+    "media": []
+  },
+  "code": "export function Toolbar({\n  items = [\n    ['music', '音频'],\n    ['type', '文字'],\n    ['layers', '叠加'],\n    ['sliders-horizontal', '滤镜'],\n  ],\n  onSelect,\n}) {\n  let [v, set] = state(0)\n  return (\n    <div className=\"row bar\">\n      {items.map(([name, label], i) => (\n        <button\n          key={i}\n          aria-pressed={i === v}\n          onClick={() => {\n            set(i)\n            onSelect?.(i)\n          }}\n        >\n          <Icon name={name} />\n          {label}\n        </button>\n      ))}\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.BottomBar.fill",
+    "semantic.color.text.inverse"
+  ],
+  "key": "instagram-h5/components/BottomBar"
+}

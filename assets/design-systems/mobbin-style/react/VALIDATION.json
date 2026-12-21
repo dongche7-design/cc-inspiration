@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-04",
+  "tests": {
+    "command": "npm test",
+    "passed": 22,
+    "failed": 0
+  },
+  "build": {
+    "command": "npm run release:local",
+    "typecheck": "passed",
+    "library": "ESM + declarations + CSS",
+    "preview": "Vite production build"
+  },
+  "consumer": {
+    "freshInstall": "passed: npm install local .tgz in isolated temp project",
+    "react": "18.3.1",
+    "serverRendering": "passed",
+    "exports": 33,
+    "localIcons": 32,
+    "motionExports": 15,
+    "declarations": "passed: isolated consumer TSX imports every motion/layout API"
+  },
+  "browser": {
+    "desktopWidths": [
+      768,
+      1024,
+      1440
+    ],
+    "mobile": [
+      375,
+      812
+    ],
+    "horizontalOverflow": false,
+    "checks": [
+      "search no results",
+      "clear restores input focus",
+      "resource category filter",
+      "loading blocks action",
+      "Tabs End key selects last enabled option",
+      "error state and ARIA description",
+      "code expansion",
+      "mobile menu disclosure",
+      "Escape restores toggle focus"
+    ],
+    "mainConsoleErrors": 0,
+    "offlineCardsMounted": 7,
+    "motion_checks": [
+      "HTML 1440 and 375x812 no overflow",
+      "HTML last request wins on detail",
+      "HTTP JSON read succeeds",
+      "slow loading releases content",
+      "mobile menu Escape restores focus",
+      "React PageTransition unmounts outgoing scene",
+      "React reduced motion disables hero animations",
+      "React LoadGate releases after loading=false",
+      "React 375x812 no overflow"
+    ]
+  },
+  "limitations": [
+    "Independent reference implementation, not Mobbin official",
+    "System fonts replace Saans",
+    "Lucide icons replace original site icons",
+    "React 19 peer range declared, React 19 not separately tested",
+    "Backend, routing, accounts and business states are consumer responsibilities"
+  ],
+  "motion": {
+    "source": "https://mobbin.com/homepage",
+    "captured_at": "2026-12-04",
+    "source_derived": [
+      "hero",
+      "reveal",
+      "showcase"
+    ],
+    "extensions": [
+      "load gate",
+      "page transition"
+    ],
+    "coreTests": 10,
+    "reviewCompiler": "32 components / 9 cards, clean; offline motion core staged with module dependency"
+  }
+}

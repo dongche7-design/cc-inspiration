@@ -1,0 +1,40 @@
+{
+  "id": "Story",
+  "label": "全屏故事",
+  "usage": "连续切换单项，图像上叠加身份与操作。",
+  "api": "index, name, onClose",
+  "kind": "templates",
+  "scenario": "连续切换单项，图像上叠加身份与操作。",
+  "refs": [
+    "story"
+  ],
+  "deps": [
+    "Photo",
+    "Actions"
+  ],
+  "category": "首页",
+  "controls": {},
+  "exportName": "Story",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Story />",
+  "visible": {
+    "icons": [
+      "heart",
+      "message-circle",
+      "send",
+      "bookmark"
+    ],
+    "media": [
+      1
+    ]
+  },
+  "code": "export function Story({ index = 1, name = 'Mira', onClose }) {\n  let [i, set] = state(index)\n  return (\n    <div className=\"story\">\n      <button className=\"frame\" aria-label=\"下一条\" onClick={() => set((i + 1) % 9)}>\n        <Photo index={i} ratio=\"9/19\" />\n      </button>\n      <div className=\"float row pad\">\n        <b className=\"grow\">{name}</b>\n        {onClose && <IconButton label=\"关闭\" name=\"x\" onClick={onClose} />}\n      </div>\n      <div className=\"bottom pad\">\n        <Actions />\n      </div>\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Reaction.active"
+  ],
+  "key": "instagram-h5/templates/Story",
+  "thumb": "preview/Story.webp"
+}

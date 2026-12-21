@@ -1,0 +1,67 @@
+{
+  "id": "Icon",
+  "label": "图标图形",
+  "usage": "为文字或输入框提供视觉提示。图形本身不接收点击，也不单独获得焦点。",
+  "api": "name, filled",
+  "kind": "components",
+  "scenario": "先看图形有没有独立动作。搜索框前的放大镜提示可以输入，文字旁的心形可以标识喜欢数量。需要点击时改用图标按钮。",
+  "previewGroup": "icons",
+  "mode": "仅展示",
+  "role": "graphic",
+  "refs": [
+    "feed"
+  ],
+  "deps": [],
+  "category": "图形素材",
+  "controls": {
+    "name": [
+      "图形",
+      [
+        "heart",
+        "search",
+        "clock",
+        "bookmark",
+        "send",
+        "bell"
+      ]
+    ],
+    "filled": [
+      "实心",
+      false
+    ]
+  },
+  "exportName": "Icon",
+  "classification": "graphic",
+  "properties": [
+    {
+      "key": "name",
+      "label": "图标名",
+      "type": "string"
+    },
+    {
+      "key": "filled",
+      "label": "填充",
+      "type": "boolean"
+    }
+  ],
+  "tokens": [
+    "size"
+  ],
+  "tokenRefs": [
+    "component.Icon.size"
+  ],
+  "example": "<Icon name=\"heart\" />",
+  "visible": {
+    "icons": [
+      "heart",
+      "clock",
+      "lock"
+    ],
+    "media": []
+  },
+  "code": "export function Icon({ name = 'heart', filled = false }) {\n  return (\n    <svg\n      data-icon={name}\n      width=\"24\"\n      height=\"24\"\n      viewBox=\"0 0 24 24\"\n      fill={filled ? 'currentColor' : 'none'}\n      stroke=\"currentColor\"\n      strokeWidth=\"1.9\"\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-hidden=\"true\"\n    >\n      {paths[name]?.map(([k, p], i) => React.createElement(k, { ...p, key: i }))}\n    </svg>\n  )\n}",
+  "bindings": [
+    "component.Icon.size"
+  ],
+  "key": "instagram-h5/components/Icon"
+}

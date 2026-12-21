@@ -1,0 +1,140 @@
+{
+  "id": "mobbin-web",
+  "version": "1.1.0",
+  "scope": "归档图标与界面样本的设计观察。迁移建议由 DSC 归纳，取色仅供参考。",
+  "source": "https://mobbin.com/",
+  "navigationTransfer": "从 Web 风格包迁移黑白字标、紧凑菜单和浅色分隔线到移动端。",
+  "tone": "理性、简洁、结构明确",
+  "logo": "黑底白色几何块，斜边和直角构成连续节奏，整体偏宽。",
+  "palette": "近黑与白建立主层级，灰色区分表面。焦点色只承担交互反馈。",
+  "icons": "功能图标以线性几何为主，品牌标志使用厚重实心块。",
+  "nav": "网页风格包示例左放名称，右放导航和主操作。窄屏折叠次要选项是适配建议。",
+  "adapt": "用等距斜切与负形组合新字母。窄屏优先保证返回、身份和一个主要动作。",
+  "avoid": "不沿用 M 的折叠剪影，不把 Web 示例当作 iOS 原生证据。",
+  "style": {
+    "format": "dsc.brand-style/v1",
+    "evidence": [
+      {
+        "id": "home-heading",
+        "url": "https://mobbin.com/",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "region": [
+          352,
+          278,
+          737,
+          240
+        ],
+        "label": "首页 · 标题",
+        "note": "1440px 公开页。近黑文字 #141414；字号 80px、行高 80px、字重 652。字体列表及已加载字体均有 saans。",
+        "collectedOn": "2026-12-16"
+      },
+      {
+        "id": "about-heading",
+        "url": "https://mobbin.com/about",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "region": [
+          198,
+          200,
+          1045,
+          80
+        ],
+        "label": "关于 · 标题",
+        "note": "同宽 Web 样本复核：80px / 80px，字重 652，字体 saans。",
+        "collectedOn": "2026-12-16"
+      },
+      {
+        "id": "pricing-heading",
+        "url": "https://mobbin.com/pricing",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "region": [
+          420,
+          252,
+          599,
+          80
+        ],
+        "label": "定价 · 标题",
+        "note": "同宽 Web 样本复核：80px / 80px，字重 652；正文区域是白色画布。",
+        "collectedOn": "2026-12-16"
+      },
+      {
+        "id": "home-imagery",
+        "url": "https://mobbin.com/",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "region": [
+          695,
+          285,
+          68,
+          68
+        ],
+        "label": "首页 · 标题内的界面缩略图",
+        "note": "首页在标题与内容区搭配界面截图、产品标记，画面颜色由所展示的界面带出。",
+        "collectedOn": "2026-12-16"
+      }
+    ],
+    "rules": [
+      {
+        "id": "neutral-ui",
+        "dimension": "color",
+        "when": "Web 中性工具、目录或内容检索页",
+        "apply": "界面层先使用中性文字和白色画布，把高彩画面留给内容。明确区分主操作、状态和图像内容的色彩。",
+        "limit": "实测值用于定位来源。沿用当前 DSC 的语义 Token，避免将素材色提升为品牌主色。",
+        "method": "cross-page",
+        "refs": [
+          "home-heading",
+          "pricing-heading"
+        ]
+      },
+      {
+        "id": "title-scale",
+        "dimension": "typography",
+        "when": "需要清晰建立首屏主标题和正文层次",
+        "apply": "主标题采用紧凑行高与强层级。根据容器宽度缩放，窄屏先保证断行与可读性。",
+        "limit": "80px / 80px 是 1440px 宽营销页样本。生成页面可用系统字体替代 saans，字体授权另行确认。",
+        "method": "measured",
+        "refs": [
+          "home-heading",
+          "about-heading",
+          "pricing-heading"
+        ],
+        "render": "display-heading"
+      },
+      {
+        "id": "benefit-led-copy",
+        "dimension": "voice",
+        "when": "产品介绍、引导语、工具页空状态",
+        "apply": "先写用户要完成的事情或能得到的结果。操作用短动词；当没有可展示内容时，给出一条可立即执行的建议。",
+        "limit": "空态写法是对新产品的迁移建议；样本为官网标题与公开文案。",
+        "method": "cross-page",
+        "refs": [
+          "home-heading",
+          "about-heading",
+          "pricing-heading"
+        ]
+      },
+      {
+        "id": "ui-imagery",
+        "dimension": "imagery",
+        "when": "新产品展示界面参考或视觉目录",
+        "apply": "用真实或原创界面图讲清内容。统一容器比例、裁切与留白，留住图像主体。",
+        "limit": "来自官网界面缩略图的观察；源图和标识只用作证据，生成物使用有权使用的内容。",
+        "method": "observed",
+        "refs": [
+          "home-imagery"
+        ]
+      }
+    ],
+    "gaps": []
+  }
+}

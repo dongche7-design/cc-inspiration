@@ -1,0 +1,3 @@
+# Third-party notices
+
+Lucide static 1.84.0 icons, ISC license. Selected source SVGs and full license are in assets/icons/. See https://lucide.dev/ and https://github.com/lucide-icons/lucide . No Mobbin proprietary logo, font, photography or illustrations are included. Theme values are reference observations of https://mobbin.com/ captured on 2026-12-03; this independent implementation is not affiliated with Mobbin. React and React DOM are peer dependencies under their respective licenses; they are bundled only in the optional generated offline review page. The lockfile records development dependencies.

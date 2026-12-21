@@ -1,0 +1,51 @@
+{
+  "id": "Tabs",
+  "label": "选项卡",
+  "usage": "同区域并列视图，切换内容并明确当前位置。",
+  "api": "items, active, onSelect",
+  "kind": "components",
+  "scenario": "用户在同一区域切换几种并列视图时使用。只改变结果范围时用筛选标签。",
+  "refs": [
+    "profile",
+    "reels",
+    "stats"
+  ],
+  "deps": [],
+  "category": "导航与切换",
+  "controls": {},
+  "exportName": "Tabs",
+  "scope": "常规选项卡，通过下划线标记当前视图。",
+  "referenceType": "Tabs",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "items",
+      "label": "选项",
+      "type": "string[]"
+    },
+    {
+      "key": "active",
+      "label": "选中索引",
+      "type": "number"
+    },
+    {
+      "key": "onSelect",
+      "label": "选择回调",
+      "type": "函数"
+    }
+  ],
+  "tokens": [],
+  "tokenRefs": [
+    "semantic.size.control"
+  ],
+  "example": "<Tabs items={views} active={index} onSelect={setIndex} />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Tabs({ items = ['作品', '收藏', '提及'], onSelect, chips = false, active }) {\n  let [v, set] = state(0)\n  return (\n    <div className={chips ? 'row chips' : 'row tabs'}>\n      {items.map((t, i) => (\n        <button\n          key={i}\n          aria-pressed={i === (active ?? v)}\n          onClick={() => {\n            set(i)\n            onSelect?.(i)\n          }}\n        >\n          {t}\n        </button>\n      ))}\n    </div>\n  )\n}",
+  "bindings": [
+    "semantic.size.control"
+  ],
+  "key": "instagram-h5/components/Tabs"
+}

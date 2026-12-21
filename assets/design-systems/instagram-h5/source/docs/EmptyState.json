@@ -1,0 +1,47 @@
+{
+  "id": "EmptyState",
+  "label": "线性图标空状态",
+  "usage": "集合暂无记录或数据尚未就绪时使用，保留上层导航，说明产生内容的条件。",
+  "api": "variant, title, description",
+  "kind": "modules",
+  "scenario": "集合暂无记录或数据尚未就绪时使用，保留上层导航，说明产生内容的条件。",
+  "refs": [
+    "empty-data",
+    "empty-history"
+  ],
+  "deps": [],
+  "category": "反馈与操作",
+  "controls": {
+    "variant": [
+      "线性图形",
+      [
+        "insights",
+        "comments"
+      ]
+    ]
+  },
+  "exportName": "EmptyState",
+  "tokens": [
+    "title",
+    "description",
+    "stroke"
+  ],
+  "tokenRefs": [
+    "component.EmptyState.title",
+    "component.EmptyState.description",
+    "component.EmptyState.stroke"
+  ],
+  "example": "<EmptyState />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function EmptyState({ variant = 'insights', title, description }) {\n  const history = variant === 'comments',\n    id = React.useId()\n  return (\n    <section className=\"emptyline\" role=\"status\">\n      <svg\n        viewBox=\"0 0 96 96\"\n        fill=\"none\"\n        stroke={history ? 'url(#' + id + ')' : 'currentColor'}\n        strokeWidth=\"2\"\n        strokeLinejoin=\"round\"\n        aria-hidden=\"true\"\n      >\n        <defs>\n          <linearGradient id={id} x2=\"100%\" y2=\"70%\">\n            <stop stopColor=\"#f5d557\" />\n            <stop offset=\".55\" stopColor=\"#d94a65\" />\n            <stop offset=\"1\" stopColor=\"#8035d5\" />\n          </linearGradient>\n        </defs>\n        <circle cx=\"48\" cy=\"48\" r=\"46\" />\n        {history ? (\n          <>\n            <path d=\"M43.5 31a4.5 4.5 0 0 1 9 0L51 53q-3 3-6 0Z\" />\n            <circle cx=\"48\" cy=\"66\" r=\"4\" />\n          </>\n        ) : (\n          <path d=\"M27 69V49h14V24h14v12h14v33H27m14 0V49m14-13v33\" />\n        )}\n      </svg>\n      <h2>{title || (history ? '暂无评论' : '数据洞察')}</h2>\n      <p>\n        {description ||\n          (history\n            ? '你在对方作品下发表的评论会显示在这里。'\n            : '有可用的数据后，统计结果会显示在这里。')}\n      </p>\n    </section>\n  )\n}",
+  "bindings": [
+    "component.EmptyState.title",
+    "component.EmptyState.description",
+    "component.EmptyState.stroke"
+  ],
+  "key": "instagram-h5/modules/EmptyState",
+  "thumb": "preview/EmptyState.webp"
+}

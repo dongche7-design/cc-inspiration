@@ -1,0 +1,50 @@
+{
+  "id": "Badge",
+  "label": "徽标",
+  "usage": "用短标签指示进行中的状态，保留文字。",
+  "api": "children",
+  "kind": "components",
+  "scenario": "状态会影响用户下一步判断时使用。让用户在不辨别颜色的情况下也能读懂状态。",
+  "refs": [
+    "live"
+  ],
+  "deps": [],
+  "category": "信息展示",
+  "controls": {
+    "children": [
+      "文字",
+      "直播中"
+    ]
+  },
+  "exportName": "Badge",
+  "scope": "文字徽标，说明当前状态。",
+  "referenceType": "Badge",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "children",
+      "label": "内容",
+      "type": "ReactNode"
+    }
+  ],
+  "tokens": [
+    "active"
+  ],
+  "tokenRefs": [
+    "component.Badge.active",
+    "semantic.radius.full",
+    "semantic.font.caption"
+  ],
+  "example": "<Badge>进行中</Badge>",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Badge({ children = '直播中' }) {\n  return <b className=\"badge\">{children}</b>\n}",
+  "bindings": [
+    "component.Badge.active",
+    "semantic.radius.full",
+    "semantic.font.caption"
+  ],
+  "key": "instagram-h5/components/Badge"
+}

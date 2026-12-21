@@ -1,0 +1,74 @@
+{
+  "id": "identity-state",
+  "group": "Identity",
+  "topic": "识别",
+  "title": "分开表达身份与临时状态",
+  "scope": "pattern",
+  "method": "cross-page",
+  "keywords": [
+    "身份",
+    "头像",
+    "在线",
+    "标记",
+    "状态"
+  ],
+  "links": [
+    "Avatar",
+    "Badge",
+    "ProfileHeader",
+    "Profile",
+    "MessageList"
+  ],
+  "refs": [
+    "profile",
+    "dm",
+    "live"
+  ],
+  "force": "recommended",
+  "basis": "个人页有头像和认证标记，消息列表有在线与未读标记，直播展示进行状态。",
+  "when": "对象身份和当前状态同时出现",
+  "rule": "用头像和名称识别对象。在线、未读或进行中等短期状态单独展示。",
+  "except": "认证含义和授予条件需要业务依据，不从图形推断身份。",
+  "verify": "状态消失后对象仍可识别，身份和状态不会相互覆盖。",
+  "evidence": [
+    {
+      "id": "profile",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "profile",
+      "locator": "reviews/instagram-ios/scenes.json#profile",
+      "observation": "身份统计、简介和相关操作置于作品之上。本人页有编辑分享，他人页有关注私信。 账号切换、头像、认证标记、统计项、简介链接、次操作按钮、关注按钮、推荐卡片、故事环、图标标签、媒体单元、空态插图、主操作按钮、底部导航",
+      "sources": [
+        "S",
+        "F"
+      ]
+    },
+    {
+      "id": "dm",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "dm",
+      "locator": "reviews/instagram-ios/scenes.json#dm",
+      "observation": "地图介绍出现后展示消息、请求和分组。账号标题、搜索、便签与消息列表纵向排列。 账号切换、新消息入口、搜索框、头像、头像堆叠、在线标记、未读圆点、便签气泡、筛选标签、消息行、呼叫按钮、引导浮层、主操作按钮、底部导航",
+      "sources": [
+        "S",
+        "F",
+        "B"
+      ]
+    },
+    {
+      "id": "live",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "live",
+      "locator": "reviews/instagram-ios/scenes.json#live",
+      "observation": "黑色背景，顶栏状态和人数，右侧工具，评论与输入在底部。 头像、直播标记、人数标记、更多操作、关闭按钮、图标工具、消息行、文本框、未读圆点",
+      "sources": [
+        "S"
+      ]
+    }
+  ]
+}

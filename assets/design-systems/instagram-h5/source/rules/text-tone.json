@@ -1,0 +1,61 @@
+{
+  "id": "text-tone",
+  "group": "Foundations",
+  "topic": "视觉",
+  "title": "用文字角色控制强调程度",
+  "scope": "pattern",
+  "method": "cross-page",
+  "keywords": [
+    "字号",
+    "字重",
+    "文字",
+    "颜色",
+    "标题",
+    "对比"
+  ],
+  "links": [
+    "Row",
+    "Form",
+    "Button"
+  ],
+  "refs": [
+    "join",
+    "feed"
+  ],
+  "force": "recommended",
+  "basis": "roles.js 记录加入和动态样本的标题、正文与说明笔画。字号及色值为 H5 近似映射。",
+  "when": "浅色背景下需要区分主体与辅助信息",
+  "rule": "主信息用 semantic.color.text.primary，说明与时间用 semantic.color.text.secondary。用字重区分同字号层级。",
+  "except": "反白容器另查 semantic.color.text.inverse，重要状态不可仅靠弱色表达。",
+  "verify": "替换长标题与时间后，能读清主体和辅助信息，变量均解析到当前主题。",
+  "evidence": [
+    {
+      "id": "join",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "join",
+      "locator": "reviews/instagram-ios/scenes.json#join",
+      "observation": "加入主页 → 手机号 → 改用邮箱 → 地址建议 → 验证码。另见生日、姓名与密码。 插图组合、主操作按钮、次操作按钮、地区切换、文本框、清空输入、邮箱建议、验证码格、加载指示、密码显隐、复选框、底部链接",
+      "sources": [
+        "S",
+        "U",
+        "F"
+      ]
+    },
+    {
+      "id": "feed",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "feed",
+      "locator": "reviews/instagram-ios/scenes.json#feed",
+      "observation": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。 顶部导航、头像、故事环、添加角标、未读圆点、关注按钮、更多操作、帖子容器、页码圆点、点赞按钮、操作计数、收藏按钮、音量按钮、底部导航",
+      "sources": [
+        "S",
+        "C",
+        "L"
+      ]
+    }
+  ]
+}

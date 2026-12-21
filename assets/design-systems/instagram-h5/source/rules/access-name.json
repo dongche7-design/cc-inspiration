@@ -1,0 +1,44 @@
+{
+  "id": "access-name",
+  "group": "Foundations",
+  "topic": "可访问性",
+  "title": "为纯图标操作提供可读名称",
+  "scope": "component",
+  "method": "implementation",
+  "keywords": [
+    "无障碍",
+    "键盘",
+    "可访问",
+    "读屏"
+  ],
+  "links": [
+    "IconButton",
+    "Reaction",
+    "Bookmark"
+  ],
+  "refs": [
+    "feed"
+  ],
+  "force": "recommended",
+  "basis": "view.jsx 的 IconButton 使用 button、aria-label 和可选 aria-pressed。",
+  "when": "操作没有可见文字",
+  "rule": "用动作名称标注按钮。切换型按钮同步选中状态。",
+  "except": "一次性操作省略 active，装饰图形不创建独立焦点。",
+  "verify": "用键盘聚焦并触发，检查可访问名称和切换状态。",
+  "evidence": [
+    {
+      "id": "feed",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "feed",
+      "locator": "reviews/instagram-ios/scenes.json#feed",
+      "observation": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。 顶部导航、头像、故事环、添加角标、未读圆点、关注按钮、更多操作、帖子容器、页码圆点、点赞按钮、操作计数、收藏按钮、音量按钮、底部导航",
+      "sources": [
+        "S",
+        "C",
+        "L"
+      ]
+    }
+  ]
+}

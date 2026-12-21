@@ -1,0 +1,68 @@
+{
+  "id": "Profile",
+  "label": "个人主页",
+  "usage": "查看主体、切换内容分类，再打开单个作品。",
+  "api": "title, open",
+  "kind": "templates",
+  "scenario": "查看主体、切换内容分类，再打开单个作品。",
+  "refs": [
+    "profile"
+  ],
+  "deps": [
+    "ProfileHeader",
+    "Stories",
+    "Tabs",
+    "Grid",
+    "Story",
+    "NavBar"
+  ],
+  "category": "个人主页",
+  "controls": {},
+  "exportName": "Profile",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Profile />",
+  "visible": {
+    "icons": [
+      "plus",
+      "menu",
+      "house",
+      "clapperboard",
+      "send",
+      "search",
+      "circle-user-round"
+    ],
+    "media": [
+      1,
+      3,
+      4,
+      2,
+      6,
+      5,
+      8,
+      7,
+      0
+    ]
+  },
+  "code": "export function Profile({ open, title = 'mira.rossi' }) {\n  const [v, set] = state(0)\n  return (\n    <>\n      <div className=\"row pad\">\n        <b className=\"grow\">{title}</b>\n        <Icon name=\"plus\" />\n        <Icon name=\"menu\" />\n      </div>\n      <ProfileHeader onMessage={() => open?.(2)} />\n      <Stories />\n      <Tabs items={['作品', '短视频', '提及']} onSelect={set} />\n      <Gallery start={v * 3} />\n    </>\n  )\n}",
+  "bindings": [
+    "component.Button.primary.fill",
+    "component.Button.accent.fill",
+    "component.Button.secondary.fill",
+    "component.Button.height",
+    "component.Button.radius",
+    "component.Button.compactRadius",
+    "semantic.color.text.inverse",
+    "semantic.weight.strong",
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Avatar.radius",
+    "semantic.font.subtitle",
+    "semantic.font.caption",
+    "component.Reaction.active",
+    "semantic.size.control",
+    "semantic.radius.full"
+  ],
+  "key": "instagram-h5/templates/Profile",
+  "thumb": "preview/Profile.webp"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "MusicCard",
+  "label": "黑胶音乐卡",
+  "usage": "在阅读和对话中试听短音频，封套控制播放，转发独立响应。转速和声音为 H5 示例。",
+  "api": "audioSrc, cover, title, subtitle, onShare",
+  "kind": "modules",
+  "scenario": "在阅读和对话中试听短音频，封套控制播放，转发独立响应。转速和声音为 H5 示例。",
+  "refs": [
+    "vinyl"
+  ],
+  "deps": [
+    "Photo",
+    "IconButton"
+  ],
+  "category": "内容浏览",
+  "controls": {
+    "title": [
+      "标题",
+      "林间回声"
+    ],
+    "subtitle": [
+      "辅助信息",
+      "午后练习"
+    ]
+  },
+  "exportName": "MusicCard",
+  "tokens": [
+    "radius",
+    "caption",
+    "action"
+  ],
+  "tokenRefs": [
+    "component.MusicCard.radius",
+    "component.MusicCard.caption",
+    "component.MusicCard.action"
+  ],
+  "example": "<MusicCard />",
+  "visible": {
+    "icons": [
+      "send"
+    ],
+    "media": [
+      0
+    ]
+  },
+  "code": "export function MusicCard({ audioSrc, cover, title = '林间回声', subtitle = '午后练习', onShare }) {\n  const media = React.useRef(null)\n  const [playing, set] = state(false),\n    [status, notice] = state('')\n  // A short original melody for the offline specimen. No recording from the reference.\n  const sample = React.useMemo(() => {\n    if (audioSrc) return audioSrc\n    const rate = 16000,\n      notes = [\n        293.66, 440, 493.88, 587.33, 493.88, 440, 369.99, 329.63, 293.66, 440, 493.88, 659.25, 587.33,\n        493.88, 440, 293.66,\n      ]\n    const n = (rate * notes.length) / 2,\n      bytes = new Uint8Array(44 + n * 2),\n      v = new DataView(bytes.buffer)\n    for (const [i, s] of [\n      [0, 'RIFF'],\n      [8, 'WAVEfmt '],\n      [36, 'data'],\n    ])\n      bytes.set(new TextEncoder().encode(s), i)\n    for (const [i, x] of [\n      [4, 36 + 2 * n],\n      [16, 16],\n      [24, rate],\n      [28, rate * 2],\n      [40, n * 2],\n    ])\n      v.setUint32(i, x, true)\n    for (const [i, x] of [\n      [20, 1],\n      [22, 1],\n      [32, 2],\n      [34, 16],\n    ])\n      v.setUint16(i, x, true)\n    for (let i = 0; i < n; i++) {\n      const t = (i / rate) % 0.5,\n        f = notes[Math.floor((i * 2) / rate)],\n        a = 2 * Math.PI * f * t\n      v.setInt16(\n        44 + i * 2,\n        5200 * Math.sin(Math.PI * t * 2) * Math.exp(-4 * t) * (Math.sin(a) + 0.22 * Math.sin(2 * a)),\n        true,\n      )\n    }\n    let raw = ''\n    for (let i = 0; i < bytes.length; i += 8192)\n      raw += String.fromCharCode(...bytes.subarray(i, i + 8192))\n    return 'data:audio/wav;base64,' + btoa(raw)\n  }, [audioSrc])\n  const image = <Photo src={cover} index={0} alt=\"\" />\n  return (\n    <div className=\"music\">\n      <audio\n        ref={media}\n        src={sample}\n        onPlaying={() => set(true)}\n        onPause={() => set(false)}\n        onEnded={() => set(false)}\n      />\n      <button\n        className=\"album\"\n        aria-label={(playing ? '暂停' : '播放') + ' · ' + title}\n        aria-pressed={playing}\n        onClick={() => {\n          notice('')\n          const a = media.current\n          if (!a.paused) a.pause()\n          else a.play().catch(() => notice('无法播放，请检查音频'))\n        }}\n      >\n        <span className=\"disc\">{image}</span>\n        <span className=\"sleeve\">\n          {image}\n          <span className=\"album-text\">\n            <strong>{title}</strong>\n            <span>{subtitle}</span>\n          </span>\n          <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\">\n            <path d={playing ? 'M5 4h5v16H5zm9 0h5v16h-5z' : 'M6 3l15 9-15 9z'} />\n          </svg>\n        </span>\n      </button>\n      <IconButton\n        name=\"send\"\n        label=\"转发音频\"\n        onClick={() =>\n          onShare ? onShare({ title, audioSrc }) : notice('转发预览 · ' + title + '，未发送')\n        }\n      />\n      {status && <small role=\"status\">{status}</small>}\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.MusicCard.radius",
+    "component.MusicCard.caption",
+    "component.MusicCard.action"
+  ],
+  "key": "instagram-h5/modules/MusicCard",
+  "thumb": "preview/MusicCard.webp"
+}

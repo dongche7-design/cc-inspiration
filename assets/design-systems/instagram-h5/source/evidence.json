@@ -1,0 +1,1720 @@
+{
+  "proofs": {
+    "vinyl": {
+      "product": "instagram-h5",
+      "platform": "H5",
+      "version": "0.5.1",
+      "page": "vinyl",
+      "locator": "docs/MusicCard.json",
+      "observation": "用户图 2。私信中的唱片与方形封面叠放，暂停控件、两行文字与独立转发。播放速度未测。 封面、暂停、转发",
+      "sources": [
+        "ATT2",
+        "P",
+        "E",
+        "V"
+      ],
+      "sourceKind": "user-attachment",
+      "sourceVersion": null,
+      "sourceKey": "vinyl",
+      "sourceDigest": "d8264c5434e48872ebc1ce8a22b95ef3a2aa500c129d414d0533a5f5b28d2823"
+    },
+    "empty-data": {
+      "product": "instagram-h5",
+      "platform": "H5",
+      "version": "0.5.1",
+      "page": "empty-data",
+      "locator": "docs/EmptyState.json",
+      "observation": "用户图 3。黑色圆框柱形图下接标题与双行说明，保留面板上方的操作。 线性图标、标题、辅助文案",
+      "sources": [
+        "ATT3"
+      ],
+      "sourceKind": "user-attachment",
+      "sourceVersion": null,
+      "sourceKey": "insights-empty",
+      "sourceDigest": "21295e30c75a256b04199770e480c6d1c5d4b17cbad121579bc1395d0bfb4d28"
+    },
+    "empty-history": {
+      "product": "instagram-h5",
+      "platform": "H5",
+      "version": "0.5.1",
+      "page": "empty-history",
+      "locator": "docs/EmptyState.json",
+      "observation": "用户图 4。保留分页，渐变线条圆框内为感叹号，下方说明产生记录的条件。 线性图标、标题、辅助文案",
+      "sources": [
+        "ATT4"
+      ],
+      "sourceKind": "user-attachment",
+      "sourceVersion": null,
+      "sourceKey": "comments-empty",
+      "sourceDigest": "3af0d58802f7eb7b32437d40cc3b8e828a70bd353d7d521d0b5a2d30f8ae9642"
+    },
+    "join": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "join",
+      "locator": "reviews/instagram-ios/scenes.json#join",
+      "observation": "加入主页 → 手机号 → 改用邮箱 → 地址建议 → 验证码。另见生日、姓名与密码。 插图组合、主操作按钮、次操作按钮、地区切换、文本框、清空输入、邮箱建议、验证码格、加载指示、密码显隐、复选框、底部链接",
+      "sources": [
+        "S",
+        "U",
+        "F"
+      ]
+    },
+    "feed": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "feed",
+      "locator": "reviews/instagram-ios/scenes.json#feed",
+      "observation": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。 顶部导航、头像、故事环、添加角标、未读圆点、关注按钮、更多操作、帖子容器、页码圆点、点赞按钮、操作计数、收藏按钮、音量按钮、底部导航",
+      "sources": [
+        "S",
+        "C",
+        "L"
+      ]
+    },
+    "story": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "story",
+      "locator": "reviews/instagram-ios/scenes.json#story",
+      "observation": "故事媒体上叠问题贴纸，底部有查看、精选、提及、发送等操作。 进度条、头像、关闭按钮、问题贴纸、文本框、故事回复气泡、底部工具栏、贴纸预览",
+      "sources": [
+        "S",
+        "B"
+      ]
+    },
+    "creator": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "creator",
+      "locator": "reviews/instagram-ios/scenes.json#creator",
+      "observation": "深色画布下方排列音频、文字、叠加、滤镜、编辑工具。 关闭按钮、音频标签、媒体容器、图标工具、项目缩略图、下一步按钮",
+      "sources": [
+        "S"
+      ]
+    },
+    "live": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "live",
+      "locator": "reviews/instagram-ios/scenes.json#live",
+      "observation": "黑色背景，顶栏状态和人数，右侧工具，评论与输入在底部。 头像、直播标记、人数标记、更多操作、关闭按钮、图标工具、消息行、文本框、未读圆点",
+      "sources": [
+        "S"
+      ]
+    },
+    "comment": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "comment",
+      "locator": "reviews/instagram-ios/scenes.json#comment",
+      "observation": "评论入口 → 遮罩上半高弹层 → 展开 → 输入与发送。另见长按菜单。 底部面板、拖动柄、遮罩、头像、时间戳、点赞按钮、操作计数、回复链接、表情快捷项、文本框、发送按钮、弹出菜单",
+      "sources": [
+        "D",
+        "F"
+      ]
+    },
+    "reels": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "reels",
+      "locator": "reviews/instagram-ios/scenes.json#reels",
+      "observation": "首页进入全屏短视频，顶部切换 Reels 与好友，右侧动作带计数，下方署名、音频和底栏。 分段标题、头像堆叠、点赞按钮、操作计数、更多操作、关注按钮、文案折叠、音频封面、底部导航、底部面板",
+      "sources": [
+        "S",
+        "F"
+      ]
+    },
+    "dm": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "dm",
+      "locator": "reviews/instagram-ios/scenes.json#dm",
+      "observation": "地图介绍出现后展示消息、请求和分组。账号标题、搜索、便签与消息列表纵向排列。 账号切换、新消息入口、搜索框、头像、头像堆叠、在线标记、未读圆点、便签气泡、筛选标签、消息行、呼叫按钮、引导浮层、主操作按钮、底部导航",
+      "sources": [
+        "S",
+        "F",
+        "B"
+      ]
+    },
+    "reaction": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "reaction",
+      "locator": "reviews/instagram-ios/scenes.json#reaction",
+      "observation": "取景内容、作者信息与底部缩略图上方可见穿过画面的爱心。触发条件未确认。 关闭按钮、媒体容器、更多操作、项目缩略图、爱心粒子",
+      "sources": [
+        "H",
+        "F"
+      ]
+    },
+    "rating": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "rating",
+      "locator": "reviews/instagram-ios/scenes.json#rating",
+      "observation": "通话结束后展示好和不好，AI 回复下方也有正负反馈。 评价按钮、关闭按钮、语音按钮、文本框",
+      "sources": [
+        "R"
+      ]
+    },
+    "search": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "search",
+      "locator": "reviews/instagram-ios/scenes.json#search",
+      "observation": "首页 → 探索，搜索框和兴趣标签位于三列媒体网格之上。搜索时出现历史、加载和建议。 搜索框、清空输入、取消链接、筛选标签、添加角标、媒体单元、操作计数、骨架占位、搜索建议行、底部导航",
+      "sources": [
+        "F",
+        "C"
+      ]
+    },
+    "profile": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "profile",
+      "locator": "reviews/instagram-ios/scenes.json#profile",
+      "observation": "身份统计、简介和相关操作置于作品之上。本人页有编辑分享，他人页有关注私信。 账号切换、头像、认证标记、统计项、简介链接、次操作按钮、关注按钮、推荐卡片、故事环、图标标签、媒体单元、空态插图、主操作按钮、底部导航",
+      "sources": [
+        "S",
+        "F"
+      ]
+    },
+    "stats": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "stats",
+      "locator": "reviews/instagram-ios/scenes.json#stats",
+      "observation": "洞察页面有互动统计、受众标签和关注者占比。引导面板说明三类收益。 顶部导航、项目缩略图、统计项、图标标签、百分比条、信息按钮、底部面板、拖动柄、主操作按钮",
+      "sources": [
+        "S",
+        "B"
+      ]
+    },
+    "settings": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "settings",
+      "locator": "reviews/instagram-ios/scenes.json#settings",
+      "observation": "个人资料进入设置，搜索框后按账户、使用方式、隐私与权限分区。 顶部导航、搜索框、分区标题、设置行、尾部状态、分隔线",
+      "sources": [
+        "F"
+      ]
+    },
+    "login": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "login",
+      "locator": "reviews/instagram-ios/scenes.json#login",
+      "observation": "账号列表与表单两种路径。表单含密码显隐、登录、找回密码与创建账号。 头像、账号行、文本框、密码显隐、主操作按钮、次操作按钮、描边按钮、底部链接、更多操作",
+      "sources": [
+        "F"
+      ]
+    },
+    "widget": {
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "widget",
+      "locator": "reviews/instagram-ios/scenes.json#widget",
+      "observation": "两屏分别展示内容摘要与快捷入口。独立于应用内底栏。 头像、故事环、项目缩略图、搜索框、图标工具",
+      "sources": [
+        "F"
+      ]
+    }
+  },
+  "coverage": {
+    "verified": [
+      "vinyl",
+      "empty-data",
+      "empty-history",
+      "join",
+      "feed",
+      "story",
+      "creator",
+      "live",
+      "comment",
+      "reels",
+      "dm",
+      "reaction",
+      "rating",
+      "search",
+      "profile",
+      "stats",
+      "settings",
+      "login",
+      "widget"
+    ],
+    "complete": false,
+    "missing": [
+      "未逐屏查验原版全库"
+    ]
+  },
+  "assetRefs": {
+    "Button": [
+      "join",
+      "profile"
+    ],
+    "Icon": [
+      "feed"
+    ],
+    "IconButton": [
+      "feed"
+    ],
+    "Photo": [
+      "search",
+      "profile"
+    ],
+    "Avatar": [
+      "profile",
+      "feed"
+    ],
+    "Badge": [
+      "live"
+    ],
+    "Stat": [
+      "stats",
+      "profile"
+    ],
+    "Chart": [
+      "stats"
+    ],
+    "Reaction": [
+      "feed"
+    ],
+    "Bookmark": [
+      "feed"
+    ],
+    "Search": [
+      "search",
+      "dm",
+      "settings"
+    ],
+    "Input": [
+      "join",
+      "login"
+    ],
+    "Code": [
+      "join"
+    ],
+    "Tabs": [
+      "profile",
+      "reels",
+      "stats"
+    ],
+    "Topics": [
+      "search"
+    ],
+    "Dots": [
+      "feed"
+    ],
+    "Row": [
+      "dm",
+      "comment",
+      "feed"
+    ],
+    "Sheet": [
+      "comment",
+      "stats"
+    ],
+    "NavBar": [
+      "feed",
+      "reels",
+      "search",
+      "profile",
+      "dm"
+    ],
+    "Toolbar": [
+      "creator"
+    ],
+    "MusicCard": [
+      "vinyl"
+    ],
+    "EmptyState": [
+      "empty-data",
+      "empty-history"
+    ],
+    "Post": [
+      "feed"
+    ],
+    "Stories": [
+      "feed",
+      "profile",
+      "dm"
+    ],
+    "Carousel": [
+      "feed"
+    ],
+    "Actions": [
+      "feed"
+    ],
+    "Grid": [
+      "search",
+      "profile"
+    ],
+    "ProfileHeader": [
+      "profile"
+    ],
+    "Composer": [
+      "comment",
+      "live"
+    ],
+    "Comments": [
+      "comment"
+    ],
+    "MessageList": [
+      "dm"
+    ],
+    "Rail": [
+      "reels"
+    ],
+    "Form": [
+      "join",
+      "login"
+    ],
+    "MusicMessage": [
+      "vinyl",
+      "dm"
+    ],
+    "CommentHistory": [
+      "empty-history"
+    ],
+    "Feed": [
+      "feed"
+    ],
+    "Profile": [
+      "profile"
+    ],
+    "Explore": [
+      "search"
+    ],
+    "Reels": [
+      "reels"
+    ],
+    "Inbox": [
+      "dm"
+    ],
+    "Discussion": [
+      "comment",
+      "feed"
+    ],
+    "Story": [
+      "story"
+    ],
+    "Editor": [
+      "creator"
+    ],
+    "Signup": [
+      "join"
+    ],
+    "Insights": [
+      "stats"
+    ],
+    "StreamLayout": [
+      "feed",
+      "comment"
+    ],
+    "GalleryLayout": [
+      "search",
+      "profile"
+    ],
+    "DirectoryLayout": [
+      "dm",
+      "feed"
+    ],
+    "SummaryLayout": [
+      "stats"
+    ]
+  },
+  "ruleRefs": {
+    "0": [
+      "vinyl"
+    ],
+    "1": [
+      "empty-data",
+      "empty-history"
+    ],
+    "2": [
+      "feed",
+      "search",
+      "profile"
+    ],
+    "3": [
+      "feed",
+      "reels"
+    ],
+    "4": [
+      "search",
+      "dm",
+      "settings"
+    ],
+    "5": [
+      "comment",
+      "join"
+    ],
+    "6": [
+      "profile",
+      "stats"
+    ],
+    "7": [
+      "creator",
+      "reels",
+      "story"
+    ],
+    "8": [
+      "join",
+      "feed"
+    ],
+    "9": [
+      "feed",
+      "comment"
+    ],
+    "10": [
+      "feed"
+    ],
+    "11": [
+      "feed"
+    ],
+    "12": [
+      "profile",
+      "dm",
+      "live"
+    ],
+    "13": [
+      "feed"
+    ],
+    "14": [
+      "feed"
+    ],
+    "15": [
+      "search",
+      "reels",
+      "dm"
+    ],
+    "16": [
+      "search",
+      "feed"
+    ],
+    "17": [
+      "search",
+      "feed",
+      "dm"
+    ],
+    "18": [
+      "comment"
+    ]
+  },
+  "implementation": {
+    "Button": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Button"
+    },
+    "Icon": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Icon"
+    },
+    "IconButton": {
+      "source": "0.5.1",
+      "test": "index.html?asset=IconButton"
+    },
+    "Photo": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Photo"
+    },
+    "Avatar": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Avatar"
+    },
+    "Badge": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Badge"
+    },
+    "Stat": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Stat"
+    },
+    "Chart": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Chart"
+    },
+    "Reaction": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Reaction"
+    },
+    "Bookmark": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Bookmark"
+    },
+    "Search": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Search"
+    },
+    "Input": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Input"
+    },
+    "Code": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Code"
+    },
+    "Tabs": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Tabs"
+    },
+    "Topics": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Topics"
+    },
+    "Dots": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Dots"
+    },
+    "Row": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Row"
+    },
+    "Sheet": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Sheet"
+    },
+    "NavBar": {
+      "source": "0.5.1",
+      "test": "index.html?asset=NavBar"
+    },
+    "Toolbar": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Toolbar"
+    },
+    "MusicCard": {
+      "source": "0.5.1",
+      "test": "index.html?asset=MusicCard"
+    },
+    "EmptyState": {
+      "source": "0.5.1",
+      "test": "index.html?asset=EmptyState"
+    },
+    "Post": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Post"
+    },
+    "Stories": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Stories"
+    },
+    "Carousel": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Carousel"
+    },
+    "Actions": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Actions"
+    },
+    "Grid": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Grid"
+    },
+    "ProfileHeader": {
+      "source": "0.5.1",
+      "test": "index.html?asset=ProfileHeader"
+    },
+    "Composer": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Composer"
+    },
+    "Comments": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Comments"
+    },
+    "MessageList": {
+      "source": "0.5.1",
+      "test": "index.html?asset=MessageList"
+    },
+    "Rail": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Rail"
+    },
+    "Form": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Form"
+    },
+    "MusicMessage": {
+      "source": "0.5.1",
+      "test": "index.html?asset=MusicMessage"
+    },
+    "CommentHistory": {
+      "source": "0.5.1",
+      "test": "index.html?asset=CommentHistory"
+    },
+    "Feed": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Feed"
+    },
+    "Profile": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Profile"
+    },
+    "Explore": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Explore"
+    },
+    "Reels": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Reels"
+    },
+    "Inbox": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Inbox"
+    },
+    "Discussion": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Discussion"
+    },
+    "Story": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Story"
+    },
+    "Editor": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Editor"
+    },
+    "Signup": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Signup"
+    },
+    "Insights": {
+      "source": "0.5.1",
+      "test": "index.html?asset=Insights"
+    },
+    "StreamLayout": {
+      "source": "0.5.1",
+      "test": "index.html?asset=StreamLayout"
+    },
+    "GalleryLayout": {
+      "source": "0.5.1",
+      "test": "index.html?asset=GalleryLayout"
+    },
+    "DirectoryLayout": {
+      "source": "0.5.1",
+      "test": "index.html?asset=DirectoryLayout"
+    },
+    "SummaryLayout": {
+      "source": "0.5.1",
+      "test": "index.html?asset=SummaryLayout"
+    }
+  },
+  "sources": {
+    "S": {
+      "id": "S",
+      "label": "屏幕 · 精选与全部",
+      "url": "https://mobbin.com/apps/instagram-ios-3aa6c4a6-7200-43f0-81c2-397c22fa1596/c859e2b7-3ce2-470f-abf8-3554c03d0f7f/screens",
+      "note": "精选首两行，另核对全部屏幕的注册入口。"
+    },
+    "U": {
+      "id": "U",
+      "label": "用户界面元素",
+      "url": "https://mobbin.com/apps/instagram-ios-3aa6c4a6-7200-43f0-81c2-397c22fa1596/c859e2b7-3ce2-470f-abf8-3554c03d0f7f/ui-elements",
+      "note": "默认列表的输入、验证码和密码状态。分类菜单本身不证明产品采用。"
+    },
+    "B": {
+      "id": "B",
+      "label": "元素 · 底部面板",
+      "url": "https://mobbin.com/apps/instagram-ios-3aa6c4a6-7200-43f0-81c2-397c22fa1596/c859e2b7-3ce2-470f-abf8-3554c03d0f7f/ui-elements?filter=screenElements.Bottom+Sheet",
+      "note": "精选编辑、地图介绍、数据洞察介绍，布局并不相同。"
+    },
+    "C": {
+      "id": "C",
+      "label": "元素 · 轮播",
+      "url": "https://mobbin.com/apps/instagram-ios-3aa6c4a6-7200-43f0-81c2-397c22fa1596/c859e2b7-3ce2-470f-abf8-3554c03d0f7f/ui-elements?filter=screenElements.Carousel",
+      "note": "首页故事行、发现卡片、收藏浏览。"
+    },
+    "R": {
+      "id": "R",
+      "label": "元素 · 评价控件",
+      "url": "https://mobbin.com/apps/instagram-ios-3aa6c4a6-7200-43f0-81c2-397c22fa1596/c859e2b7-3ce2-470f-abf8-3554c03d0f7f/ui-elements?filter=screenElements.Rating+Control",
+      "note": "AI 回复反馈与通话结束后的评价。"
+    },
+    "F": {
+      "id": "F",
+      "label": "流程 · 左栏",
+      "url": "https://mobbin.com/apps/instagram-ios-3aa6c4a6-7200-43f0-81c2-397c22fa1596/c859e2b7-3ce2-470f-abf8-3554c03d0f7f/flows",
+      "note": "9 个一级入口均查看，未穷尽各子流程。"
+    },
+    "L": {
+      "id": "L",
+      "label": "点赞帖子 · 2 屏",
+      "url": "https://mobbin.com/flows/e98e9a65-28ea-459d-ad6c-4574ede61797?tab=prototype",
+      "note": "原型中点击空心心形，变为红色实心，2,748 → 2,749。"
+    },
+    "D": {
+      "id": "D",
+      "label": "评论帖子 · 7 屏",
+      "url": "https://mobbin.com/flows/0c257641-b25d-4cf5-944d-421e74b7a9b6?tab=prototype",
+      "note": "查看横向序列两端，帖子、半屏、展开、表情、文字、提交后列表与输入恢复。"
+    },
+    "H": {
+      "id": "H",
+      "label": "即时拍摄 · 爱心氛围",
+      "url": "https://mobbin.com/screens/96ae77dd-5bc2-46d7-8cba-b558d32dea21?section=key_screens",
+      "note": "393 × 852 预览。多次观察到爱心从底部向上穿过媒体和顶栏。"
+    },
+    "ATT2": {
+      "id": "ATT2",
+      "label": "用户截图 2",
+      "local": "vinyl",
+      "url": "/api/original?id=instagram-ios&key=vinyl",
+      "note": "用户提供的单屏样本，未核实对应版本。"
+    },
+    "ATT3": {
+      "id": "ATT3",
+      "label": "用户截图 3",
+      "local": "insights-empty",
+      "url": "/api/original?id=instagram-ios&key=insights-empty",
+      "note": "用户提供的单屏样本，未核实对应版本。"
+    },
+    "ATT4": {
+      "id": "ATT4",
+      "label": "用户截图 4",
+      "local": "comments-empty",
+      "url": "/api/original?id=instagram-ios&key=comments-empty",
+      "note": "用户提供的单屏样本，未核实对应版本。"
+    },
+    "P": {
+      "id": "P",
+      "label": "注册 · 手机号",
+      "url": "https://mobbin.com/screens/d23f7d90-3f7e-4896-822c-2813f6d266a9",
+      "note": "393 × 852 预览。以屏幕横向边界为基准进行相对测量，非设计稿精确数值。"
+    },
+    "E": {
+      "id": "E",
+      "label": "注册 · 邮箱",
+      "url": "https://mobbin.com/screens/695487fa-4fd7-4156-a22f-f5de0a37d173",
+      "note": "393 × 852 预览。以屏幕横向边界为基准进行相对测量，非设计稿精确数值。"
+    },
+    "V": {
+      "id": "V",
+      "label": "注册 · 验证中",
+      "url": "https://mobbin.com/screens/d473cdd0-f66b-4f7b-aa40-a30e20677f7b",
+      "note": "393 × 852 预览。以屏幕横向边界为基准进行相对测量，非设计稿精确数值。"
+    }
+  },
+  "scenes": [
+    {
+      "id": "vinyl",
+      "group": "私信",
+      "label": "黑胶音乐卡",
+      "refs": [
+        "ATT2",
+        "P",
+        "E",
+        "V"
+      ],
+      "detail": "用户图 2。私信中的唱片与方形封面叠放，暂停控件、两行文字与独立转发。播放速度未测。",
+      "components": [
+        "封面",
+        "暂停",
+        "转发"
+      ],
+      "modules": [
+        "音乐播放卡"
+      ],
+      "icons": [
+        "send"
+      ]
+    },
+    {
+      "id": "empty-data",
+      "group": "首页",
+      "label": "统计空面板",
+      "refs": [
+        "ATT3"
+      ],
+      "detail": "用户图 3。黑色圆框柱形图下接标题与双行说明，保留面板上方的操作。",
+      "components": [
+        "线性图标",
+        "标题",
+        "辅助文案"
+      ],
+      "modules": [
+        "局部空状态"
+      ],
+      "icons": []
+    },
+    {
+      "id": "empty-history",
+      "group": "个人资料",
+      "label": "评论记录空态",
+      "refs": [
+        "ATT4"
+      ],
+      "detail": "用户图 4。保留分页，渐变线条圆框内为感叹号，下方说明产生记录的条件。",
+      "components": [
+        "线性图标",
+        "标题",
+        "辅助文案"
+      ],
+      "modules": [
+        "局部空状态"
+      ],
+      "icons": []
+    },
+    {
+      "id": "join",
+      "group": "新手引导",
+      "label": "加入与注册",
+      "refs": [
+        "S",
+        "U",
+        "F"
+      ],
+      "detail": "加入主页 → 手机号 → 改用邮箱 → 地址建议 → 验证码。另见生日、姓名与密码。",
+      "components": [
+        "插图组合",
+        "主操作按钮",
+        "次操作按钮",
+        "地区切换",
+        "文本框",
+        "清空输入",
+        "邮箱建议",
+        "验证码格",
+        "加载指示",
+        "密码显隐",
+        "复选框",
+        "底部链接"
+      ],
+      "modules": [
+        "注册表单",
+        "验证码输入"
+      ],
+      "icons": [
+        "arrow-left",
+        "x",
+        "eye-off",
+        "check"
+      ]
+    },
+    {
+      "id": "feed",
+      "group": "首页",
+      "label": "动态首页",
+      "refs": [
+        "S",
+        "C",
+        "L"
+      ],
+      "detail": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。",
+      "components": [
+        "顶部导航",
+        "头像",
+        "故事环",
+        "添加角标",
+        "未读圆点",
+        "关注按钮",
+        "更多操作",
+        "帖子容器",
+        "页码圆点",
+        "点赞按钮",
+        "操作计数",
+        "收藏按钮",
+        "音量按钮",
+        "底部导航"
+      ],
+      "modules": [
+        "故事行",
+        "帖子头部",
+        "帖子操作栏",
+        "主导航"
+      ],
+      "icons": [
+        "plus",
+        "heart",
+        "plus-circle",
+        "ellipsis",
+        "volume-x",
+        "message-circle",
+        "repeat-2",
+        "send",
+        "bookmark",
+        "house",
+        "clapperboard",
+        "search",
+        "circle-user-round"
+      ]
+    },
+    {
+      "id": "story",
+      "group": "首页",
+      "label": "故事互动",
+      "refs": [
+        "S",
+        "B"
+      ],
+      "detail": "故事媒体上叠问题贴纸，底部有查看、精选、提及、发送等操作。",
+      "components": [
+        "进度条",
+        "头像",
+        "关闭按钮",
+        "问题贴纸",
+        "文本框",
+        "故事回复气泡",
+        "底部工具栏",
+        "贴纸预览"
+      ],
+      "modules": [
+        "故事查看器",
+        "故事工具栏"
+      ],
+      "icons": [
+        "x",
+        "at-sign",
+        "send",
+        "ellipsis",
+        "heart"
+      ]
+    },
+    {
+      "id": "creator",
+      "group": "首页",
+      "label": "发布编辑",
+      "refs": [
+        "S"
+      ],
+      "detail": "深色画布下方排列音频、文字、叠加、滤镜、编辑工具。",
+      "components": [
+        "关闭按钮",
+        "音频标签",
+        "媒体容器",
+        "图标工具",
+        "项目缩略图",
+        "下一步按钮"
+      ],
+      "modules": [
+        "编辑工作区",
+        "编辑工具栏"
+      ],
+      "icons": [
+        "x",
+        "music",
+        "type",
+        "layers",
+        "sliders-horizontal",
+        "plus",
+        "arrow-right"
+      ]
+    },
+    {
+      "id": "live",
+      "group": "首页",
+      "label": "直播观看",
+      "refs": [
+        "S"
+      ],
+      "detail": "黑色背景，顶栏状态和人数，右侧工具，评论与输入在底部。",
+      "components": [
+        "头像",
+        "直播标记",
+        "人数标记",
+        "更多操作",
+        "关闭按钮",
+        "图标工具",
+        "消息行",
+        "文本框",
+        "未读圆点"
+      ],
+      "modules": [
+        "直播工具栏",
+        "直播消息区"
+      ],
+      "icons": [
+        "ellipsis",
+        "x",
+        "mic",
+        "video",
+        "refresh-cw",
+        "smile",
+        "users"
+      ]
+    },
+    {
+      "id": "comment",
+      "group": "首页",
+      "label": "评论帖子",
+      "refs": [
+        "D",
+        "F"
+      ],
+      "detail": "评论入口 → 遮罩上半高弹层 → 展开 → 输入与发送。另见长按菜单。",
+      "components": [
+        "底部面板",
+        "拖动柄",
+        "遮罩",
+        "头像",
+        "时间戳",
+        "点赞按钮",
+        "操作计数",
+        "回复链接",
+        "表情快捷项",
+        "文本框",
+        "发送按钮",
+        "弹出菜单"
+      ],
+      "modules": [
+        "评论列表",
+        "评论输入"
+      ],
+      "icons": [
+        "heart",
+        "send",
+        "arrow-up"
+      ]
+    },
+    {
+      "id": "reels",
+      "group": "Reels",
+      "label": "短视频浏览",
+      "refs": [
+        "S",
+        "F"
+      ],
+      "detail": "首页进入全屏短视频，顶部切换 Reels 与好友，右侧动作带计数，下方署名、音频和底栏。",
+      "components": [
+        "分段标题",
+        "头像堆叠",
+        "点赞按钮",
+        "操作计数",
+        "更多操作",
+        "关注按钮",
+        "文案折叠",
+        "音频封面",
+        "底部导航",
+        "底部面板"
+      ],
+      "modules": [
+        "短视频操作列",
+        "视频署名",
+        "主导航"
+      ],
+      "icons": [
+        "plus",
+        "heart",
+        "message-circle",
+        "repeat-2",
+        "send",
+        "ellipsis",
+        "house",
+        "clapperboard",
+        "search"
+      ]
+    },
+    {
+      "id": "dm",
+      "group": "私信",
+      "label": "私信收件箱",
+      "refs": [
+        "S",
+        "F",
+        "B"
+      ],
+      "detail": "地图介绍出现后展示消息、请求和分组。账号标题、搜索、便签与消息列表纵向排列。",
+      "components": [
+        "账号切换",
+        "新消息入口",
+        "搜索框",
+        "头像",
+        "头像堆叠",
+        "在线标记",
+        "未读圆点",
+        "便签气泡",
+        "筛选标签",
+        "消息行",
+        "呼叫按钮",
+        "引导浮层",
+        "主操作按钮",
+        "底部导航"
+      ],
+      "modules": [
+        "私信搜索区",
+        "便签行",
+        "消息列表",
+        "地图引导",
+        "主导航"
+      ],
+      "icons": [
+        "chevron-down",
+        "square-pen",
+        "search",
+        "sliders-horizontal",
+        "phone",
+        "send"
+      ]
+    },
+    {
+      "id": "reaction",
+      "group": "私信",
+      "label": "即时拍摄反馈",
+      "refs": [
+        "H",
+        "F"
+      ],
+      "detail": "取景内容、作者信息与底部缩略图上方可见穿过画面的爱心。触发条件未确认。",
+      "components": [
+        "关闭按钮",
+        "媒体容器",
+        "更多操作",
+        "项目缩略图",
+        "爱心粒子"
+      ],
+      "modules": [
+        "即时拍摄查看器"
+      ],
+      "icons": [
+        "x",
+        "heart",
+        "ellipsis",
+        "send"
+      ]
+    },
+    {
+      "id": "rating",
+      "group": "私信",
+      "label": "通话与回复反馈",
+      "refs": [
+        "R"
+      ],
+      "detail": "通话结束后展示好和不好，AI 回复下方也有正负反馈。",
+      "components": [
+        "评价按钮",
+        "关闭按钮",
+        "语音按钮",
+        "文本框"
+      ],
+      "modules": [
+        "通话评价"
+      ],
+      "icons": [
+        "thumbs-up",
+        "thumbs-down",
+        "x",
+        "plus"
+      ]
+    },
+    {
+      "id": "search",
+      "group": "搜索",
+      "label": "搜索与发现",
+      "refs": [
+        "F",
+        "C"
+      ],
+      "detail": "首页 → 探索，搜索框和兴趣标签位于三列媒体网格之上。搜索时出现历史、加载和建议。",
+      "components": [
+        "搜索框",
+        "清空输入",
+        "取消链接",
+        "筛选标签",
+        "添加角标",
+        "媒体单元",
+        "操作计数",
+        "骨架占位",
+        "搜索建议行",
+        "底部导航"
+      ],
+      "modules": [
+        "探索网格",
+        "搜索建议",
+        "主导航"
+      ],
+      "icons": [
+        "search",
+        "sliders-horizontal",
+        "plus",
+        "x",
+        "clapperboard",
+        "house",
+        "send"
+      ]
+    },
+    {
+      "id": "profile",
+      "group": "个人资料",
+      "label": "个人资料",
+      "refs": [
+        "S",
+        "F"
+      ],
+      "detail": "身份统计、简介和相关操作置于作品之上。本人页有编辑分享，他人页有关注私信。",
+      "components": [
+        "账号切换",
+        "头像",
+        "认证标记",
+        "统计项",
+        "简介链接",
+        "次操作按钮",
+        "关注按钮",
+        "推荐卡片",
+        "故事环",
+        "图标标签",
+        "媒体单元",
+        "空态插图",
+        "主操作按钮",
+        "底部导航"
+      ],
+      "modules": [
+        "个人身份区",
+        "推荐关注行",
+        "作品网格",
+        "主导航"
+      ],
+      "icons": [
+        "plus",
+        "menu",
+        "chevron-down",
+        "arrow-left",
+        "ellipsis",
+        "grid-3x3",
+        "clapperboard",
+        "repeat-2",
+        "user-round-plus"
+      ]
+    },
+    {
+      "id": "stats",
+      "group": "个人资料",
+      "label": "帖子洞察",
+      "refs": [
+        "S",
+        "B"
+      ],
+      "detail": "洞察页面有互动统计、受众标签和关注者占比。引导面板说明三类收益。",
+      "components": [
+        "顶部导航",
+        "项目缩略图",
+        "统计项",
+        "图标标签",
+        "百分比条",
+        "信息按钮",
+        "底部面板",
+        "拖动柄",
+        "主操作按钮"
+      ],
+      "modules": [
+        "受众统计",
+        "洞察引导"
+      ],
+      "icons": [
+        "arrow-left",
+        "trending-up",
+        "heart",
+        "message-circle",
+        "repeat-2",
+        "send",
+        "bookmark",
+        "info"
+      ]
+    },
+    {
+      "id": "settings",
+      "group": "设置",
+      "label": "设置与动态",
+      "refs": [
+        "F"
+      ],
+      "detail": "个人资料进入设置，搜索框后按账户、使用方式、隐私与权限分区。",
+      "components": [
+        "顶部导航",
+        "搜索框",
+        "分区标题",
+        "设置行",
+        "尾部状态",
+        "分隔线"
+      ],
+      "modules": [
+        "设置分组"
+      ],
+      "icons": [
+        "arrow-left",
+        "search",
+        "bookmark",
+        "archive",
+        "activity",
+        "bell",
+        "clock",
+        "lock",
+        "user-round-x",
+        "eye-off",
+        "chevron-right"
+      ]
+    },
+    {
+      "id": "login",
+      "group": "登录",
+      "label": "登录与切换账号",
+      "refs": [
+        "F"
+      ],
+      "detail": "账号列表与表单两种路径。表单含密码显隐、登录、找回密码与创建账号。",
+      "components": [
+        "头像",
+        "账号行",
+        "文本框",
+        "密码显隐",
+        "主操作按钮",
+        "次操作按钮",
+        "描边按钮",
+        "底部链接",
+        "更多操作"
+      ],
+      "modules": [
+        "账号列表",
+        "登录表单"
+      ],
+      "icons": [
+        "arrow-left",
+        "ellipsis",
+        "eye-off",
+        "chevron-right"
+      ]
+    },
+    {
+      "id": "widget",
+      "group": "小部件",
+      "label": "系统小部件",
+      "refs": [
+        "F"
+      ],
+      "detail": "两屏分别展示内容摘要与快捷入口。独立于应用内底栏。",
+      "components": [
+        "头像",
+        "故事环",
+        "项目缩略图",
+        "搜索框",
+        "图标工具"
+      ],
+      "modules": [
+        "内容摘要",
+        "快捷入口"
+      ],
+      "icons": [
+        "plus",
+        "search",
+        "send",
+        "clapperboard",
+        "house"
+      ]
+    }
+  ],
+  "sourceVersion": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+  "facts": {
+    "color.action.primary": {
+      "ids": [
+        "join",
+        "login"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.action.accent": {
+      "ids": [
+        "profile",
+        "dm",
+        "stats"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.text.primary": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "标题、正文、名称的深色笔画约 #080808 至 #1b1d1e，合并为一档"
+    },
+    "color.text.secondary": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "提示、说明和时间约 #505052 至 #6c6d6d，合并为一档"
+    },
+    "color.text.inverse": {
+      "ids": [
+        "join",
+        "creator"
+      ],
+      "note": "深底文字与主按钮文字，按白色实现"
+    },
+    "color.surface.canvas": {
+      "ids": [
+        "feed",
+        "stats"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.surface.subtle": {
+      "ids": [
+        "profile",
+        "dm",
+        "join"
+      ],
+      "note": "搜索与次操作同色，近似值 #f1f3f4 并入此档"
+    },
+    "color.surface.inverse": {
+      "ids": [
+        "creator"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.surface.raised": {
+      "ids": [
+        "creator"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.state.selected": {
+      "ids": [
+        "feed"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.state.active": {
+      "ids": [
+        "live"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.data.highlight": {
+      "ids": [
+        "stats"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "font.title": {
+      "ids": [
+        "join"
+      ],
+      "note": "按 393 宽折算，标题宽约 209，系统字体反推约 23"
+    },
+    "font.subtitle": {
+      "ids": [
+        "feed",
+        "join"
+      ],
+      "note": "名称约 14，加粗短标题与正文共用 15，以字重区分"
+    },
+    "font.body": {
+      "ids": [
+        "join"
+      ],
+      "note": "说明行约 339 宽，反推 15，输入约 14 并入正文"
+    },
+    "font.caption": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "说明约 12.5、来源标记约 12，取 12"
+    },
+    "weight.regular": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "正文常规笔画，H5 近似映射"
+    },
+    "weight.strong": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "标题与名称较重，H5 近似映射"
+    },
+    "space.tight": {
+      "ids": [
+        "feed",
+        "profile"
+      ],
+      "note": "相邻图文小于操作组间距，H5 取 8"
+    },
+    "space.group": {
+      "ids": [
+        "join"
+      ],
+      "note": "操作间距按 393 宽折算"
+    },
+    "space.page": {
+      "ids": [
+        "join"
+      ],
+      "note": "输入区外缘按 393 宽折算"
+    },
+    "size.control": {
+      "ids": [
+        "join"
+      ],
+      "note": "44 与约 45 合并至 44"
+    },
+    "size.field": {
+      "ids": [
+        "join"
+      ],
+      "note": "输入框高度按 393 宽折算"
+    },
+    "size.icon": {
+      "ids": [
+        "feed"
+      ],
+      "note": "喜欢图形约 23 × 21，统一 24 画布"
+    },
+    "radius.medium": {
+      "ids": [
+        "join",
+        "profile"
+      ],
+      "note": "矩形输入、短按钮略圆，H5 取 12"
+    },
+    "radius.full": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "胶囊与圆形按短边一半渲染，999 为 CSS 实现值"
+    }
+  },
+  "signals": {
+    "source": "H",
+    "method": "屏幕预览缩放到 810 宽，取 x=249…401、y=143…448。按 77px 分四带，统计 R>190 G<125 B<95 的像素。原始录屏时间轴不可用。",
+    "columns": [
+      "elapsedMs",
+      "top",
+      "upper",
+      "lower",
+      "bottom"
+    ],
+    "rows": [
+      [
+        154,
+        428,
+        225,
+        9,
+        0
+      ],
+      [
+        614,
+        0,
+        0,
+        9,
+        104
+      ],
+      [
+        1093,
+        0,
+        25,
+        347,
+        405
+      ],
+      [
+        1653,
+        421,
+        454,
+        417,
+        305
+      ],
+      [
+        2100,
+        469,
+        322,
+        9,
+        0
+      ],
+      [
+        2545,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        2991,
+        0,
+        0,
+        246,
+        353
+      ],
+      [
+        3442,
+        228,
+        392,
+        433,
+        374
+      ],
+      [
+        3890,
+        403,
+        448,
+        392,
+        0
+      ],
+      [
+        4348,
+        182,
+        0,
+        9,
+        0
+      ],
+      [
+        4797,
+        0,
+        0,
+        9,
+        287
+      ],
+      [
+        5308,
+        0,
+        295,
+        316,
+        374
+      ],
+      [
+        5769,
+        353,
+        339,
+        473,
+        271
+      ],
+      [
+        6222,
+        462,
+        68,
+        9,
+        0
+      ],
+      [
+        6670,
+        0,
+        0,
+        9,
+        180
+      ],
+      [
+        7116,
+        0,
+        87,
+        324,
+        441
+      ]
+    ]
+  }
+}

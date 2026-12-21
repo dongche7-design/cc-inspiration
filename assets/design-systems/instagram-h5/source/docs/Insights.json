@@ -1,0 +1,36 @@
+{
+  "id": "Insights",
+  "label": "数据概览",
+  "usage": "先看汇总数据，再切换维度查看占比。",
+  "api": "",
+  "kind": "templates",
+  "scenario": "先看汇总数据，再切换维度查看占比。",
+  "refs": [
+    "stats"
+  ],
+  "deps": [
+    "Stat",
+    "Tabs",
+    "Chart"
+  ],
+  "category": "创作与分析",
+  "controls": {},
+  "exportName": "Insights",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Insights />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Insights() {\n  let [v, set] = state(0)\n  return (\n    <div className=\"stack pad\">\n      <h1>帖子洞察</h1>\n      <div className=\"row stats\">\n        <Stat value=\"3,465\" label=\"浏览\" />\n        <Stat value=\"451\" label=\"互动\" />\n        <Stat value=\"62\" label=\"分享\" />\n      </div>\n      <Tabs items={['浏览', '互动']} onSelect={set} />\n      <Chart label=\"关注者\" value={v ? 42 : 63} />\n      <Chart label=\"非关注者\" value={v ? 58 : 37} />\n    </div>\n  )\n}",
+  "bindings": [
+    "semantic.font.subtitle",
+    "semantic.font.caption",
+    "semantic.space.tight",
+    "semantic.radius.full",
+    "semantic.size.control"
+  ],
+  "key": "instagram-h5/templates/Insights",
+  "thumb": "preview/Insights.webp"
+}

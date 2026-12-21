@@ -1,0 +1,182 @@
+[
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "._2bEqkq_heroTitleLine{margin:-24px;padding:24px;animation:.5s backwards _2bEqkq_titleReveal;display:block}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "._2bEqkq_heroTitleLineSecond{animation-delay:60ms}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "._2bEqkq_heroTitleLineThird{animation-delay:.12s}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "._2bEqkq_heroTitleLine,._2bEqkq_heroSupportingReveal,._2bEqkq_heroImageSurfaceReveal{opacity:1;filter:none;animation:none;transform:none}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "._2bEqkq_heroSupportingReveal{will-change:transform, opacity, filter;animation:.5s .18s both _2bEqkq_supportingReveal}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "._2bEqkq_heroTitleLine,._2bEqkq_heroSupportingReveal,._2bEqkq_heroImageSurfaceReveal{opacity:1;filter:none;animation:none;transform:none}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes F0aUUW_spinner-leaf-fade{0%{opacity:1}to{opacity:.25}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes QKprBG_slide-down{0%{height:0}to{height:var(--radix-accordion-content-height)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes QKprBG_slide-up{0%{height:var(--radix-accordion-content-height)}to{height:0}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes J7_JWW_reveal{0%{opacity:0;filter:blur(8px);transform:translateY(40px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes _2bEqkq_titleReveal{0%{opacity:.15;filter:blur(8px);transform:translateY(.25em)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes _2bEqkq_supportingReveal{0%{opacity:0;filter:blur(8px);transform:translateY(12px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes _2bEqkq_surfaceReveal{0%{opacity:0;filter:blur(8px);transform:translateY(40px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes NGuRoW_nameIn{0%{opacity:0;filter:blur(4px);transform:translate(40px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes NGuRoW_nameOut{to{opacity:0;filter:blur(4px);transform:translate(-40px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes k9q0sG_list-in{0%{opacity:0;transform:translateY(4px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes k9q0sG_list-out{to{opacity:0;transform:translateY(4px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes k9q0sG_backdrop-in{0%{opacity:0}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes k9q0sG_backdrop-out{to{opacity:0}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes k9q0sG_enter-up{0%{opacity:0;filter:blur(3px);transform:translateY(6px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes k9q0sG_enter-down{0%{opacity:0;filter:blur(3px);transform:translateY(-6px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes k9q0sG_exit-up{to{opacity:0;filter:blur(3px);transform:translateY(-6px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes k9q0sG_exit-down{to{opacity:0;filter:blur(3px);transform:translateY(6px)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes _4QAUFq_colors-empty-spin{to{transform:rotate(360deg)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes _4QAUFq_colors-empty-gather{0%{animation-timing-function:cubic-bezier(.34,1.56,.64,1);transform:translate(0)scale(.18)}4%,42%{transform:translate(var(--dx), var(--dy)) scale(1);animation-timing-function:cubic-bezier(.36,0,.66,-.56)}50%{animation-timing-function:cubic-bezier(.34,1.56,.64,1);transform:translate(0)scale(.18)}54%,92%{transform:translate(var(--dx), var(--dy)) scale(1);animation-timing-function:cubic-bezier(.36,0,.66,-.56)}to{transform:translate(0)scale(.18)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes _4QAUFq_colors-empty-light{0%{opacity:1}50%,to{opacity:0}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes _4QAUFq_colors-empty-ink{0%{opacity:0}50%,to{opacity:1}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes DIkPLa_caretBlink{0%,40%{opacity:1}50%,90%{opacity:0}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes k8DLgW_colors-ticker{0%{transform:translate(0)}to{transform:translate(-50%)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-0.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css",
+    "rule": "@keyframes _46enyW_marquee{to{transform:translate(-50%)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-1.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/16wj4yt_3ruaw.css",
+    "rule": "@keyframes enter{0%{opacity:var(--tw-enter-opacity,1);translate:var(--tw-enter-translate-x,0) var(--tw-enter-translate-y,0);scale:var(--tw-enter-scale,1)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-1.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/16wj4yt_3ruaw.css",
+    "rule": "@keyframes exit{to{opacity:var(--tw-exit-opacity,1);translate:var(--tw-exit-translate-x,0) var(--tw-exit-translate-y,0);scale:var(--tw-exit-scale,1)}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-1.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/16wj4yt_3ruaw.css",
+    "rule": "@keyframes flash{0%,to{opacity:0}5%{opacity:.5}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-1.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/16wj4yt_3ruaw.css",
+    "rule": "@keyframes pulse{0%,to{opacity:1}50%{opacity:.4}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-1.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/16wj4yt_3ruaw.css",
+    "rule": "@keyframes fade-out{0%{opacity:1}to{opacity:0}}"
+  },
+  {
+    "file": "research/mobbin-motion-20261204/homepage-1.css",
+    "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/16wj4yt_3ruaw.css",
+    "rule": "@keyframes wiggle{0%,to{transform:none}25%,75%{transform:translate(4px)}50%{transform:translate(-4px)}}"
+  }
+]

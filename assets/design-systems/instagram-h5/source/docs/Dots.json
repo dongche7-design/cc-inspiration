@@ -1,0 +1,58 @@
+{
+  "id": "Dots",
+  "label": "分页器",
+  "usage": "提示小型图集的当前位置和总量。",
+  "api": "count, active, onSelect",
+  "kind": "components",
+  "scenario": "用户在少量同类内容中逐项浏览时使用。需要按名称跳转时改用标签。",
+  "refs": [
+    "feed"
+  ],
+  "deps": [],
+  "category": "导航与切换",
+  "controls": {
+    "count": [
+      "总数",
+      3,
+      2,
+      8
+    ]
+  },
+  "exportName": "Indicator",
+  "scope": "点状分页器，随当前页切换。",
+  "referenceType": "Indicator",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "count",
+      "label": "总页数",
+      "type": "number"
+    },
+    {
+      "key": "active",
+      "label": "选中索引",
+      "type": "number"
+    },
+    {
+      "key": "onSelect",
+      "label": "选择回调",
+      "type": "函数"
+    }
+  ],
+  "tokens": [],
+  "tokenRefs": [
+    "semantic.color.action.primary",
+    "semantic.color.text.secondary"
+  ],
+  "example": "<Indicator count={total} active={index} onSelect={goTo} />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Dots({ active = 0, count = 3, onSelect }) {\n  return (\n    <div className=\"row dots\">\n      {Array.from({ length: count }, (_, i) => (\n        <button\n          aria-label={'第 ' + (i + 1) + ' 张'}\n          key={i}\n          aria-pressed={active === i}\n          onClick={() => onSelect?.(i)}\n        />\n      ))}\n    </div>\n  )\n}",
+  "bindings": [
+    "semantic.color.action.primary",
+    "semantic.color.text.secondary"
+  ],
+  "key": "instagram-h5/components/Indicator"
+}

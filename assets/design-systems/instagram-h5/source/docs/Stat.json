@@ -1,0 +1,56 @@
+{
+  "id": "Stat",
+  "label": "统计数值",
+  "usage": "突出数值，标签补充单位或口径。",
+  "api": "value, label",
+  "kind": "components",
+  "scenario": "展示一个可独立理解的数字时使用。多个数字并排时统一单位和标签位置。",
+  "refs": [
+    "stats",
+    "profile"
+  ],
+  "deps": [],
+  "category": "信息展示",
+  "controls": {
+    "value": [
+      "数值",
+      "2,748"
+    ],
+    "label": [
+      "标签",
+      "喜欢"
+    ]
+  },
+  "exportName": "Statistic",
+  "scope": "将一个数值与口径组合展示。",
+  "referenceType": null,
+  "classification": "extension",
+  "properties": [
+    {
+      "key": "value",
+      "label": "数值",
+      "type": "number / string"
+    },
+    {
+      "key": "label",
+      "label": "标签",
+      "type": "string"
+    }
+  ],
+  "tokens": [],
+  "tokenRefs": [
+    "semantic.font.subtitle",
+    "semantic.font.caption"
+  ],
+  "example": "<Statistic value={total} label=\"浏览量\" />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Stat({ value = '126', label = '作品' }) {\n  return (\n    <div>\n      <b>{value}</b>\n      <div className=\"caption\">{label}</div>\n    </div>\n  )\n}",
+  "bindings": [
+    "semantic.font.subtitle",
+    "semantic.font.caption"
+  ],
+  "key": "instagram-h5/components/Statistic"
+}

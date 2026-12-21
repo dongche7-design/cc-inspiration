@@ -1,0 +1,42 @@
+{
+  "id": "icon-target",
+  "group": "Foundations",
+  "topic": "热区",
+  "title": "分别控制图形尺寸和按钮热区",
+  "scope": "component",
+  "method": "implementation",
+  "keywords": [
+    "热区",
+    "点击范围",
+    "误触",
+    "尺寸"
+  ],
+  "links": [
+    "IconButton"
+  ],
+  "refs": [
+    "feed"
+  ],
+  "force": "recommended",
+  "basis": "style.css 分别使用 component.Icon.size 与 component.IconButton.height，按钮另有最小宽度。",
+  "when": "紧凑区域需放置纯图标按钮",
+  "rule": "用按钮承载点击范围，图形在内部居中。",
+  "except": "带计数时允许宽度增长，不直接套用纯图形宽度。",
+  "verify": "点击图形外、按钮内的区域仍触发该动作，邻近按钮没有重叠。",
+  "evidence": [
+    {
+      "id": "feed",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "feed",
+      "locator": "reviews/instagram-ios/scenes.json#feed",
+      "observation": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。 顶部导航、头像、故事环、添加角标、未读圆点、关注按钮、更多操作、帖子容器、页码圆点、点赞按钮、操作计数、收藏按钮、音量按钮、底部导航",
+      "sources": [
+        "S",
+        "C",
+        "L"
+      ]
+    }
+  ]
+}

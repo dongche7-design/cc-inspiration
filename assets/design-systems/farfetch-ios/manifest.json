@@ -1,0 +1,550 @@
+{
+  "schema_version": 1,
+  "id": "farfetch-ios",
+  "name": "FARFETCH iOS",
+  "version": "0.2.0",
+  "kind": "reference",
+  "description": "研究参考。大写宽体标题与衬线导语建立杂志节奏，进入交易后切换为紧凑无衬线信息。大面积白底，黑色操作，促销信息局部用红。适合精品目录、策展和多规格选购。商品图与价格信息要齐备。涵盖订单确认与取消入口，未覆盖完整退货或暗色主题。",
+  "source": {
+    "url": "https://mobbin.com/apps/farfetch-ios-05560b41-cea7-4534-b550-b6f01671d4b6/d46d904a-d08c-4763-8c3b-50f27c6cc87b/screens",
+    "catalog_id": "farfetch-ios",
+    "scope": "归档图标与界面样本的设计观察。迁移建议由 DSC 归纳，取色仅供参考。",
+    "version": "d46d904a-d08c-4763-8c3b-50f27c6cc87b"
+  },
+  "guide": "GUIDE.md",
+  "targets": {
+    "reference": {
+      "files": {
+        "reference": "manifest.json",
+        "guide": "GUIDE.md"
+      },
+      "summary": "研究参考。大写宽体标题与衬线导语建立杂志节奏，进入交易后切换为紧凑无衬线信息。大面积白底，黑色操作，促销信息局部用红。适合精品目录、策展和多规格选购。商品图与价格信息要齐备。涵盖订单确认与取消入口，未覆盖完整退货或暗色主题。"
+    }
+  },
+  "shared": {
+    "reference": "manifest.json",
+    "guide": "GUIDE.md"
+  },
+  "components": [],
+  "brand": {
+    "id": "farfetch-ios",
+    "version": "d46d904a-d08c-4763-8c3b-50f27c6cc87b",
+    "scope": "归档图标与界面样本的设计观察。迁移建议由 DSC 归纳，取色仅供参考。",
+    "source": "https://mobbin.com/apps/farfetch-ios-05560b41-cea7-4534-b550-b6f01671d4b6/d46d904a-d08c-4763-8c3b-50f27c6cc87b/screens",
+    "navigationTransfer": "沿用列表页的紧凑居中标题、单色线性图标和细分隔线。",
+    "tone": "克制、精确、编辑感",
+    "logo": "两枚几何字母共用部分横画，转折内圆外直。黑白反差与负形是主要识别点。",
+    "palette": "用黑白建立品牌，浅灰划分信息。促销色只用于特定价格或状态。",
+    "icons": "小图标以同粗细线条和干净转角绘制，避免多层底板。",
+    "nav": "优惠目录与精选列表将标题居中，返回和购物操作占据两侧。筛选另起一行。",
+    "adapt": "从新品牌字母中寻找可共享的笔画，统一黑色笔宽，留足字腔。长标题减少附属信息。",
+    "avoid": "避免双 F 结构、额外彩色渐变和装饰投影。",
+    "style": {
+      "format": "dsc.brand-style/v1",
+      "evidence": [
+        {
+          "id": "screen-1",
+          "url": "https://mobbin.com/apps/farfetch-ios-05560b41-cea7-4534-b550-b6f01671d4b6/d46d904a-d08c-4763-8c3b-50f27c6cc87b/screens",
+          "viewport": [
+            1125,
+            2436
+          ],
+          "region": [
+            0,
+            0,
+            1125,
+            2436
+          ],
+          "coordinateSpace": "image-px",
+          "label": "优惠目录",
+          "note": "同版本归档整屏，复核页面中图像、文字与常用操作的视觉职责。尺寸对应原图。",
+          "collectedOn": "2026-12-16"
+        },
+        {
+          "id": "screen-2",
+          "url": "https://mobbin.com/flows/31eef27f-b6b6-4f2a-91ae-c1e47cfbc621?tab=screens&scrollToScreenIndex=0",
+          "viewport": [
+            1125,
+            2436
+          ],
+          "region": [
+            0,
+            0,
+            1125,
+            2436
+          ],
+          "coordinateSpace": "image-px",
+          "label": "双列精选",
+          "note": "同版本归档整屏，复核页面中图像、文字与常用操作的视觉职责。尺寸对应原图。",
+          "collectedOn": "2026-12-16"
+        }
+      ],
+      "rules": [
+        {
+          "id": "observed-color",
+          "dimension": "color",
+          "when": "商品目录与精选列表",
+          "apply": "用黑白建立品牌，浅灰划分信息。促销色只用于特定价格或状态。",
+          "limit": "依据已核对的 iOS 场景作风格参考。颜色用途需与系统变量核实；原图及角色留在证据中。",
+          "method": "observed",
+          "refs": [
+            "screen-1",
+            "screen-2"
+          ]
+        },
+        {
+          "id": "observed-imagery",
+          "dimension": "imagery",
+          "when": "商品目录与精选列表",
+          "apply": "浅色背景上展示裁切一致的商品图，让单品占据主要视觉面积，标题、折扣和收藏留在独立区域。",
+          "limit": "依据已核对的 iOS 场景作风格参考。颜色用途需与系统变量核实；原图及角色留在证据中。",
+          "method": "observed",
+          "refs": [
+            "screen-1",
+            "screen-2"
+          ]
+        }
+      ],
+      "gaps": [
+        "typography",
+        "voice"
+      ]
+    }
+  },
+  "caveats": [
+    "仅供 iOS 风格研究。变量包括样本值和独立映射，不能视为官方规范。",
+    "不提供 HTML 或 React 组件。请用目标项目的组件独立实现。"
+  ],
+  "reference": {
+    "topic": "时尚电商",
+    "style": "大写宽体标题与衬线导语建立杂志节奏，进入交易后切换为紧凑无衬线信息。大面积白底，黑色操作，促销信息局部用红。",
+    "fit": "适合精品目录、策展和多规格选购。商品图与价格信息要齐备。涵盖订单确认与取消入口，未覆盖完整退货或暗色主题。",
+    "tokens": [
+      {
+        "name": "color.surface.canvas",
+        "label": "canvas",
+        "value": "#ffffff"
+      },
+      {
+        "name": "color.surface.subtle",
+        "label": "subtle",
+        "value": "#f6f6f6"
+      },
+      {
+        "name": "color.surface.input",
+        "label": "input",
+        "value": "#e7e7e7"
+      },
+      {
+        "name": "color.action.primary",
+        "label": "action",
+        "value": "#222222"
+      },
+      {
+        "name": "color.action.disabled",
+        "label": "disabled",
+        "value": "#c7c7c7"
+      },
+      {
+        "name": "color.text.primary",
+        "label": "primary",
+        "value": "#222222"
+      },
+      {
+        "name": "color.text.secondary",
+        "label": "secondary",
+        "value": "#959595"
+      },
+      {
+        "name": "color.text.inverse",
+        "label": "inverse",
+        "value": "#ffffff"
+      },
+      {
+        "name": "color.icon.inactive",
+        "label": "quiet",
+        "value": "#bfbfbf"
+      },
+      {
+        "name": "color.control.off",
+        "label": "off",
+        "value": "#d4d4d4"
+      },
+      {
+        "name": "color.border.subtle",
+        "label": "border",
+        "value": "#e9e9e9"
+      },
+      {
+        "name": "color.border.input",
+        "label": "edge",
+        "value": "#737373"
+      },
+      {
+        "name": "color.feedback.success",
+        "label": "success",
+        "value": "#3b7e71"
+      },
+      {
+        "name": "color.feedback.error",
+        "label": "invalid",
+        "value": "#a92f33"
+      },
+      {
+        "name": "color.feedback.offer",
+        "label": "offer",
+        "value": "#ea6967"
+      },
+      {
+        "name": "color.text.discount",
+        "label": "sale",
+        "value": "#b62c33"
+      },
+      {
+        "name": "color.progress.current",
+        "label": "active",
+        "value": "#b65340"
+      },
+      {
+        "name": "color.progress.pending",
+        "label": "pending",
+        "value": "#d2968a"
+      },
+      {
+        "name": "opacity.overlay.default",
+        "label": "overlay",
+        "value": 0.4
+      },
+      {
+        "name": "space.form.inset",
+        "label": "space.form.inset",
+        "value": 24
+      },
+      {
+        "name": "space.control.stack",
+        "label": "space.control.stack",
+        "value": 5.333333333333333
+      },
+      {
+        "name": "size.control.compact",
+        "label": "size.control.compact",
+        "value": 36
+      },
+      {
+        "name": "size.switch.width",
+        "label": "size.switch.width",
+        "value": 51
+      },
+      {
+        "name": "size.switch.height",
+        "label": "size.switch.height",
+        "value": 31
+      },
+      {
+        "name": "size.icon.small",
+        "label": "size.icon.small",
+        "value": 16
+      },
+      {
+        "name": "size.icon.large",
+        "label": "size.icon.large",
+        "value": 48
+      },
+      {
+        "name": "size.border.default",
+        "label": "size.border.default",
+        "value": 1
+      },
+      {
+        "name": "size.border.selected",
+        "label": "size.border.selected",
+        "value": 2
+      },
+      {
+        "name": "font.weight.regular",
+        "label": "font.weight.regular",
+        "value": 400
+      },
+      {
+        "name": "font.weight.strong",
+        "label": "font.weight.strong",
+        "value": 700
+      },
+      {
+        "name": "font.size.editorial",
+        "label": "font.size.editorial",
+        "value": 22
+      },
+      {
+        "name": "font.size.compact",
+        "label": "font.size.compact",
+        "value": 12
+      },
+      {
+        "name": "space.page.inset",
+        "label": "space.page.inset",
+        "value": 16
+      },
+      {
+        "name": "space.content.tight",
+        "label": "space.content.tight",
+        "value": 4
+      },
+      {
+        "name": "space.content.related",
+        "label": "space.content.related",
+        "value": 8
+      },
+      {
+        "name": "space.section.default",
+        "label": "space.section.default",
+        "value": 24
+      },
+      {
+        "name": "size.control.default",
+        "label": "size.control.default",
+        "value": 44
+      },
+      {
+        "name": "size.control.large",
+        "label": "size.control.large",
+        "value": 48
+      },
+      {
+        "name": "size.icon.default",
+        "label": "size.icon.default",
+        "value": 20
+      },
+      {
+        "name": "radius.control.default",
+        "label": "radius.control.default",
+        "value": 6
+      },
+      {
+        "name": "font.size.heading",
+        "label": "font.size.heading",
+        "value": 24
+      },
+      {
+        "name": "font.size.subheading",
+        "label": "font.size.subheading",
+        "value": 18
+      },
+      {
+        "name": "font.size.body",
+        "label": "font.size.body",
+        "value": 16
+      },
+      {
+        "name": "font.size.caption",
+        "label": "font.size.caption",
+        "value": 14
+      },
+      {
+        "name": "font.family.body",
+        "label": "font.family.body",
+        "value": "Arial"
+      },
+      {
+        "name": "font.family.editorial",
+        "label": "font.family.editorial",
+        "value": "Georgia"
+      }
+    ],
+    "rules": [
+      {
+        "title": "编辑与交易",
+        "when": "内容引导选购",
+        "rule": "用衬线导语讲主题，比较单品时切回短行无衬线。",
+        "except": "纯列表可直接展示规格",
+        "verify": "商品名称与价格可快速扫读"
+      },
+      {
+        "title": "突出当前决定",
+        "when": "存在主次行动",
+        "rule": "黑底只承载推进动作，次要路径用描边或文本。",
+        "except": "支付方式可并列",
+        "verify": "用户能找到当前步骤的主要操作"
+      },
+      {
+        "title": "筛选有反馈",
+        "when": "选项互斥",
+        "rule": "移动选中点，保留结果入口及条件分组。",
+        "except": "多选条件改用可累加的色块",
+        "verify": "同时仅一个选项处于选中状态"
+      },
+      {
+        "title": "空内容仍可行动",
+        "when": "列表暂无数据",
+        "rule": "解释内容如何出现，并提供返回浏览入口。",
+        "except": "加载失败优先恢复操作",
+        "verify": "无数据时仍有可执行动作"
+      },
+      {
+        "title": "商品图的留白",
+        "when": "同一商品有多个角度",
+        "rule": "列表保持双列基线，详情把单品置于大块白底。",
+        "except": "主题摄影可满幅",
+        "verify": "图片主体边缘不被裁掉"
+      },
+      {
+        "title": "促销与正文",
+        "when": "存在优惠",
+        "rule": "用局部红色和文字说明差额，辅助说明降低字重。",
+        "except": "普通标价用深色",
+        "verify": "移除颜色后仍能辨别优惠"
+      },
+      {
+        "title": "状态连续",
+        "when": "规格变更",
+        "rule": "只替换当前规格、价格与库存，保持确认区稳定。",
+        "except": "没有录屏，不能推定曲线",
+        "verify": "切换尺码后对应价格同步更新"
+      },
+      {
+        "title": "选择可辨认",
+        "when": "选项状态改变",
+        "rule": "用下划线或圆点提供颜色以外的标记。",
+        "except": "读屏语义需在实现中验证",
+        "verify": "灰度下仍可判断当前项"
+      },
+      {
+        "title": "分离点击目标",
+        "when": "收藏与查看详情并存",
+        "rule": "为收藏保留独立位置，不让卡片动作抢占。",
+        "except": "触区大小无法从截图确认",
+        "verify": "点击收藏不会进入详情"
+      },
+      {
+        "title": "保持可识别",
+        "when": "目录包含多个品牌",
+        "rule": "保留品牌名，代表图辅助辨认。",
+        "except": "图片缺失时优先保留名称",
+        "verify": "隐藏缩略图仍可区分选项"
+      },
+      {
+        "title": "行尾表达行为",
+        "when": "选择设置项",
+        "rule": "进入新层级用箭头，原地切换用单选标记。",
+        "except": "自由输入另配输入控件",
+        "verify": "用户能区分继续浏览与立即选中"
+      },
+      {
+        "title": "关联信息同排",
+        "when": "变体影响报价",
+        "rule": "用选中带对齐变体、价格与库存，保留下方提交。",
+        "except": "只有一种规格可省选择",
+        "verify": "选中项对应报价清楚"
+      },
+      {
+        "title": "索引与比较",
+        "when": "用户在多个对象之间选择",
+        "rule": "按名称定位用分组索引，按外观比较用双列。",
+        "except": "高密度参数需另建比较表",
+        "verify": "信息层次与浏览目标一致"
+      },
+      {
+        "title": "加购前后",
+        "when": "商品进入购物袋",
+        "rule": "详情展示选定规格，购物袋分列费用与总价。",
+        "except": "售后需要独立跟踪",
+        "verify": "核对页显示数量与规格"
+      },
+      {
+        "title": "独立偏好",
+        "when": "用户可自由组合多个偏好",
+        "rule": "独立开关对齐行尾，说明文本保持在原位。",
+        "except": "互斥条件改用单选",
+        "verify": "切换一项后其他项保持不变"
+      },
+      {
+        "title": "纠错时保留上下文",
+        "when": "字段提交失败",
+        "rule": "在原字段下说明原因，让用户直接改正。",
+        "except": "全局网络错误需单独处理",
+        "verify": "错误内容仍可编辑"
+      },
+      {
+        "title": "多选反馈",
+        "when": "允许累加条件",
+        "rule": "用边框和字重标出已选项，确认后回显摘要。",
+        "except": "只有两个互斥项时考虑页签",
+        "verify": "摘要与实际选择相符"
+      },
+      {
+        "title": "有依赖的步骤",
+        "when": "后一步依赖前一步",
+        "rule": "已完成项给出摘要与勾号，未具备条件的入口弱化。",
+        "except": "并行可填项不必锁住",
+        "verify": "可回看已选信息"
+      },
+      {
+        "title": "待生效进度",
+        "when": "结果有等待期",
+        "rule": "将已得与待得区分，按需展开计算说明。",
+        "except": "不确定进度不显示虚假百分比",
+        "verify": "用户可读出已得数量"
+      },
+      {
+        "title": "异步操作确认",
+        "when": "操作需要等待",
+        "rule": "保持当前上下文，等待结束后用回执明确结果和后续动作。",
+        "except": "没有原生计时证据",
+        "verify": "重复触发不会生成两笔结果"
+      },
+      {
+        "title": "快速定位",
+        "when": "同类名称数量较多",
+        "rule": "保留可扫读分组和侧边索引，定位后仍显示组名。",
+        "except": "少量选项优先平铺",
+        "verify": "用户可以跨组返回"
+      },
+      {
+        "title": "同一信息多单位",
+        "when": "对照相同项目",
+        "rule": "保持行顺序，切换当前单位并转换数值。",
+        "except": "系统未给出换算关系时不补全",
+        "verify": "往返切换没有累积误差"
+      }
+    ],
+    "interactions": [
+      {
+        "label": "加购反馈"
+      },
+      {
+        "label": "多选与收起"
+      },
+      {
+        "label": "收藏品牌"
+      },
+      {
+        "label": "展开说明"
+      },
+      {
+        "label": "订阅切换"
+      },
+      {
+        "label": "排序切换"
+      },
+      {
+        "label": "单位换算"
+      },
+      {
+        "label": "数量回填"
+      },
+      {
+        "label": "提交校验"
+      },
+      {
+        "label": "搜索建议"
+      },
+      {
+        "label": "画廊换图"
+      },
+      {
+        "label": "标题折叠"
+      }
+    ]
+  },
+  "verification": "与 CC 参考目录核对。已逐项比对 DSC 的变量和规则。"
+}

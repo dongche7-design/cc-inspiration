@@ -1,0 +1,43 @@
+{
+  "id": "Carousel",
+  "label": "多图轮播",
+  "usage": "同一对象的多个视角，点击前进或通过圆点定位。",
+  "api": "items, ratio",
+  "kind": "modules",
+  "scenario": "同一对象的多个视角，点击前进或通过圆点定位。",
+  "refs": [
+    "feed"
+  ],
+  "deps": [
+    "Photo",
+    "Dots"
+  ],
+  "category": "内容浏览",
+  "controls": {
+    "ratio": [
+      "比例",
+      [
+        "4/5",
+        "1",
+        "3/4"
+      ]
+    ]
+  },
+  "exportName": "Carousel",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Carousel items={photos} />",
+  "visible": {
+    "icons": [],
+    "media": [
+      0
+    ]
+  },
+  "code": "export function Carousel({ items = [0, 3, 5], ratio = '4/5' }) {\n  let [v, set] = state(0)\n  return (\n    <div>\n      <button className=\"frame\" aria-label=\"下一张\" onClick={() => set((v + 1) % items.length)}>\n        <Photo ratio={ratio} {...(typeof items[v] === 'number' ? { index: items[v] } : items[v])} />\n      </button>\n      <Dots count={items.length} active={v} onSelect={set} />\n    </div>\n  )\n}",
+  "bindings": [
+    "semantic.color.action.primary",
+    "semantic.color.text.secondary"
+  ],
+  "key": "instagram-h5/modules/Carousel",
+  "thumb": "preview/Carousel.webp"
+}

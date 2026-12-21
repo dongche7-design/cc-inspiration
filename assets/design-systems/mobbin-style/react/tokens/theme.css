@@ -1,0 +1,70 @@
+/* source: Mobbin public marketing CSS captured 2026-12-03; extensions documented in tokens.json */
+:root {
+  color-scheme: light;
+  --mb-white: #fff;
+  --mb-ink: #141414;
+  --mb-ink-hover: #262626;
+  --mb-gray-60: #707070;
+  --mb-gray-50: #878787;
+  --mb-blue: #0066ff;
+  --mb-gray-alpha-6: rgb(64 64 64 / 6%);
+  --mb-gray-alpha-8: rgb(64 64 64 / 8%);
+  --mb-bg: var(--mb-white);
+  --mb-surface: var(--mb-gray-alpha-6);
+  --mb-surface-hover: var(--mb-gray-alpha-8);
+  --mb-text: var(--mb-ink);
+  --mb-text-muted: var(--mb-gray-60);
+  --mb-border: var(--mb-gray-alpha-8);
+  --mb-action: var(--mb-ink);
+  --mb-action-hover: var(--mb-ink-hover);
+  --mb-on-action: var(--mb-white);
+  --mb-focus: var(--mb-blue);
+  --mb-radius-pill: 9999px;
+  --mb-radius-card: 24px;
+  --mb-control-height: 44px;
+  --mb-control-padding: 16px;
+  --mb-duration: 150ms; /* @kind other */
+  --mb-ease: cubic-bezier(0, 0, .2, 1); /* @kind other */
+  --mb-shadow-menu: 0 8px 24px #0000001f;
+  --mb-shadow-overlay: 0 12px 80px #00000029;
+  --mb-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; /* @kind font */
+  --mb-body-size: 16px;
+  --mb-body-leading: 22px;
+  --mb-body-weight: 456; /* @kind font */
+  --mb-body-tracking: .2px;
+  --mb-weight-bold: 600; /* @kind font */
+  --mb-card-title-size: 20px;
+  --mb-card-title-leading: 26px;
+  --mb-card-title-weight: 600; /* @kind font */
+  --mb-heading-size: 32px;
+  --mb-heading-leading: 36px;
+  --mb-hero-size: 44px;
+  --mb-hero-tracking: -.4px;
+  --mb-page-gutter: 20px;
+  --mb-grid-gap: 20px;
+  --mb-page-max: 1728px;
+  /* Implementation extensions: status colors, compact size, spacing, disabled and press */
+  --mb-success: #17613c;
+  --mb-success-bg: #edf7f0;
+  --mb-warning: #76530b;
+  --mb-warning-bg: #fff5dc;
+  --mb-danger: #b42318;
+  --mb-danger-hover: #912018;
+  --mb-danger-bg: #fef0ee;
+  --mb-brand-bg: #edf4ff;
+  --mb-brand-text: #0056d6;
+  --mb-control-height-sm: 36px;
+  --mb-disabled-opacity: .45; /* @kind other */
+  --mb-press-scale: .98; /* @kind other */
+  --mb-space-1: 4px;
+  --mb-space-2: 8px;
+  --mb-space-3: 12px;
+  --mb-space-4: 16px;
+  --mb-space-5: 20px;
+  --mb-space-6: 24px;
+  --mb-space-8: 32px;
+  --mb-space-10: 40px;
+  --mb-space-16: 64px;
+}
+@media (min-width: 768px) { :root { --mb-hero-size: 60px; --mb-hero-tracking: -.6px; --mb-heading-size: 44px; --mb-heading-leading: 48px; --mb-card-title-size: 24px; --mb-card-title-leading: 30px; --mb-card-title-weight: 652; /* @kind font */ } }
+@media (min-width: 1200px) { :root { --mb-hero-size: 80px; } }

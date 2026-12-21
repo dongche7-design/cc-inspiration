@@ -1,0 +1,57 @@
+{
+  "id": "Chart",
+  "label": "占比条",
+  "usage": "在共同分母下比较部分占比，同时显示百分比。",
+  "api": "value, label",
+  "kind": "components",
+  "scenario": "需要比较部分和整体的关系时使用。只看绝对数量时用数据指标。",
+  "refs": [
+    "stats"
+  ],
+  "deps": [],
+  "category": "信息展示",
+  "controls": {
+    "value": [
+      "百分比",
+      63,
+      0,
+      100
+    ],
+    "label": [
+      "标签",
+      "新访客"
+    ]
+  },
+  "exportName": "ProportionBar",
+  "scope": "表达部分占整体的百分比，不承担翻页或进度控制。",
+  "referenceType": null,
+  "classification": "extension",
+  "properties": [
+    {
+      "key": "value",
+      "label": "数值",
+      "type": "number · 0–100"
+    },
+    {
+      "key": "label",
+      "label": "标签",
+      "type": "string"
+    }
+  ],
+  "tokens": [],
+  "tokenRefs": [
+    "semantic.space.tight",
+    "semantic.radius.full"
+  ],
+  "example": "<ProportionBar label={label} value={percentage} />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Chart({ label = '新访客', value = 63 }) {\n  return (\n    <div className=\"stack\">\n      <div className=\"row\">\n        <b>{label}</b>\n        <span className=\"end\">{value}%</span>\n      </div>\n      <div className=\"track\">\n        <div style={{ width: value + '%' }} />\n      </div>\n    </div>\n  )\n}",
+  "bindings": [
+    "semantic.space.tight",
+    "semantic.radius.full"
+  ],
+  "key": "instagram-h5/components/ProportionBar"
+}

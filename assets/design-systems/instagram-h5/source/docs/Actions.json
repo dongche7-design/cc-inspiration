@@ -1,0 +1,39 @@
+{
+  "id": "Actions",
+  "label": "内容操作栏",
+  "usage": "公开反馈在主侧，私人收藏移至末端。",
+  "api": "onComment, onShare",
+  "kind": "modules",
+  "scenario": "公开反馈在主侧，私人收藏移至末端。",
+  "refs": [
+    "feed"
+  ],
+  "deps": [
+    "Reaction",
+    "IconButton",
+    "Bookmark"
+  ],
+  "category": "反馈与操作",
+  "controls": {},
+  "exportName": "Actions",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Actions />",
+  "visible": {
+    "icons": [
+      "heart",
+      "message-circle",
+      "send",
+      "bookmark"
+    ],
+    "media": []
+  },
+  "code": "export function Actions({ onComment, onShare }) {\n  const [shared, set] = state(false)\n  return (\n    <div className=\"row\">\n      <Reaction />\n      <IconButton name=\"message-circle\" label=\"评论\" onClick={onComment} />\n      <IconButton name=\"send\" label=\"分享\" onClick={onShare || (() => set(!shared))} />\n      {shared && <small>已选中</small>}\n      <span className=\"end\">\n        <Bookmark />\n      </span>\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Reaction.active"
+  ],
+  "key": "instagram-h5/modules/Actions",
+  "thumb": "preview/Actions.webp"
+}

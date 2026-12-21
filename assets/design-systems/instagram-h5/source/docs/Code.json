@@ -1,0 +1,53 @@
+{
+  "id": "Code",
+  "label": "验证码输入框",
+  "usage": "短数字串分格显示，保持单一焦点并支持粘贴。",
+  "api": "length, onChange",
+  "kind": "components",
+  "scenario": "输入具有固定长度的数字串时使用。长度不固定时保留连续输入框。",
+  "refs": [
+    "join"
+  ],
+  "deps": [],
+  "category": "输入与筛选",
+  "controls": {
+    "length": [
+      "位数",
+      6,
+      4,
+      8
+    ]
+  },
+  "exportName": "CodeInput",
+  "scope": "固定长度的数字分格，共用一个输入焦点。",
+  "referenceType": null,
+  "classification": "extension",
+  "properties": [
+    {
+      "key": "length",
+      "label": "位数",
+      "type": "number"
+    },
+    {
+      "key": "onChange",
+      "label": "变化回调",
+      "type": "函数"
+    }
+  ],
+  "tokens": [],
+  "tokenRefs": [
+    "semantic.size.field",
+    "semantic.radius.medium"
+  ],
+  "example": "<CodeInput length={6} onChange={setValue} />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Code({ length = 6, onChange }) {\n  let [v, set] = state('')\n  return (\n    <label className=\"row code\">\n      {Array.from({ length }, (_, i) => (\n        <b key={i}>{v[i]}</b>\n      ))}\n      <input\n        value={v}\n        aria-label=\"验证码\"\n        inputMode=\"numeric\"\n        onChange={(e) => {\n          let s = e.target.value.replace(/\\D/g, '').slice(0, length)\n          set(s)\n          onChange?.(s)\n        }}\n      />\n    </label>\n  )\n}",
+  "bindings": [
+    "semantic.size.field",
+    "semantic.radius.medium"
+  ],
+  "key": "instagram-h5/components/CodeInput"
+}

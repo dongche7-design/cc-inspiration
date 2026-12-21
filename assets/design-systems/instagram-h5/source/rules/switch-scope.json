@@ -1,0 +1,72 @@
+{
+  "id": "switch-scope",
+  "group": "Components",
+  "topic": "组件选型",
+  "title": "按切换范围选择控件",
+  "scope": "component",
+  "method": "cross-page",
+  "keywords": [
+    "标签",
+    "筛选",
+    "选项卡",
+    "导航"
+  ],
+  "links": [
+    "Topics",
+    "Tabs",
+    "NavBar"
+  ],
+  "refs": [
+    "search",
+    "reels",
+    "dm"
+  ],
+  "force": "recommended",
+  "basis": "发现页有筛选标签，短视频有顶部切换，两者与消息页均保留顶层导航。",
+  "when": "需要在多个选项间切换",
+  "rule": "同一集合过滤用筛选标签，当前区域切换视图用分页标签，跨顶层任务用底部导航。",
+  "except": "一次性命令使用按钮。",
+  "verify": "切换当前区域时底部导航选中项不变。",
+  "evidence": [
+    {
+      "id": "search",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "search",
+      "locator": "reviews/instagram-ios/scenes.json#search",
+      "observation": "首页 → 探索，搜索框和兴趣标签位于三列媒体网格之上。搜索时出现历史、加载和建议。 搜索框、清空输入、取消链接、筛选标签、添加角标、媒体单元、操作计数、骨架占位、搜索建议行、底部导航",
+      "sources": [
+        "F",
+        "C"
+      ]
+    },
+    {
+      "id": "reels",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "reels",
+      "locator": "reviews/instagram-ios/scenes.json#reels",
+      "observation": "首页进入全屏短视频，顶部切换 Reels 与好友，右侧动作带计数，下方署名、音频和底栏。 分段标题、头像堆叠、点赞按钮、操作计数、更多操作、关注按钮、文案折叠、音频封面、底部导航、底部面板",
+      "sources": [
+        "S",
+        "F"
+      ]
+    },
+    {
+      "id": "dm",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "dm",
+      "locator": "reviews/instagram-ios/scenes.json#dm",
+      "observation": "地图介绍出现后展示消息、请求和分组。账号标题、搜索、便签与消息列表纵向排列。 账号切换、新消息入口、搜索框、头像、头像堆叠、在线标记、未读圆点、便签气泡、筛选标签、消息行、呼叫按钮、引导浮层、主操作按钮、底部导航",
+      "sources": [
+        "S",
+        "F",
+        "B"
+      ]
+    }
+  ]
+}

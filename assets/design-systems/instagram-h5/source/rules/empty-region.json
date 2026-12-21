@@ -1,0 +1,62 @@
+{
+  "id": "empty-region",
+  "group": "Foundations",
+  "topic": "内容",
+  "title": "让空状态说明内容从何而来",
+  "scope": "scene",
+  "method": "implementation",
+  "keywords": [
+    "空态",
+    "无记录",
+    "线性图标",
+    "空状态"
+  ],
+  "links": [
+    "EmptyState",
+    "CommentHistory"
+  ],
+  "refs": [
+    "empty-data",
+    "empty-history"
+  ],
+  "force": "local",
+  "basis": "用户图 3、4 与独立 H5 实现。统计与评论记录均保留上层工具，内容区以线性图形、标题、说明居中呈现。",
+  "when": "当前区域没有记录或需要等待数据",
+  "rule": "以相关的线性图形定位对象，标题说明状态，短说明解释内容何时出现。",
+  "except": "有明确创建动作时可另设功能引导，不将首次引导一律视为空态。",
+  "verify": "检查切换标签仍可用，图标对应当前对象，辅助文案解释来源。",
+  "evidence": [
+    {
+      "id": "empty-data",
+      "product": "instagram-h5",
+      "platform": "H5",
+      "version": "0.5.1",
+      "page": "empty-data",
+      "locator": "docs/EmptyState.json",
+      "observation": "用户图 3。黑色圆框柱形图下接标题与双行说明，保留面板上方的操作。 线性图标、标题、辅助文案",
+      "sources": [
+        "ATT3"
+      ],
+      "sourceKind": "user-attachment",
+      "sourceVersion": null,
+      "sourceKey": "insights-empty",
+      "sourceDigest": "21295e30c75a256b04199770e480c6d1c5d4b17cbad121579bc1395d0bfb4d28"
+    },
+    {
+      "id": "empty-history",
+      "product": "instagram-h5",
+      "platform": "H5",
+      "version": "0.5.1",
+      "page": "empty-history",
+      "locator": "docs/EmptyState.json",
+      "observation": "用户图 4。保留分页，渐变线条圆框内为感叹号，下方说明产生记录的条件。 线性图标、标题、辅助文案",
+      "sources": [
+        "ATT4"
+      ],
+      "sourceKind": "user-attachment",
+      "sourceVersion": null,
+      "sourceKey": "comments-empty",
+      "sourceDigest": "3af0d58802f7eb7b32437d40cc3b8e828a70bd353d7d521d0b5a2d30f8ae9642"
+    }
+  ]
+}

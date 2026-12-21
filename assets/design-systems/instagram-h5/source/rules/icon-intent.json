@@ -1,0 +1,46 @@
+{
+  "id": "icon-intent",
+  "group": "Components",
+  "topic": "组件选型",
+  "title": "先判断是否可操作，再选择图形",
+  "scope": "component",
+  "method": "implementation",
+  "keywords": [
+    "图标",
+    "心形",
+    "爱心",
+    "仅展示",
+    "按钮"
+  ],
+  "links": [
+    "Icon",
+    "IconButton",
+    "Reaction",
+    "Bookmark"
+  ],
+  "refs": [
+    "feed"
+  ],
+  "force": "recommended",
+  "basis": "动态样本包含点赞、计数和收藏。view.jsx 将 Icon 标记为 aria-hidden，两个切换变体复用 IconButton。",
+  "when": "需要用图形提示信息或触发动作",
+  "rule": "仅展示用 Icon。执行动作选 IconButton，再按含义选择图形。",
+  "except": "图形所在容器不能决定行为。需要说明后果时用文字按钮。",
+  "verify": "装饰图形不可聚焦，可操作图形只对应一个按钮。",
+  "evidence": [
+    {
+      "id": "feed",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "feed",
+      "locator": "reviews/instagram-ios/scenes.json#feed",
+      "observation": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。 顶部导航、头像、故事环、添加角标、未读圆点、关注按钮、更多操作、帖子容器、页码圆点、点赞按钮、操作计数、收藏按钮、音量按钮、底部导航",
+      "sources": [
+        "S",
+        "C",
+        "L"
+      ]
+    }
+  ]
+}

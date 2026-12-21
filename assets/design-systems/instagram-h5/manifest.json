@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "id": "instagram-h5",
+  "name": "Instagram H5",
+  "version": "0.5.1",
+  "kind": "implementation",
+  "description": "独立 React 19 实现，适合影像动态、作品网格和内容讨论。",
+  "source": {
+    "url": "https://mobbin.com/screens/2975a033-cbcd-41f4-9a6b-de20fd4779bd",
+    "catalog_id": "instagram-ios",
+    "scope": "归档图标与界面样本的设计观察。迁移建议由 DSC 归纳，取色仅供参考。",
+    "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f"
+  },
+  "guide": "GUIDE.md",
+  "targets": {
+    "react": {
+      "files": {
+        "components": "components.mjs",
+        "css": "theme.css",
+        "api": "assets.json",
+        "example": "courses.jsx",
+        "preview": "index.html",
+        "tokens": "tokens.json",
+        "rules": "knowledge.json",
+        "motion": "motion.json"
+      },
+      "summary": "独立 React 19 实现，适合影像动态、作品网格和内容讨论。",
+      "peer_range": "React 19 + React DOM 19"
+    }
+  },
+  "shared": {
+    "source_manifest": "source/manifest.json",
+    "evidence": "source/evidence.json",
+    "tokens": "tokens.json",
+    "knowledge": "knowledge.json",
+    "motion": "motion.json",
+    "catalog": "assets.json",
+    "notices": "Lucide-LICENSE.txt",
+    "brand": "manifest.json"
+  },
+  "components": [
+    "Button",
+    "IconButton",
+    "Toolbar",
+    "Input",
+    "Code",
+    "Search",
+    "Topics",
+    "NavBar",
+    "Tabs",
+    "Dots",
+    "Row",
+    "Photo",
+    "Avatar",
+    "Badge",
+    "Stat",
+    "Chart",
+    "Sheet"
+  ],
+  "brand": {
+    "id": "instagram-ios",
+    "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+    "scope": "归档图标与界面样本的设计观察。迁移建议由 DSC 归纳，取色仅供参考。",
+    "source": "https://mobbin.com/screens/2975a033-cbcd-41f4-9a6b-de20fd4779bd",
+    "navigationTransfer": "参照私信页，让头像和加粗名称紧邻左侧圆形入口。",
+    "tone": "鲜明、社交、内容优先",
+    "logo": "暖黄、橙红、洋红和紫组成连续渐变。白色等粗轮廓与内部几何留白形成强反差。",
+    "palette": "多色集中于品牌识别，内容界面以黑白灰为主。蓝紫气泡标识消息方向。",
+    "icons": "线性轮廓和圆角折线优先。填充表示特定选中状态，图形和按钮容器分别定义。",
+    "nav": "首页居中展示品牌，两侧是创作和互动。私信页左侧紧邻返回、头像与名字，右侧放通话操作。",
+    "adapt": "用白色单线把新功能画成简洁图形。对话页靠左显示身份，内容区控制渐变用量。",
+    "avoid": "不要复用相机框、镜头和右上角小圆点的布局。",
+    "style": {
+      "format": "dsc.brand-style/v1",
+      "evidence": [
+        {
+          "id": "screen-1",
+          "url": "https://mobbin.com/screens/2975a033-cbcd-41f4-9a6b-de20fd4779bd",
+          "viewport": [
+            632,
+            1370
+          ],
+          "region": [
+            0,
+            0,
+            632,
+            1370
+          ],
+          "coordinateSpace": "image-px",
+          "label": "动态首页",
+          "note": "同版本归档整屏，复核页面中图像、文字与常用操作的视觉职责。尺寸对应原图。",
+          "collectedOn": "2026-12-16"
+        },
+        {
+          "id": "screen-2",
+          "url": "https://mobbin.com/apps/instagram-ios-3aa6c4a6-7200-43f0-81c2-397c22fa1596/c859e2b7-3ce2-470f-abf8-3554c03d0f7f/ui-elements?filter=screenElements.Empty+State",
+          "viewport": [
+            1180,
+            2556
+          ],
+          "region": [
+            0,
+            0,
+            1180,
+            2556
+          ],
+          "coordinateSpace": "image-px",
+          "label": "私信 · 黑胶音乐卡",
+          "note": "同版本归档整屏，复核页面中图像、文字与常用操作的视觉职责。尺寸对应原图。",
+          "collectedOn": "2026-12-16"
+        }
+      ],
+      "rules": [
+        {
+          "id": "observed-color",
+          "dimension": "color",
+          "when": "媒体流与会话中的音频卡",
+          "apply": "多色集中于品牌识别，内容界面以黑白灰为主。蓝紫气泡标识消息方向。",
+          "limit": "依据已核对的 iOS 场景作风格参考。颜色用途需与系统变量核实；原图及角色留在证据中。",
+          "method": "observed",
+          "refs": [
+            "screen-1",
+            "screen-2"
+          ]
+        },
+        {
+          "id": "observed-imagery",
+          "dimension": "imagery",
+          "when": "媒体流与会话中的音频卡",
+          "apply": "内容媒体优先。动态页让照片承担叙事，聊天中的音乐媒体用封面和独立播放控件标记类型。",
+          "limit": "依据已核对的 iOS 场景作风格参考。颜色用途需与系统变量核实；原图及角色留在证据中。",
+          "method": "observed",
+          "refs": [
+            "screen-1",
+            "screen-2"
+          ]
+        }
+      ],
+      "gaps": [
+        "typography",
+        "voice"
+      ]
+    }
+  },
+  "modules": [
+    "MusicCard",
+    "EmptyState",
+    "Post",
+    "Stories",
+    "Carousel",
+    "Actions",
+    "Grid",
+    "ProfileHeader",
+    "Composer",
+    "Comments",
+    "MessageList",
+    "Rail",
+    "Form"
+  ],
+  "templates": [
+    "MusicMessage",
+    "CommentHistory",
+    "Feed",
+    "Profile",
+    "Explore",
+    "Reels",
+    "Inbox",
+    "Discussion",
+    "Story",
+    "Editor",
+    "Signup",
+    "Insights"
+  ],
+  "caveats": [
+    "以 iOS 样本为参考的独立 H5 实现。仅预览页可直接打开，组件开发使用 React 19。",
+    "演示素材与状态仅作示例。保留 Lucide 许可，接入自己的数据和事件。"
+  ],
+  "verification": "DSC instagram-h5 0.5.1 通过源包校验。实际业务需另测。"
+}

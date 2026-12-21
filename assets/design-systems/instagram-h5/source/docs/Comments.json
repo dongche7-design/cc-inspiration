@@ -1,0 +1,44 @@
+{
+  "id": "Comments",
+  "label": "讨论面板",
+  "usage": "保留原内容，读取回复、输入、发送后原位更新。",
+  "api": "title, initial, onClose",
+  "kind": "modules",
+  "scenario": "保留原内容，读取回复、输入、发送后原位更新。",
+  "refs": [
+    "comment"
+  ],
+  "deps": [
+    "Sheet",
+    "Row",
+    "Reaction",
+    "Composer"
+  ],
+  "category": "反馈与操作",
+  "controls": {},
+  "exportName": "Comments",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Comments />",
+  "visible": {
+    "icons": [
+      "heart"
+    ],
+    "media": [
+      0,
+      1
+    ]
+  },
+  "code": "export function Comments({ onClose, title = '评论', initial = ['See you in Italy!', '好美的海岸线'] }) {\n  const [list, set] = state(initial)\n  return (\n    <Sheet title={title} onClose={onClose}>\n      {list.map((note, i) => (\n        <Row\n          key={i}\n          name={people[i % 9]}\n          index={i % 9}\n          note={note}\n          action={<Reaction initial={i + 1} />}\n        />\n      ))}\n      <Composer onSend={(v) => set([...list, v])} />\n    </Sheet>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Avatar.radius",
+    "component.Reaction.active",
+    "semantic.space.tight",
+    "semantic.font.caption",
+    "component.BottomSheet.fill"
+  ],
+  "key": "instagram-h5/modules/Comments",
+  "thumb": "preview/Comments.webp"
+}

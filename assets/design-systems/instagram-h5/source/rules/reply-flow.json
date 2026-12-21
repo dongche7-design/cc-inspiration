@@ -1,0 +1,44 @@
+{
+  "id": "reply-flow",
+  "group": "Patterns",
+  "topic": "页面流程",
+  "title": "从详情进入讨论并完成回复",
+  "scope": "scene",
+  "method": "observed",
+  "keywords": [
+    "评论",
+    "回复",
+    "发送",
+    "讨论"
+  ],
+  "links": [
+    "Feed",
+    "Comments",
+    "Composer",
+    "Discussion"
+  ],
+  "refs": [
+    "comment"
+  ],
+  "force": "local",
+  "basis": "评论入口进入带遮罩的半高面板，可展开并输入发送。",
+  "when": "当前任务是在内容详情中补充回复",
+  "rule": "保持讨论对象可识别，在面板内排列回复列表和输入区。",
+  "except": "原生拖动阈值与键盘避让参数未测得。",
+  "verify": "检查进入、输入、发送和退出，确认回复归到当前对象。",
+  "evidence": [
+    {
+      "id": "comment",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "comment",
+      "locator": "reviews/instagram-ios/scenes.json#comment",
+      "observation": "评论入口 → 遮罩上半高弹层 → 展开 → 输入与发送。另见长按菜单。 底部面板、拖动柄、遮罩、头像、时间戳、点赞按钮、操作计数、回复链接、表情快捷项、文本框、发送按钮、弹出菜单",
+      "sources": [
+        "D",
+        "F"
+      ]
+    }
+  ]
+}

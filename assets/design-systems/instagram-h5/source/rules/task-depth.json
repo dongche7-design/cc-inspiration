@@ -1,0 +1,63 @@
+{
+  "id": "task-depth",
+  "group": "UX",
+  "topic": "UX",
+  "title": "按任务长度决定是否离开原页",
+  "scope": "pattern",
+  "method": "cross-page",
+  "keywords": [
+    "弹层",
+    "评论",
+    "回复",
+    "表单",
+    "分步"
+  ],
+  "links": [
+    "Sheet",
+    "Comments",
+    "Signup",
+    "Form",
+    "Input",
+    "Code",
+    "Discussion"
+  ],
+  "refs": [
+    "comment",
+    "join"
+  ],
+  "force": "recommended",
+  "basis": "评论在底部面板内展开和发送，注册按多个页面推进。",
+  "when": "从详情进入补充输入任务",
+  "rule": "短回复在原内容上打开面板。需要分步校验时按步骤展开，每步保留明确的推进动作。",
+  "except": "复杂表单不要塞入半高面板。",
+  "verify": "取消短任务能回到原内容，长任务能辨认当前输入和下一步。",
+  "evidence": [
+    {
+      "id": "comment",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "comment",
+      "locator": "reviews/instagram-ios/scenes.json#comment",
+      "observation": "评论入口 → 遮罩上半高弹层 → 展开 → 输入与发送。另见长按菜单。 底部面板、拖动柄、遮罩、头像、时间戳、点赞按钮、操作计数、回复链接、表情快捷项、文本框、发送按钮、弹出菜单",
+      "sources": [
+        "D",
+        "F"
+      ]
+    },
+    {
+      "id": "join",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "join",
+      "locator": "reviews/instagram-ios/scenes.json#join",
+      "observation": "加入主页 → 手机号 → 改用邮箱 → 地址建议 → 验证码。另见生日、姓名与密码。 插图组合、主操作按钮、次操作按钮、地区切换、文本框、清空输入、邮箱建议、验证码格、加载指示、密码显隐、复选框、底部链接",
+      "sources": [
+        "S",
+        "U",
+        "F"
+      ]
+    }
+  ]
+}

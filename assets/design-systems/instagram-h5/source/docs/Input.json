@@ -1,0 +1,72 @@
+{
+  "id": "Input",
+  "label": "文本输入框",
+  "usage": "需要保留字段含义时，将标签固定在输入区内。",
+  "api": "label, type, onChange",
+  "kind": "components",
+  "scenario": "录入一个需要保留或提交的字段时使用。即时查找现有内容时用搜索框。",
+  "refs": [
+    "join",
+    "login"
+  ],
+  "deps": [],
+  "category": "输入与筛选",
+  "controls": {
+    "label": [
+      "标签",
+      "电子邮箱"
+    ],
+    "type": [
+      "类型",
+      [
+        "text",
+        "email",
+        "password"
+      ]
+    ]
+  },
+  "exportName": "Input",
+  "scope": "文本录入，保留字段标签。",
+  "referenceType": "Input",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "label",
+      "label": "标签",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "输入类型",
+      "type": "text / email / password 等"
+    },
+    {
+      "key": "onChange",
+      "label": "变化回调",
+      "type": "函数"
+    }
+  ],
+  "tokens": [
+    "height",
+    "radius"
+  ],
+  "tokenRefs": [
+    "component.Input.height",
+    "component.Input.radius",
+    "semantic.color.text.secondary",
+    "semantic.color.text.primary"
+  ],
+  "example": "<Input label={label} onChange={setValue} />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Input({ label = '电子邮箱', type = 'text', onChange }) {\n  return (\n    <label className=\"field\">\n      <small>{label}</small>\n      <input type={type} onChange={(e) => onChange?.(e.target.value)} />\n    </label>\n  )\n}",
+  "bindings": [
+    "component.Input.height",
+    "component.Input.radius",
+    "semantic.color.text.secondary",
+    "semantic.color.text.primary"
+  ],
+  "key": "instagram-h5/components/Input"
+}

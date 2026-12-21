@@ -1,0 +1,46 @@
+{
+  "id": "MessageList",
+  "label": "会话列表",
+  "usage": "按对象组织多条摘要，点击整行进入详情。",
+  "api": "items, onOpen",
+  "kind": "modules",
+  "scenario": "按对象组织多条摘要，点击整行进入详情。",
+  "refs": [
+    "dm"
+  ],
+  "deps": [
+    "Row",
+    "Icon"
+  ],
+  "category": "身份与联系",
+  "controls": {},
+  "exportName": "MessageList",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<MessageList />",
+  "visible": {
+    "icons": [
+      "video"
+    ],
+    "media": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "code": "export function MessageList({\n  items = people.map((name, index) => ({\n    name,\n    index,\n    note: '发来一条消息 · ' + (index + 1) + ' 小时前',\n  })),\n  onOpen,\n}) {\n  return (\n    <div className=\"stack\">\n      {items.map((x, i) => (\n        <Row key={i} {...x} onClick={() => onOpen?.(x, i)} action={<Icon name=\"video\" />} />\n      ))}\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.Avatar.radius",
+    "semantic.space.tight",
+    "semantic.font.caption"
+  ],
+  "key": "instagram-h5/modules/MessageList",
+  "thumb": "preview/MessageList.webp"
+}

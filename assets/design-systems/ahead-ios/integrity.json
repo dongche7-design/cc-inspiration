@@ -1,0 +1,8 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "GUIDE.md": "f09cac0aab660981523935064fd3e9b46f6076a4fa85c150d459cb94e0b87798",
+    "manifest.json": "ad9870832ba41144da02d934498c21dc0220dca7561321baadc327e61bf5793e",
+    "SKILL.md": "aa057824fcd44037f4ac99e11633fb96283cc7759cc899bb919726244f772f1c"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "Form",
+  "label": "单任务表单",
+  "usage": "一次聚焦一个字段，填写后通过主操作推进。",
+  "api": "title, label, action, onSubmit",
+  "kind": "modules",
+  "scenario": "一次聚焦一个字段，填写后通过主操作推进。",
+  "refs": [
+    "join",
+    "login"
+  ],
+  "deps": [
+    "Input",
+    "Button"
+  ],
+  "category": "任务流程",
+  "controls": {
+    "title": [
+      "标题",
+      "加入活动"
+    ],
+    "label": [
+      "字段",
+      "姓名"
+    ],
+    "action": [
+      "按钮",
+      "确定"
+    ]
+  },
+  "exportName": "Form",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Form />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Form({ title = '输入电子邮箱', label = '电子邮箱', action = '下一步', onSubmit }) {\n  const [v, set] = state(''),\n    [ok, done] = state(false)\n  return (\n    <div className=\"stack pad\">\n      <h1>{title}</h1>\n      <Input\n        label={label}\n        onChange={(s) => {\n          set(s)\n          done(false)\n        }}\n      />\n      <Button\n        disabled={!v.trim()}\n        onClick={() => {\n          done(true)\n          onSubmit?.(v)\n        }}\n      >\n        {ok ? '已提交' : action}\n      </Button>\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Button.primary.fill",
+    "component.Button.accent.fill",
+    "component.Button.secondary.fill",
+    "component.Button.height",
+    "component.Button.radius",
+    "component.Button.compactRadius",
+    "semantic.color.text.inverse",
+    "semantic.weight.strong",
+    "component.Input.height",
+    "component.Input.radius",
+    "semantic.color.text.secondary",
+    "semantic.color.text.primary"
+  ],
+  "key": "instagram-h5/modules/Form",
+  "thumb": "preview/Form.webp"
+}

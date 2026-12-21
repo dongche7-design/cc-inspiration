@@ -1,0 +1,1119 @@
+<!doctype html><html lang="zh-CN" data-mb-motion-scope data-mb-reduced="false"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mobbin Style · 页面与动效</title>
+<style id="mb-base-css">/* source: Mobbin public marketing CSS captured 2026-12-03; extensions documented in tokens.json */
+.mb-theme {
+  color-scheme: light;
+  --mb-white: #fff;
+  --mb-ink: #141414;
+  --mb-ink-hover: #262626;
+  --mb-gray-60: #707070;
+  --mb-gray-50: #878787;
+  --mb-blue: #0066ff;
+  --mb-gray-alpha-6: rgb(64 64 64 / 6%);
+  --mb-gray-alpha-8: rgb(64 64 64 / 8%);
+  --mb-bg: var(--mb-white);
+  --mb-surface: var(--mb-gray-alpha-6);
+  --mb-surface-hover: var(--mb-gray-alpha-8);
+  --mb-text: var(--mb-ink);
+  --mb-text-muted: var(--mb-gray-60);
+  --mb-border: var(--mb-gray-alpha-8);
+  --mb-action: var(--mb-ink);
+  --mb-action-hover: var(--mb-ink-hover);
+  --mb-on-action: var(--mb-white);
+  --mb-focus: var(--mb-blue);
+  --mb-radius-pill: 9999px;
+  --mb-radius-card: 24px;
+  --mb-control-height: 44px;
+  --mb-control-padding: 16px;
+  --mb-duration: 150ms; /* @kind other */
+  --mb-ease: cubic-bezier(0, 0, .2, 1); /* @kind other */
+  --mb-shadow-menu: 0 8px 24px #0000001f;
+  --mb-shadow-overlay: 0 12px 80px #00000029;
+  --mb-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; /* @kind font */
+  --mb-body-size: 16px;
+  --mb-body-leading: 22px;
+  --mb-body-weight: 456; /* @kind font */
+  --mb-body-tracking: .2px;
+  --mb-weight-bold: 600; /* @kind font */
+  --mb-card-title-size: 20px;
+  --mb-card-title-leading: 26px;
+  --mb-card-title-weight: 600; /* @kind font */
+  --mb-heading-size: 32px;
+  --mb-heading-leading: 36px;
+  --mb-hero-size: 44px;
+  --mb-hero-tracking: -.4px;
+  --mb-page-gutter: 20px;
+  --mb-grid-gap: 20px;
+  --mb-page-max: 1728px;
+  /* Implementation extensions: status colors, compact size, spacing, disabled and press */
+  --mb-success: #17613c;
+  --mb-success-bg: #edf7f0;
+  --mb-warning: #76530b;
+  --mb-warning-bg: #fff5dc;
+  --mb-danger: #b42318;
+  --mb-danger-hover: #912018;
+  --mb-danger-bg: #fef0ee;
+  --mb-brand-bg: #edf4ff;
+  --mb-brand-text: #0056d6;
+  --mb-control-height-sm: 36px;
+  --mb-disabled-opacity: .45; /* @kind other */
+  --mb-press-scale: .98; /* @kind other */
+  --mb-space-1: 4px;
+  --mb-space-2: 8px;
+  --mb-space-3: 12px;
+  --mb-space-4: 16px;
+  --mb-space-5: 20px;
+  --mb-space-6: 24px;
+  --mb-space-8: 32px;
+  --mb-space-10: 40px;
+  --mb-space-16: 64px;
+}
+@media (min-width: 768px) { .mb-theme { --mb-hero-size: 60px; --mb-hero-tracking: -.6px; --mb-heading-size: 44px; --mb-heading-leading: 48px; --mb-card-title-size: 24px; --mb-card-title-leading: 30px; --mb-card-title-weight: 652; /* @kind font */ } }
+@media (min-width: 1200px) { .mb-theme { --mb-hero-size: 80px; } }
+
+.mb-button, .mb-search, .mb-tabs, .mb-badge, .mb-card, .mb-header { font-family: var(--mb-font); color: var(--mb-text); font-size: var(--mb-body-size); line-height: var(--mb-body-leading); letter-spacing: var(--mb-body-tracking); font-weight: var(--mb-body-weight); }
+.mb-button *, .mb-search *, .mb-tabs *, .mb-badge *, .mb-card *, .mb-header * { box-sizing: border-box; }
+.mb-button { box-sizing: border-box; position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: var(--mb-control-height); padding: 0 var(--mb-control-padding); border: 1px solid transparent; border-radius: var(--mb-radius-pill); font-weight: var(--mb-weight-bold); text-decoration: none; cursor: pointer; vertical-align: middle; flex-shrink: 0; transition: background-color var(--mb-duration) var(--mb-ease), color var(--mb-duration) var(--mb-ease), transform var(--mb-duration) var(--mb-ease); }
+.mb-button__content { display: inline-flex; align-items: center; justify-content: center; gap: var(--mb-space-2); }
+.mb-button__content--hidden { visibility: hidden; }
+.mb-button__loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.mb-button--primary { background: var(--mb-action); color: var(--mb-on-action); }
+.mb-button--secondary { background: var(--mb-surface); }
+.mb-button--ghost { background: transparent; }
+.mb-button--danger { background: var(--mb-danger); color: var(--mb-white); }
+.mb-button--sm { min-height: var(--mb-control-height-sm); padding-inline: var(--mb-space-3); font-size: 14px; line-height: 20px; }
+.mb-button:disabled { opacity: var(--mb-disabled-opacity); cursor: not-allowed; }
+.mb-button[aria-busy="true"] { opacity: 1; cursor: wait; }
+.mb-button:active:not(:disabled) { transform: scale(var(--mb-press-scale)); }
+.mb-button:focus-visible, .mb-icon:focus-visible, .mb-tabs__trigger:focus-visible, .mb-tabs__panel:focus-visible, .mb-header a:focus-visible, .mb-badge__dismiss:focus-visible { outline: 2px solid var(--mb-focus); outline-offset: 3px; }
+.mb-icon-button { width: var(--mb-control-height); padding: 0; }
+.mb-icon-button.mb-button--sm { width: var(--mb-control-height-sm); }
+.mb-icon { display: inline-block; flex-shrink: 0; vertical-align: middle; }
+.mb-sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.mb-card { box-sizing: border-box; border-radius: var(--mb-radius-card); padding: var(--mb-space-6); border: 1px solid transparent; min-width: 0; }
+.mb-card--surface { background: var(--mb-surface); }
+.mb-card--outline { background: var(--mb-bg); border-color: var(--mb-border); }
+.mb-card[data-selected] { box-shadow: inset 0 0 0 2px var(--mb-action); }
+.mb-card__header { display: flex; flex-direction: column; align-items: flex-start; gap: var(--mb-space-3); }
+.mb-card__title { font-size: var(--mb-card-title-size); line-height: var(--mb-card-title-leading); font-weight: var(--mb-card-title-weight); letter-spacing: 0; margin: 0; }
+.mb-card__description { margin: 0; color: var(--mb-text-muted); }
+.mb-card__content { margin-top: var(--mb-space-6); }
+.mb-card__footer { display: flex; align-items: center; flex-wrap: wrap; gap: var(--mb-space-3); margin-top: var(--mb-space-6); }
+.mb-skeleton { min-height: 16px; background: var(--mb-gray-alpha-8); border-radius: var(--mb-radius-pill); animation: mb-pulse 1.8s ease-in-out infinite; }
+.mb-search { width: 100%; min-width: 0; }
+.mb-search__label { display: block; margin-bottom: var(--mb-space-2); font-size: 14px; font-weight: 600; line-height: 20px; }
+.mb-search__control { display: flex; align-items: center; position: relative; min-height: var(--mb-control-height); border: 1px solid transparent; border-radius: var(--mb-radius-pill); background: var(--mb-surface); }
+.mb-search__control:focus-within { outline: 2px solid var(--mb-focus); outline-offset: 3px; }
+.mb-search__control[data-invalid] { border-color: var(--mb-danger); }
+.mb-search__control[data-disabled] { opacity: var(--mb-disabled-opacity); cursor: not-allowed; }
+.mb-search__prefix { position: absolute; left: var(--mb-space-4); color: var(--mb-text-muted); pointer-events: none; }
+.mb-search__input { appearance: none; background: transparent; border: 0; outline: none; border-radius: inherit; width: 100%; min-width: 0; padding: 10px 52px 10px 44px; font: inherit; font-size: max(16px, var(--mb-body-size)); color: var(--mb-text); line-height: 22px; }
+.mb-search__input::placeholder { color: var(--mb-text-muted); opacity: 1; }
+.mb-search__input::-webkit-search-cancel-button { appearance: none; }
+.mb-search__input:disabled { cursor: not-allowed; }
+.mb-search__suffix { position: absolute; right: var(--mb-space-1); display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; color: var(--mb-text-muted); }
+.mb-search__message { margin: var(--mb-space-2) 0 0 var(--mb-space-4); font-size: 14px; line-height: 20px; color: var(--mb-text-muted); }
+.mb-search__message--error { color: var(--mb-danger); }
+.mb-tabs { min-width: 0; }
+.mb-tabs__list { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; padding: var(--mb-space-1); border-radius: var(--mb-radius-pill); background: var(--mb-surface); gap: var(--mb-space-1); }
+.mb-tabs__trigger { display: inline-flex; align-items: center; justify-content: center; gap: var(--mb-space-2); min-height: 36px; border: 0; border-radius: var(--mb-radius-pill); padding: 0 var(--mb-space-4); background: transparent; font: inherit; font-size: 14px; line-height: 20px; font-weight: 600; color: var(--mb-text-muted); cursor: pointer; transition: background-color var(--mb-duration) var(--mb-ease), color var(--mb-duration) var(--mb-ease); }
+.mb-tabs__trigger[aria-selected="true"] { color: var(--mb-on-action); background: var(--mb-action); }
+.mb-tabs__trigger:disabled { opacity: var(--mb-disabled-opacity); cursor: not-allowed; }
+.mb-tabs__panel { padding-top: var(--mb-space-6); }
+.mb-tabs__panel[hidden] { display: none; }
+.mb-badge { display: inline-flex; align-items: center; gap: var(--mb-space-1); width: fit-content; padding: 4px 10px; border-radius: var(--mb-radius-pill); font-size: 12px; line-height: 16px; font-weight: 600; white-space: nowrap; vertical-align: middle; }
+.mb-badge--neutral { background: var(--mb-surface-hover); }
+.mb-badge--brand { color: var(--mb-brand-text); background: var(--mb-brand-bg); }
+.mb-badge--success { color: var(--mb-success); background: var(--mb-success-bg); }
+.mb-badge--warning { color: var(--mb-warning); background: var(--mb-warning-bg); }
+.mb-badge--danger { color: var(--mb-danger); background: var(--mb-danger-bg); }
+.mb-badge__dismiss { position: relative; display: inline-flex; align-items: center; justify-content: center; padding: 0; margin-left: 2px; border: 0; width: 16px; height: 16px; border-radius: var(--mb-radius-pill); color: inherit; background: transparent; cursor: pointer; }
+.mb-badge__dismiss::after { content: ''; position: absolute; inset: -4px; }
+.mb-header { box-sizing: border-box; display: flex; align-items: center; flex-wrap: wrap; gap: var(--mb-space-6); min-height: 80px; width: 100%; background: var(--mb-bg); padding: var(--mb-space-4) var(--mb-page-gutter); }
+.mb-header__brand { color: var(--mb-text); text-decoration: none; font-size: 24px; line-height: 30px; font-weight: 650; letter-spacing: -.6px; }
+.mb-header__menu { display: flex; align-items: center; justify-content: space-between; flex: 1; gap: var(--mb-space-6); }
+.mb-header__nav { display: flex; gap: var(--mb-space-1); }
+.mb-header__nav a { display: flex; align-items: center; min-height: 44px; padding-inline: var(--mb-space-3); border-radius: var(--mb-radius-pill); color: var(--mb-text); text-decoration: none; font-weight: 600; transition: background-color var(--mb-duration) var(--mb-ease); }
+.mb-header__nav a[aria-current] { background: var(--mb-surface); }
+.mb-header__actions { display: flex; align-items: center; gap: var(--mb-space-2); }
+.mb-header__toggle { display: none; margin-left: auto; }
+.mb-spin { animation: mb-spin 900ms linear infinite; }
+@keyframes mb-spin { to { transform: rotate(360deg); } }
+@keyframes mb-pulse { 50% { opacity: .45; } }
+@media (hover: hover) {
+  .mb-button--primary:hover:not(:disabled) { background: var(--mb-action-hover); }
+  .mb-button--secondary:hover:not(:disabled), .mb-button--ghost:hover:not(:disabled), .mb-header__nav a:hover { background: var(--mb-surface-hover); }
+  .mb-button--danger:hover:not(:disabled) { background: var(--mb-danger-hover); }
+  .mb-tabs__trigger:not([aria-selected="true"]):hover:not(:disabled) { background: var(--mb-surface-hover); color: var(--mb-text); }
+  .mb-badge__dismiss:hover { background: var(--mb-gray-alpha-8); }
+}
+@media (max-width: 767px) {
+  .mb-header { gap: var(--mb-space-4); }
+  .mb-header__toggle { display: inline-flex; }
+  .mb-header__menu { display: none; flex-basis: 100%; }
+  .mb-header__menu[data-expanded="true"] { display: flex; flex-direction: column; align-items: stretch; gap: var(--mb-space-4); }
+  .mb-header__nav { flex-direction: column; }
+  .mb-tabs__list { border-radius: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mb-button, .mb-tabs__trigger, .mb-header__nav a { transition: none; }
+  .mb-spin, .mb-skeleton { animation: none; }
+  .mb-button:active:not(:disabled) { transform: none; }
+}
+
+/* HTML-only extensions: opt-in page foundations, no unqualified element resets. */
+.mb-theme { font-family:var(--mb-font); font-size:var(--mb-body-size); line-height:var(--mb-body-leading); font-weight:var(--mb-body-weight); color:var(--mb-text); background:var(--mb-bg); -webkit-font-smoothing:antialiased; }
+.mb-theme [hidden] { display:none !important; }
+.mb-container { max-width:1180px; margin-inline:auto; padding-inline:20px; }
+.mb-section { padding-block:64px; }
+.mb-display { font:652 var(--mb-hero-size)/1.08 var(--mb-font); letter-spacing:var(--mb-hero-tracking); margin:0 0 24px; }
+.mb-heading { font:652 var(--mb-heading-size)/var(--mb-heading-leading) var(--mb-font); letter-spacing:-.4px; margin:0 0 20px; }
+.mb-body { font:var(--mb-body-weight) var(--mb-body-size)/var(--mb-body-leading) var(--mb-font); letter-spacing:var(--mb-body-tracking); }
+.mb-muted { color:var(--mb-text-muted); }
+.mb-stack { display:flex; flex-direction:column; gap:24px; }
+.mb-row { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+.mb-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.mb-link { color:var(--mb-text); text-underline-offset:4px; }
+.mb-link:focus-visible { outline:2px solid var(--mb-focus); outline-offset:3px; }
+.mb-button[aria-disabled=true] { opacity:var(--mb-disabled-opacity); cursor:not-allowed; }
+.mb-icon-slot { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; vertical-align:middle; }
+@media(max-width:767px) { .mb-section { padding-block:40px; } .mb-grid { grid-template-columns:1fr; } }
+</style><style id="mb-motion-css">/* Source-derived hero/reveal/showcase; opt-in loading gate & page-deck are extensions. */
+:where(:root,.mb-theme) {
+  --mb-motion-hero: 500ms; /* @kind other */
+  --mb-motion-stagger: 60ms; /* @kind other */
+  --mb-motion-reveal: 1000ms; /* @kind other */
+  --mb-motion-reveal-ease: cubic-bezier(.19,1,.22,1); /* @kind other */
+  --mb-motion-showcase: 500ms; /* @kind other */
+  --mb-motion-page: 360ms; /* @kind other */
+  --mb-motion-page-exit: 180ms; /* @kind other */
+  --mb-motion-loader-exit: 280ms; /* @kind other */
+}
+.mb-hero-intro { text-align:center; padding:clamp(72px,10vw,144px) 20px 64px; }
+.mb-hero-title { font-family:var(--mb-font); font-size:clamp(36px,6vw,80px); line-height:1.08; font-weight:652; letter-spacing:-.6px; margin:0; }
+.mb-hero-line { display:block; padding:16px; margin:-16px; }
+.mb-hero-support { max-width:620px; margin:28px auto 0; font-size:20px; line-height:28px; color:var(--mb-text-muted); }
+[data-mb-hero-state=playing] .mb-hero-line { animation:mb-hero-title var(--mb-motion-hero) ease backwards; animation-delay:calc(var(--mb-line-index,0) * var(--mb-motion-stagger)); }
+[data-mb-hero-state=playing] .mb-hero-support { animation:mb-hero-support var(--mb-motion-hero) ease both; animation-delay:180ms; }
+.mb-hero-slot { --mb-slot-index:0; /* @kind other */ position:relative; display:inline-block; height:0; width:calc(.85em + .4em); vertical-align:baseline; }
+.mb-hero-slot-inner { position:absolute; left:50%; bottom:-.075em; width:.85em; height:.85em; transform:translateX(-50%); }
+[data-mb-hero-state=playing] .mb-hero-slot { animation:mb-slot-open 260ms cubic-bezier(.16,1,.3,1) both; animation-delay:calc(1400ms + var(--mb-slot-index) * 60ms); }
+[data-mb-hero-state=playing] .mb-hero-slot-inner { animation:mb-slot-in 440ms ease-out both; animation-delay:calc(1490ms + var(--mb-slot-index) * 60ms); }
+.mb-icon-cycle { position:relative; display:inline-block; width:100%; height:100%; border:0; padding:0; border-radius:30%; color:var(--mb-text); background:var(--mb-surface); cursor:pointer; vertical-align:middle; }
+.mb-icon-cycle:focus-visible { outline:2px solid var(--mb-focus); outline-offset:4px; }
+.mb-icon-cycle [data-mb-icon-layer] { display:flex; position:absolute; inset:0; align-items:center; justify-content:center; border-radius:inherit; opacity:0; pointer-events:none; }
+.mb-icon-cycle [data-mb-icon-layer]:first-child { opacity:1; }
+.mb-icon-cycle [data-mb-icon-layer][data-active=false] { opacity:0; }
+.mb-icon-cycle [data-mb-icon-layer][data-active=true] { opacity:1; }
+.mb-icon-cycle .mb-icon { width:55%; height:55%; }
+[data-mb-reveal-state=pending] { opacity:0; transform:translateY(24px); }
+[data-mb-reveal-state=visible] { opacity:1; transform:none; }
+.mb-motion-deck { min-width:0; }
+.mb-scene-stack { display:grid; isolation:isolate; min-width:0; }
+.mb-scene { grid-area:1/1; min-width:0; align-self:start; }
+.mb-scene[hidden] { display:none !important; }
+.mb-scene[aria-hidden=true] { pointer-events:none; }
+.mb-load-gate { position:relative; min-width:0; }
+.mb-load-gate[data-mb-load-state=loading],.mb-load-gate[data-mb-load-state=leaving] { min-height:240px; }
+.mb-page-loader { position:absolute; inset:0; z-index:5; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:20px; background:var(--mb-bg); color:var(--mb-text); border-radius:inherit; min-height:240px; }
+.mb-page-loader[hidden] { display:none !important; }
+.mb-loader-dots { display:flex; align-items:center; gap:8px; }
+.mb-loader-dots>span { width:9px; height:9px; background:var(--mb-action); border-radius:50%; animation:mb-loader-dot 900ms ease-in-out infinite; animation-delay:calc(var(--mb-dot,0) * 120ms); }
+.mb-loader-label { font-family:var(--mb-font); font-size:14px; line-height:20px; color:var(--mb-text-muted); }
+.mb-feature-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; }
+.mb-feature-tile { min-width:0; min-height:320px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; padding:32px; border-radius:var(--mb-radius-card); background:var(--mb-surface); overflow:hidden; }
+.mb-feature-tile[data-mb-span=wide] { grid-column:span 2; }
+.mb-feature-tile__visual { display:grid; place-items:center; min-height:160px; min-width:0; }
+.mb-feature-tile__title { margin:0; font-size:var(--mb-card-title-size); line-height:var(--mb-card-title-leading); font-weight:600; }
+.mb-feature-tile__description { margin:12px 0 0; color:var(--mb-text-muted); font-size:16px; line-height:24px; }
+.mb-feature-split { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.2fr); align-items:center; gap:64px; padding-block:80px; }
+.mb-feature-split[data-mb-reverse=true]>.mb-feature-split__visual { order:-1; }
+.mb-feature-split__visual { min-width:0; padding:32px; border-radius:var(--mb-radius-card); background:var(--mb-surface); }
+.mb-story-rail { display:flex; gap:20px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:thin; padding:4px 4px 20px; }
+.mb-story-card { flex:0 0 min(360px,85%); aspect-ratio:407/504; min-width:0; scroll-snap-align:start; display:flex; flex-direction:column; justify-content:space-between; background:var(--mb-surface); padding:32px; border-radius:var(--mb-radius-card); }
+@keyframes mb-hero-title { from { opacity:.15; filter:blur(8px); transform:translateY(.25em); } }
+@keyframes mb-hero-support { from { opacity:0; filter:blur(8px); transform:translateY(12px); } }
+/* Measured one-off inline-slot width reveal deliberately preserves the source's text reflow. */
+@keyframes mb-slot-open { from { width:.194em; } to { width:1.25em; } }
+@keyframes mb-slot-in { 0% { opacity:0; transform:translateX(-50%) scale(.72); } 45% { opacity:1; transform:translateX(-50%) scale(1.02); } 68% { transform:translateX(-50%) scale(.995); } 85% { transform:translateX(-50%) scale(1.001); } 100% { opacity:1; transform:translateX(-50%) scale(1); } }
+@keyframes mb-loader-dot { 0%,80%,100% { transform:scale(.75); opacity:.35; } 40% { transform:scale(1); opacity:1; } }
+@media(max-width:1199px) { .mb-feature-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .mb-feature-split { gap:32px; } }
+@media(max-width:767px) { .mb-feature-grid { grid-template-columns:1fr; } .mb-feature-tile[data-mb-span=wide] { grid-column:auto; } .mb-feature-tile { padding:24px; min-height:280px; } .mb-feature-split { grid-template-columns:1fr; gap:24px; padding-block:48px; } .mb-feature-split[data-mb-reverse=true]>.mb-feature-split__visual { order:0; } .mb-hero-title { font-size:clamp(30px,8vw,44px); } .mb-hero-support { font-size:16px; line-height:24px; } }
+[data-mb-reduced=true] [data-mb-reveal-state], [data-mb-reduced=true] [data-mb-hero-state] .mb-hero-line, [data-mb-reduced=true] [data-mb-hero-state] .mb-hero-support, [data-mb-reduced=true] .mb-hero-slot, [data-mb-reduced=true] .mb-hero-slot-inner { animation:none !important; opacity:1; transform:none; filter:none; }
+[data-mb-reduced=true] .mb-hero-slot-inner { transform:translateX(-50%); }
+[data-mb-reduced=true] .mb-loader-dots>span { animation:none; opacity:1; transform:none; }
+@media(prefers-reduced-motion:reduce) {
+  [data-mb-reveal-state], [data-mb-hero-state] .mb-hero-line, [data-mb-hero-state] .mb-hero-support, .mb-hero-slot, .mb-hero-slot-inner { animation:none !important; opacity:1; transform:none; filter:none; }
+  .mb-hero-slot-inner { transform:translateX(-50%); }
+  .mb-loader-dots>span { animation:none; opacity:1; transform:none; }
+}
+</style>
+<style>
+*{box-sizing:border-box}body{margin:0}html{scroll-behavior:smooth;scroll-padding-top:108px}.demo-shell{max-width:1180px;margin:auto;padding:0 32px}.demo-top{position:sticky;top:0;z-index:20;border-bottom:1px solid var(--mb-border);background:white}.demo-top .mb-header{max-width:1380px;margin:auto;padding-inline:32px}.demo-top .mb-header__menu{justify-content:flex-end}.motion-tools{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;padding:20px;border-bottom:1px solid var(--mb-border)}.motion-tools .mb-button{font-size:13px}.hero-note{font-size:12px;color:var(--mb-text-muted);text-align:center;margin:20px 0 0}.demo-section{padding:80px 0;border-top:1px solid var(--mb-border)}.eyebrow{font-size:11px;color:var(--mb-text-muted);letter-spacing:1.2px;text-transform:uppercase;margin-bottom:16px}.demo-heading{font-size:44px;line-height:1.12;letter-spacing:-1px;font-weight:652;margin:0 0 20px}.demo-description{max-width:620px;font-size:16px;line-height:26px;color:var(--mb-text-muted);margin:0 0 32px}.demo-subhead{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}.mini-app{width:100%;max-width:230px;min-height:144px;background:white;border-radius:16px;padding:20px;border:1px solid var(--mb-border)}.mini-app__row{display:flex;gap:8px;align-items:center;margin:12px 0}.mini-app__line{height:8px;border-radius:8px;background:var(--mb-surface-hover);flex:1}.mini-app__line.short{max-width:60%}.mini-app__icon{display:grid;place-items:center;background:var(--mb-surface);width:36px;height:36px;border-radius:12px}.mini-app__title{font-size:14px;font-weight:600;margin:0 0 16px}.showcase-area{min-height:180px;display:grid;align-items:center}.tile-caption{font-size:12px;color:var(--mb-text-muted);margin:12px 0 0}.tile-buttons{display:flex;gap:4px;justify-content:center;margin-top:12px}.tile-buttons .mb-button{width:28px;min-height:28px;padding:0}.tile-buttons .mb-icon{width:14px;height:14px}.demo-deck{padding:24px;border:1px solid var(--mb-border);border-radius:24px}.demo-deck__nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:24px}.demo-deck__nav .mb-button[aria-current=page]{background:var(--mb-action);color:white}.demo-page{min-height:400px;padding:40px;background:var(--mb-surface);border-radius:20px}.demo-page h3{font-size:36px;line-height:1.15;margin:16px 0 20px;letter-spacing:-.6px}.demo-page p{max-width:600px;color:var(--mb-text-muted);line-height:26px}.demo-page-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px}.demo-page-card{padding:20px;background:white;border-radius:16px;min-height:100px}.demo-page-card strong{display:block;font-size:20px;margin-top:12px}.demo-deck__footer{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px}.demo-status{min-height:22px;margin:12px 0 0;font-size:12px;line-height:20px;color:var(--mb-text-muted)}.demo-loader-frame{border:1px solid var(--mb-border);border-radius:24px;overflow:hidden;padding:28px;min-height:260px}.demo-loader-frame h3{font-size:24px;margin:0 0 16px}.demo-loader-frame p{color:var(--mb-text-muted);font-size:14px;line-height:24px}.story-top{font-size:13px;letter-spacing:1px}.mb-story-card h3{font-size:28px;line-height:1.3;margin:36px 0 24px}.mb-story-card p{font-size:14px;line-height:24px;color:var(--mb-text-muted)}.timing-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.timing-card{background:var(--mb-surface);border-radius:20px;padding:24px}.timing-card strong{display:block;font-size:28px;margin:12px 0}.timing-card span,.timing-card small{display:block;font-size:12px;line-height:20px;color:var(--mb-text-muted)}details{margin-top:24px}summary{cursor:pointer;font-size:14px}pre{font:12px/1.9 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--mb-surface);border-radius:16px;padding:24px}footer{padding:32px 0;color:var(--mb-text-muted);font-size:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;border-top:1px solid var(--mb-border)}a:focus-visible,summary:focus-visible{outline:2px solid var(--mb-focus);outline-offset:4px}.sr-skip{position:fixed;left:20px;top:-60px;background:#141414;color:white;z-index:99;padding:12px 20px;border-radius:24px}.sr-skip:focus{top:8px}
+@media(max-width:767px){.demo-shell{padding-inline:20px}.demo-top .mb-header{padding-inline:20px}.demo-section{padding-block:48px}.demo-heading{font-size:32px;letter-spacing:-.6px}.demo-subhead{display:block}.demo-subhead .mb-button{margin-bottom:24px}.demo-page{padding:24px;min-height:480px}.demo-page h3{font-size:28px}.demo-page-grid{grid-template-columns:1fr}.demo-page-card{min-height:70px}.demo-deck{padding:16px}.demo-deck__nav .mb-button{font-size:13px;padding-inline:12px}.timing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.motion-tools{padding:16px 20px;justify-content:flex-start;gap:8px}.motion-tools .mb-button{font-size:12px}.demo-loader-frame{padding:24px}.mb-header__brand{font-size:20px}.demo-deck__footer{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}[data-mb-reduced=true]{scroll-behavior:auto}
+</style></head><body class="mb-theme">
+<a href="#main" class="sr-skip">跳到内容</a>
+<div class="demo-top"><header class="mb-header" data-mb-header><a class="mb-header__brand" href="#intro">Mobbin Style / Motion</a><button class="mb-button mb-button--ghost mb-icon-button mb-header__toggle" type="button" data-mb-menu-toggle aria-label="打开导航"><span data-mb-icon="menu"></span></button><div class="mb-header__menu" data-mb-menu><nav class="mb-header__nav" aria-label="动效演示导航"><a href="#modules">模块</a><a href="#pages">翻页</a><a href="#loading">加载</a><a href="#usage">接入</a></nav><div class="mb-header__actions"><span class="mb-badge mb-badge--neutral">HTML + React</span></div></div></header></div>
+<div class="motion-tools"><button class="mb-button mb-button--secondary mb-button--sm" type="button" id="replay-hero"><span data-mb-icon="eye" data-mb-size="16"></span>重播首屏</button><button class="mb-button mb-button--secondary mb-button--sm" type="button" id="replay-loader">首屏加载演示</button><button class="mb-button mb-button--ghost mb-button--sm" type="button" id="reduce-motion" aria-pressed="false">减少动态效果：关</button><span class="mb-badge mb-badge--neutral">首屏 / 模块：官网时序</span><span class="mb-badge mb-badge--neutral">加载 / 翻页：新增能力</span></div>
+<main id="main">
+<div id="intro" class="mb-load-gate" data-mb-load-gate><div class="mb-page-loader" data-mb-loader hidden role="status" tabindex="-1"><div class="mb-loader-dots" aria-hidden="true"><span></span><span style="--mb-dot:1"></span><span style="--mb-dot:2"></span></div><span class="mb-loader-label">正在准备界面 · 演示慢请求</span></div><div data-mb-load-content><section class="mb-hero-intro" data-mb-hero id="hero-demo"><div class="eyebrow">THE PAGE, THE DETAILS, THE FEELING.</div><h1 class="mb-hero-title"><span class="mb-hero-line">让灵感<span class="mb-hero-slot"><span class="mb-hero-slot-inner"><button type="button" class="mb-icon-cycle" data-mb-cycle aria-label="切换灵感图标"><span data-mb-icon-layer><span data-mb-icon="grid"></span></span><span data-mb-icon-layer><span data-mb-icon="heart"></span></span><span data-mb-icon-layer><span data-mb-icon="globe"></span></span></button></span></span>有迹可循。</span><span class="mb-hero-line">让界面<span class="mb-hero-slot"><span class="mb-hero-slot-inner"><button type="button" class="mb-icon-cycle" data-mb-cycle aria-label="切换界面图标"><span data-mb-icon-layer><span data-mb-icon="code"></span></span><span data-mb-icon-layer><span data-mb-icon="file-text"></span></span><span data-mb-icon-layer><span data-mb-icon="settings"></span></span></button></span></span>自然出现。</span><span class="mb-hero-line">让体验<span class="mb-hero-slot"><span class="mb-hero-slot-inner"><button type="button" class="mb-icon-cycle" data-mb-cycle aria-label="切换体验图标"><span data-mb-icon-layer><span data-mb-icon="check"></span></span><span data-mb-icon-layer><span data-mb-icon="bookmark"></span></span><span data-mb-icon-layer><span data-mb-icon="user"></span></span></button></span></span>随时复用。</span></h1><div class="mb-hero-support"><p>把官网的页面节奏，整理成真正能用的组件。<br>标题入场、图标轮换、模块展示与页面过渡。</p><div class="mb-row" style="justify-content:center;margin-top:28px"><a href="#modules" class="mb-button mb-button--primary">查看功能模块</a><a href="#pages" class="mb-button mb-button--secondary">体验页面切换</a></div></div><p class="hero-note">标题 0 / 60 / 120ms · 图标 1400ms 后展开 · 支持重播与减少动态效果</p></section></div></div>
+<div class="demo-shell">
+<section class="demo-section" id="modules"><div class="demo-subhead"><div><div class="eyebrow">01 / SECTION LAYOUTS + REVEAL</div><h2 class="demo-heading">一个系统，覆盖不同的内容。</h2><p class="demo-description">六宫格功能卡、图文分栏与案例横滑。滚动进入视口时，内容按层级依次出现。</p></div><button type="button" class="mb-button mb-button--secondary" id="replay-modules">重播模块入场</button></div><div class="mb-feature-grid" data-mb-reveal-group data-mb-stagger="100"><div data-mb-reveal><article class="mb-feature-tile"><div><h3 class="mb-feature-tile__title">灵感检索</h3><p class="mb-feature-tile__description">用一致的层级与节奏，组织这一类内容。</p></div><div class="mb-motion-deck" data-mb-deck data-mb-value="0" data-mb-preset="showcase"><div class="mb-scene-stack showcase-area"><div class="mb-scene" data-mb-scene="0"><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="search"></span><div class="mini-app__line"></div></div><p class="mini-app__title">灵感检索 · 整理</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="1" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="check"></span><div class="mini-app__line"></div></div><p class="mini-app__title">灵感检索 · 预览</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="2" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="heart"></span><div class="mini-app__line"></div></div><p class="mini-app__title">灵感检索 · 保留</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div></div><div class="tile-buttons"><button class="mb-button mb-button--ghost" type="button" data-mb-go="0" aria-label="灵感检索：整理">1</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="1" aria-label="灵感检索：预览">2</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="2" aria-label="灵感检索：保留">3</button></div></div></article></div><div data-mb-reveal><article class="mb-feature-tile"><div><h3 class="mb-feature-tile__title">界面收藏</h3><p class="mb-feature-tile__description">用一致的层级与节奏，组织这一类内容。</p></div><div class="mb-motion-deck" data-mb-deck data-mb-value="0" data-mb-preset="showcase"><div class="mb-scene-stack showcase-area"><div class="mb-scene" data-mb-scene="0"><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="bookmark"></span><div class="mini-app__line"></div></div><p class="mini-app__title">界面收藏 · 整理</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="1" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="check"></span><div class="mini-app__line"></div></div><p class="mini-app__title">界面收藏 · 预览</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="2" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="heart"></span><div class="mini-app__line"></div></div><p class="mini-app__title">界面收藏 · 保留</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div></div><div class="tile-buttons"><button class="mb-button mb-button--ghost" type="button" data-mb-go="0" aria-label="界面收藏：整理">1</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="1" aria-label="界面收藏：预览">2</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="2" aria-label="界面收藏：保留">3</button></div></div></article></div><div data-mb-reveal><article class="mb-feature-tile"><div><h3 class="mb-feature-tile__title">页面流程</h3><p class="mb-feature-tile__description">用一致的层级与节奏，组织这一类内容。</p></div><div class="mb-motion-deck" data-mb-deck data-mb-value="0" data-mb-preset="showcase"><div class="mb-scene-stack showcase-area"><div class="mb-scene" data-mb-scene="0"><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="list"></span><div class="mini-app__line"></div></div><p class="mini-app__title">页面流程 · 整理</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="1" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="check"></span><div class="mini-app__line"></div></div><p class="mini-app__title">页面流程 · 预览</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="2" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="heart"></span><div class="mini-app__line"></div></div><p class="mini-app__title">页面流程 · 保留</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div></div><div class="tile-buttons"><button class="mb-button mb-button--ghost" type="button" data-mb-go="0" aria-label="页面流程：整理">1</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="1" aria-label="页面流程：预览">2</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="2" aria-label="页面流程：保留">3</button></div></div></article></div><div data-mb-reveal><article class="mb-feature-tile"><div><h3 class="mb-feature-tile__title">组件片段</h3><p class="mb-feature-tile__description">用一致的层级与节奏，组织这一类内容。</p></div><div class="mb-motion-deck" data-mb-deck data-mb-value="0" data-mb-preset="showcase"><div class="mb-scene-stack showcase-area"><div class="mb-scene" data-mb-scene="0"><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="grid"></span><div class="mini-app__line"></div></div><p class="mini-app__title">组件片段 · 整理</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="1" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="check"></span><div class="mini-app__line"></div></div><p class="mini-app__title">组件片段 · 预览</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="2" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="heart"></span><div class="mini-app__line"></div></div><p class="mini-app__title">组件片段 · 保留</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div></div><div class="tile-buttons"><button class="mb-button mb-button--ghost" type="button" data-mb-go="0" aria-label="组件片段：整理">1</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="1" aria-label="组件片段：预览">2</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="2" aria-label="组件片段：保留">3</button></div></div></article></div><div data-mb-reveal><article class="mb-feature-tile"><div><h3 class="mb-feature-tile__title">主题规范</h3><p class="mb-feature-tile__description">用一致的层级与节奏，组织这一类内容。</p></div><div class="mb-motion-deck" data-mb-deck data-mb-value="0" data-mb-preset="showcase"><div class="mb-scene-stack showcase-area"><div class="mb-scene" data-mb-scene="0"><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="settings"></span><div class="mini-app__line"></div></div><p class="mini-app__title">主题规范 · 整理</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="1" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="check"></span><div class="mini-app__line"></div></div><p class="mini-app__title">主题规范 · 预览</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="2" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="heart"></span><div class="mini-app__line"></div></div><p class="mini-app__title">主题规范 · 保留</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div></div><div class="tile-buttons"><button class="mb-button mb-button--ghost" type="button" data-mb-go="0" aria-label="主题规范：整理">1</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="1" aria-label="主题规范：预览">2</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="2" aria-label="主题规范：保留">3</button></div></div></article></div><div data-mb-reveal><article class="mb-feature-tile"><div><h3 class="mb-feature-tile__title">协作交付</h3><p class="mb-feature-tile__description">用一致的层级与节奏，组织这一类内容。</p></div><div class="mb-motion-deck" data-mb-deck data-mb-value="0" data-mb-preset="showcase"><div class="mb-scene-stack showcase-area"><div class="mb-scene" data-mb-scene="0"><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="user"></span><div class="mini-app__line"></div></div><p class="mini-app__title">协作交付 · 整理</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="1" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="check"></span><div class="mini-app__line"></div></div><p class="mini-app__title">协作交付 · 预览</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div><div class="mb-scene" data-mb-scene="2" hidden><div class="mini-app"><div class="mini-app__row"><span class="mini-app__icon" data-mb-icon="heart"></span><div class="mini-app__line"></div></div><p class="mini-app__title">协作交付 · 保留</p><div class="mini-app__row"><div class="mini-app__line"></div></div><div class="mini-app__row"><div class="mini-app__line short"></div></div></div></div></div><div class="tile-buttons"><button class="mb-button mb-button--ghost" type="button" data-mb-go="0" aria-label="协作交付：整理">1</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="1" aria-label="协作交付：预览">2</button><button class="mb-button mb-button--ghost" type="button" data-mb-go="2" aria-label="协作交付：保留">3</button></div></div></article></div></div></section>
+<section class="demo-section" id="pages"><div class="eyebrow">02 / PAGE ENTER + EXIT</div><h2 class="demo-heading">每一次切换，都有清晰的去向。</h2><p class="demo-description">补充的页面转场：新页短距离进入，上一页更快退出。快速连续点击始终落到最后一页，键盘操作即时完成。</p><div class="mb-motion-deck demo-deck" data-mb-deck data-mb-value="overview" id="page-deck"><nav class="demo-deck__nav" aria-label="演示页面"><button type="button" class="mb-button mb-button--secondary" data-mb-go="overview" data-mb-focus="true" aria-current="page">01 概览</button><button type="button" class="mb-button mb-button--secondary" data-mb-go="browse" data-mb-focus="true">02 浏览</button><button type="button" class="mb-button mb-button--secondary" data-mb-go="detail" data-mb-focus="true">03 详情</button></nav><div class="mb-scene-stack"><section class="mb-scene demo-page" data-mb-scene="overview"><span class="mb-badge mb-badge--neutral">OVERVIEW</span><h3 data-mb-scene-focus>从一个清晰的起点开始。</h3><p>用概览页组织信息，帮助用户找到下一步。这里的文案和数据都是组件演示，可替换为你的实际内容。</p><div class="demo-page-grid"><div class="demo-page-card"><span data-mb-icon="grid"></span><strong>资源</strong></div><div class="demo-page-card"><span data-mb-icon="bookmark"></span><strong>收藏</strong></div><div class="demo-page-card"><span data-mb-icon="user"></span><strong>协作</strong></div></div></section><section class="mb-scene demo-page" data-mb-scene="browse" hidden><span class="mb-badge mb-badge--neutral">BROWSE</span><h3 data-mb-scene-focus>让内容拥有自己的层级。</h3><p>卡片、搜索和标签共享同一套视觉基础。进入下一页时使用一致的方向与节奏，浏览仍然轻快。</p><div class="mb-row" style="margin-top:32px"><span class="mb-badge mb-badge--neutral">界面</span><span class="mb-badge mb-badge--neutral">流程</span><span class="mb-badge mb-badge--neutral">组件</span></div></section><section class="mb-scene demo-page" data-mb-scene="detail" hidden><span class="mb-badge mb-badge--success">DETAIL</span><h3 data-mb-scene-focus>细节到位，再开始下一步。</h3><p>这是一页可以替换内容的详情布局。当前层可操作，离场层不可点击，也不会被屏幕阅读器重复朗读。</p><div class="mb-row" style="margin-top:32px"><span data-mb-icon="check-circle" data-mb-size="28"></span><span>已到达最后一页</span></div></section></div><div class="demo-deck__footer"><button class="mb-button mb-button--secondary" type="button" data-mb-go="previous" data-mb-focus="true" disabled>上一页</button><span class="demo-status" id="page-status" role="status">第 1 / 3 页</span><button class="mb-button mb-button--primary" type="button" data-mb-go="next" data-mb-focus="true">下一页</button></div></div></section>
+<section class="mb-feature-split demo-section" id="loading"><div data-mb-reveal><div class="eyebrow">03 / REAL LOADING → READY</div><h2 class="demo-heading">加载完成，<br>内容接着出现。</h2><p class="demo-description">门控由真实 Promise 驱动；资源失败也会释放界面，超时自动收尾。慢请求按钮仅用于演示等待状态。</p><div class="mb-row"><button class="mb-button mb-button--primary" type="button" id="load-data">读取示例数据</button><button class="mb-button mb-button--secondary" type="button" id="slow-data">模拟慢请求</button></div><p class="demo-status" id="load-status" role="status">内容已就绪。</p></div><div class="mb-feature-split__visual" data-mb-reveal><div class="mb-load-gate demo-loader-frame" data-mb-load-gate id="resource-gate"><div class="mb-page-loader" data-mb-loader hidden role="status" tabindex="-1"><div class="mb-loader-dots" aria-hidden="true"><span></span><span style="--mb-dot:1"></span><span style="--mb-dot:2"></span></div><span class="mb-loader-label">正在准备内容</span></div><div data-mb-load-content><span class="mb-badge mb-badge--neutral">RESOURCE READY</span><h3 style="margin-top:24px">可直接复用的页面基础</h3><p>HTML / CSS / JS 与 React 组件，包含规范、Token 和完整接入说明。</p><div class="mb-row"><span data-mb-icon="check-circle"></span><span id="loaded-value">准备就绪</span></div></div></div></div></section>
+<section class="demo-section" id="stories"><div class="eyebrow">04 / CONTENT RAIL</div><h2 class="demo-heading">让不同内容，拥有一致的秩序。</h2><p class="demo-description">案例式卡片横滑布局，使用原生滚动与吸附，不接管手势。以下为版式示例。</p><div class="mb-story-rail" role="region" aria-label="案例卡片布局" tabindex="0"><article class="mb-story-card"><span class="story-top">RESEARCH</span><div><h3>先理解问题，<br>再组织信息。</h3><p>标题、背景与入口保持清晰的阅读顺序。</p></div><span data-mb-icon="search" data-mb-size="28"></span></article><article class="mb-story-card"><span class="story-top">ITERATION</span><div><h3>用可操作的页面，<br>验证每个细节。</h3><p>可重播、可切换，也能检查键盘与减少动态效果。</p></div><span data-mb-icon="grid" data-mb-size="28"></span></article><article class="mb-story-card"><span class="story-top">DELIVERY</span><div><h3>把规范带到<br>下一个项目。</h3><p>从同一入口，选择普通 HTML 或 React。</p></div><span data-mb-icon="code" data-mb-size="28"></span></article></div></section>
+<section class="demo-section" id="usage"><div class="eyebrow">05 / TIMING + PROVENANCE</div><h2 class="demo-heading">每一段动画，都有明确来源。</h2><div class="timing-grid"><div class="timing-card"><span>标题入场 · 官网</span><strong>500ms</strong><small>0 / 60 / 120ms 分行错开</small></div><div class="timing-card"><span>滚动入场 · 官网</span><strong>1000ms</strong><small>上移24px · threshold .2</small></div><div class="timing-card"><span>展示层切换 · 官网</span><strong>500ms</strong><small>上下8px · restScale .98</small></div><div class="timing-card"><span>整页转场 · 新增</span><strong>360ms</strong><small>退出180ms · 键盘即时</small></div></div><p class="demo-status">官网源码已核对；字体与通用图标使用包内替代素材。加载门控和路由式翻页是新增实现，未宣称为官网完整路由源码。</p><details><summary>HTML 接入示例</summary><pre>&lt;link rel=&quot;stylesheet&quot; href=&quot;mobbin.css&quot;&gt;
+&lt;link rel=&quot;stylesheet&quot; href=&quot;mobbin-motion.css&quot;&gt;
+&lt;script src=&quot;mobbin.js&quot; defer&gt;&lt;/script&gt;
+&lt;script src=&quot;mobbin-motion.js&quot; defer&gt;&lt;/script&gt;
+&lt;!-- 显式标记才启用，不接管原页面已有路由。 --&gt;
+&lt;section data-mb-reveal&gt;现有模块内容&lt;/section&gt;
+&lt;div data-mb-deck data-mb-value=&quot;first&quot;&gt;
+  &lt;div class=&quot;mb-scene-stack&quot;&gt;
+    &lt;section class=&quot;mb-scene&quot; data-mb-scene=&quot;first&quot;&gt;第一页&lt;/section&gt;
+    &lt;section class=&quot;mb-scene&quot; data-mb-scene=&quot;second&quot; hidden&gt;第二页&lt;/section&gt;
+  &lt;/div&gt;
+  &lt;button type=&quot;button&quot; data-mb-go=&quot;second&quot;&gt;下一页&lt;/button&gt;
+&lt;/div&gt;</pre></details><details><summary>React 接入示例</summary><pre>import { HeroIntro, HeroLine, HeroIconSlot, Icon, Reveal,
+  MotionDeck, MotionScene, PageTransition, LoadGate } from &#x27;@mtkit/mobbin-ui&#x27;;
+import &#x27;@mtkit/mobbin-ui/styles.css&#x27;;
+
+&lt;Reveal&gt;&lt;YourFeatureModule /&gt;&lt;/Reveal&gt;
+&lt;MotionDeck value={page} preset=&quot;page&quot;&gt;
+  &lt;MotionScene value=&quot;first&quot;&gt;&lt;Overview /&gt;&lt;/MotionScene&gt;
+  &lt;MotionScene value=&quot;second&quot;&gt;&lt;Detail /&gt;&lt;/MotionScene&gt;
+&lt;/MotionDeck&gt;
+// 或接入你已有路由（不替换 router），由 pathname 驱动：
+&lt;PageTransition pageKey={pathname}&gt;{routeContent}&lt;/PageTransition&gt;
+// loading 由你的数据请求状态驱动，绝不强制演示时长：
+&lt;LoadGate loading={pending}&gt;{content}&lt;/LoadGate&gt;</pre></details><p class="demo-status"><a class="mb-link" href="https://mobbin.com/homepage">官网来源</a> · 动画与业务状态分离，默认不拦截链接或替换已有路由。</p></section>
+<footer><span>Mobbin Style · Motion & Layouts 1.1</span><span>CC 的灵感 · Independent implementation</span></footer></div></main>
+<script id="mb-base-runtime">/* Includes selected Lucide icons; see assets/icons/LICENSE. */
+/* Selected Lucide SVG icons. Full attribution and license:
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+*/
+/* Mobbin HTML Kit 1.0.0 — explicit data-mb-* hooks only. No remote dependencies. */
+(function () {
+  'use strict';
+  if (window.MobbinHTML) return;
+  const initialized = new WeakSet();
+  const loadingButtons = new WeakMap();
+  let sequence = 0;
+  const icons = {"alert-circle": "<circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <line x1=\"12\" x2=\"12\" y1=\"8\" y2=\"12\" />\n  <line x1=\"12\" x2=\"12.01\" y1=\"16\" y2=\"16\" />", "arrow-left": "<path d=\"m12 19-7-7 7-7\" />\n  <path d=\"M19 12H5\" />", "arrow-up-right": "<path d=\"M7 7h10v10\" />\n  <path d=\"M7 17 17 7\" />", "bell": "<path d=\"M10.268 21a2 2 0 0 0 3.464 0\" />\n  <path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\" />", "bookmark": "<path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\" />", "check-circle": "<circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"m16 9-5.5 5.5L8 12\" />", "check": "<path d=\"M20 6 9 17l-5-5\" />", "chevron-down": "<path d=\"m6 9 6 6 6-6\" />", "chevron-right": "<path d=\"m9 18 6-6-6-6\" />", "code": "<path d=\"m16 18 6-6-6-6\" />\n  <path d=\"m8 6-6 6 6 6\" />", "copy": "<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\" />\n  <path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\" />", "download": "<path d=\"M12 15V3\" />\n  <path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\" />\n  <path d=\"m7 10 5 5 5-5\" />", "external-link": "<path d=\"M15 3h6v6\" />\n  <path d=\"M10 14 21 3\" />\n  <path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\" />", "eye": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" />\n  <circle cx=\"12\" cy=\"12\" r=\"3\" />", "file-text": "<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\" />\n  <path d=\"M14 2v5a1 1 0 0 0 1 1h5\" />\n  <path d=\"M10 9H8\" />\n  <path d=\"M16 13H8\" />\n  <path d=\"M16 17H8\" />", "filter": "<path d=\"M10 5H3\" />\n  <path d=\"M12 19H3\" />\n  <path d=\"M14 3v4\" />\n  <path d=\"M16 17v4\" />\n  <path d=\"M21 12h-9\" />\n  <path d=\"M21 19h-5\" />\n  <path d=\"M21 5h-7\" />\n  <path d=\"M8 10v4\" />\n  <path d=\"M8 12H3\" />", "globe": "<circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\" />\n  <path d=\"M2 12h20\" />", "grid": "<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\" />\n  <rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\" />", "heart": "<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\" />", "info": "<circle cx=\"12\" cy=\"12\" r=\"10\" />\n  <path d=\"M12 16v-4\" />\n  <path d=\"M12 8h.01\" />", "list": "<path d=\"M3 5h.01\" />\n  <path d=\"M3 12h.01\" />\n  <path d=\"M3 19h.01\" />\n  <path d=\"M8 5h13\" />\n  <path d=\"M8 12h13\" />\n  <path d=\"M8 19h13\" />", "loader": "<path d=\"M21 12a9 9 0 1 1-6.219-8.56\" />", "lock": "<circle cx=\"12\" cy=\"16\" r=\"1\" />\n  <rect x=\"3\" y=\"10\" width=\"18\" height=\"12\" rx=\"2\" />\n  <path d=\"M7 10V7a5 5 0 0 1 10 0v3\" />", "mail": "<path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\" />\n  <rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\" />", "menu": "<path d=\"M4 5h16\" />\n  <path d=\"M4 12h16\" />\n  <path d=\"M4 19h16\" />", "more-horizontal": "<circle cx=\"12\" cy=\"12\" r=\"1\" />\n  <circle cx=\"19\" cy=\"12\" r=\"1\" />\n  <circle cx=\"5\" cy=\"12\" r=\"1\" />", "plus": "<path d=\"M5 12h14\" />\n  <path d=\"M12 5v14\" />", "search": "<path d=\"m21 21-4.34-4.34\" />\n  <circle cx=\"11\" cy=\"11\" r=\"8\" />", "settings": "<path d=\"M14 17H5\" />\n  <path d=\"M19 7h-9\" />\n  <circle cx=\"17\" cy=\"17\" r=\"3\" />\n  <circle cx=\"7\" cy=\"7\" r=\"3\" />", "trash": "<path d=\"M10 11v6\" />\n  <path d=\"M14 11v6\" />\n  <path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\" />\n  <path d=\"M3 6h18\" />\n  <path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\" />", "user": "<circle cx=\"12\" cy=\"8\" r=\"5\" />\n  <path d=\"M20 21a8 8 0 0 0-16 0\" />", "x": "<path d=\"M18 6 6 18\" />\n  <path d=\"m6 6 12 12\" />"};
+  const find = (root, selector) => [root.matches?.(selector) ? root : null, ...root.querySelectorAll(selector)].filter(Boolean);
+  const emit = (node, name, detail, cancelable = false) => node.dispatchEvent(new CustomEvent(name, { bubbles: true, cancelable, detail }));
+  function uniqueId(prefix) { let value; do { value = `mb-${prefix}-${++sequence}`; } while (document.getElementById(value)); return value; }
+
+  function mountIcons(root) {
+    for (const slot of find(root, '[data-mb-icon]')) {
+      const name = slot.dataset.mbIcon;
+      if (!icons[name] || slot.dataset.mbRendered === name) continue;
+      const size = Math.min(256, Math.max(8, Number(slot.dataset.mbSize) || 20));
+      slot.classList.add('mb-icon-slot');
+      slot.innerHTML = `<svg class="mb-icon" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${icons[name]}</svg>`;
+      if (slot.dataset.mbLabel) { slot.setAttribute('role', 'img'); slot.setAttribute('aria-label', slot.dataset.mbLabel); }
+      else if (!slot.hasAttribute('aria-label') && !slot.hasAttribute('aria-labelledby')) slot.setAttribute('aria-hidden', 'true');
+      else slot.setAttribute('role', 'img');
+      slot.dataset.mbRendered = name;
+    }
+  }
+
+  function setLoading(button, active, label = '处理中') {
+    if (!(button instanceof HTMLButtonElement)) throw new TypeError('setLoading requires a native button.');
+    if (active) {
+      if (loadingButtons.has(button)) return;
+      const original = { disabled: button.disabled, label: button.getAttribute('aria-label'), busy: button.getAttribute('aria-busy') };
+      let content = [...button.children].find(child => child.classList.contains('mb-button__content'));
+      if (!content) { content = document.createElement('span'); content.className = 'mb-button__content'; content.append(...button.childNodes); button.append(content); }
+      original.content = content;
+      original.hidden = content.getAttribute('aria-hidden');
+      content.classList.add('mb-button__content--hidden');
+      content.setAttribute('aria-hidden', 'true');
+      const spinner = document.createElement('span'); spinner.className = 'mb-button__loading'; spinner.setAttribute('aria-hidden', 'true');
+      spinner.innerHTML = '<span data-mb-icon="loader" class="mb-spin"></span>';
+      button.append(spinner); original.spinner = spinner; mountIcons(spinner);
+      button.disabled = true; button.setAttribute('aria-busy', 'true'); button.setAttribute('aria-label', label);
+      loadingButtons.set(button, original);
+    } else {
+      const original = loadingButtons.get(button); if (!original) return;
+      original.content.classList.remove('mb-button__content--hidden');
+      if (original.hidden === null) original.content.removeAttribute('aria-hidden'); else original.content.setAttribute('aria-hidden', original.hidden);
+      original.spinner.remove(); button.disabled = original.disabled;
+      for (const [name, value] of [['aria-label', original.label], ['aria-busy', original.busy]]) {
+        if (value === null) button.removeAttribute(name); else button.setAttribute(name, value);
+      }
+      loadingButtons.delete(button);
+    }
+  }
+
+  function syncSearch(search) {
+    const input = search.querySelector('input[type="search"]'); if (!input) return;
+    const clear = search.querySelector('[data-mb-clear]');
+    const spinner = search.querySelector('[data-mb-search-loading]');
+    const busy = search.dataset.mbLoading === 'true';
+    if (clear) { clear.hidden = !input.value || busy; clear.disabled = input.disabled; }
+    if (spinner) spinner.hidden = !busy;
+    const control = search.querySelector('.mb-search__control');
+    if (control) { control.toggleAttribute('data-disabled', input.disabled); control.toggleAttribute('data-invalid', input.getAttribute('aria-invalid') === 'true'); }
+  }
+
+  function setSearchState(search, state) {
+    const input = search.querySelector('input[type="search"]'); if (!input) return;
+    if ('loading' in state) { search.dataset.mbLoading = String(Boolean(state.loading)); input.setAttribute('aria-busy', String(Boolean(state.loading))); }
+    if ('disabled' in state) input.disabled = Boolean(state.disabled);
+    if ('error' in state || 'hint' in state) {
+      let message = search.querySelector('[data-mb-search-message]');
+      if (!message) { message = document.createElement('p'); message.dataset.mbSearchMessage = ''; search.append(message); }
+      if (!message.id) message.id = uniqueId('search-message');
+      if ('error' in state) { search.dataset.mbError = state.error || ''; input.setAttribute('aria-invalid', String(Boolean(state.error))); }
+      if ('hint' in state) search.dataset.mbHint = state.hint || '';
+      const error = search.dataset.mbError || '';
+      message.textContent = error || search.dataset.mbHint || '';
+      message.className = `mb-search__message${error ? ' mb-search__message--error' : ''}`;
+      message.hidden = !message.textContent;
+      if (error) message.setAttribute('role', 'alert'); else message.removeAttribute('role');
+      const described = new Set((input.getAttribute('aria-describedby') || '').split(/\s+/).filter(Boolean));
+      described.delete(message.id); if (!message.hidden) described.add(message.id);
+      if (described.size) input.setAttribute('aria-describedby', [...described].join(' ')); else input.removeAttribute('aria-describedby');
+    }
+    syncSearch(search);
+  }
+
+  function initSearch(search) {
+    const input = search.querySelector('input[type="search"]'); if (!input) return;
+    input.addEventListener('input', () => syncSearch(search));
+    search.querySelector('[data-mb-clear]')?.addEventListener('click', () => {
+      if (input.disabled || search.dataset.mbLoading === 'true') return;
+      input.value = ''; input.dispatchEvent(new Event('input', { bubbles: true })); input.focus();
+    });
+    if (search.dataset.mbSubmit === 'event') input.addEventListener('keydown', event => {
+      if (event.key !== 'Enter' || event.isComposing || event.defaultPrevented) return;
+      event.preventDefault();
+      if (!input.disabled && search.dataset.mbLoading !== 'true') emit(search, 'mb:search', { value: input.value });
+    });
+    syncSearch(search);
+  }
+
+  function initTabs(tabs) {
+    const owned = selector => [...tabs.querySelectorAll(selector)].filter(node => node.closest('[data-mb-tabs]') === tabs);
+    const triggers = owned('[data-mb-tab]'); const panels = owned('[data-mb-panel]');
+    const list = owned('[role="tablist"]')[0]; if (!list || !triggers.length) return;
+    for (const trigger of triggers) {
+      const panel = panels.find(node => node.dataset.mbPanel === trigger.dataset.mbTab); if (!panel) continue;
+      trigger.type = 'button'; trigger.setAttribute('role', 'tab'); if (!trigger.id) trigger.id = uniqueId('tab');
+      if (!panel.id) panel.id = uniqueId('panel');
+      trigger.setAttribute('aria-controls', panel.id); panel.setAttribute('aria-labelledby', trigger.id); panel.setAttribute('role', 'tabpanel');
+      if (!panel.hasAttribute('tabindex')) panel.tabIndex = 0;
+    }
+    const select = (value, notify = true) => {
+      const next = triggers.find(node => node.dataset.mbTab === value && !node.disabled);
+      if (!next) return false;
+      const previousValue = tabs.dataset.mbValue;
+      tabs.dataset.mbValue = value;
+      for (const trigger of triggers) { const selected = trigger === next; trigger.setAttribute('aria-selected', String(selected)); trigger.tabIndex = selected ? 0 : -1; }
+      for (const panel of panels) panel.hidden = panel.dataset.mbPanel !== value;
+      if (notify && value !== previousValue) emit(tabs, 'mb:tabchange', { value, previousValue });
+      return true;
+    };
+    const requested = tabs.dataset.mbValue || triggers.find(node => node.getAttribute('aria-selected') === 'true')?.dataset.mbTab;
+    if (!select(requested, false)) select(triggers.find(node => !node.disabled)?.dataset.mbTab, false);
+    tabs.addEventListener('click', event => {
+      const trigger = event.target.closest('[data-mb-tab]');
+      if (event.defaultPrevented || !triggers.includes(trigger) || trigger.disabled) return;
+      select(trigger.dataset.mbTab);
+    });
+    list.addEventListener('keydown', event => {
+      if (event.defaultPrevented || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+      const available = triggers.filter(node => !node.disabled); const index = available.indexOf(event.target); if (index < 0) return;
+      event.preventDefault();
+      const rtl = getComputedStyle(list).direction === 'rtl';
+      const step = (event.key === 'ArrowRight' ? 1 : -1) * (rtl ? -1 : 1);
+      const nextIndex = event.key === 'Home' ? 0 : event.key === 'End' ? available.length - 1 : (index + step + available.length) % available.length;
+      available.forEach((node, position) => { node.tabIndex = position === nextIndex ? 0 : -1; });
+      available[nextIndex].focus();
+      if (tabs.dataset.mbActivation !== 'manual') select(available[nextIndex].dataset.mbTab);
+    });
+    tabs.addEventListener('mb:select', event => { if (event.target === tabs) select(event.detail?.value); });
+  }
+
+  function initHeader(header) {
+    const toggle = header.querySelector('[data-mb-menu-toggle]'); const menu = header.querySelector('[data-mb-menu]');
+    if (!toggle || !menu) return;
+    if (!menu.id) menu.id = uniqueId('menu');
+    toggle.setAttribute('aria-controls', menu.id);
+    const setExpanded = expanded => { toggle.setAttribute('aria-expanded', String(expanded)); toggle.setAttribute('aria-label', expanded ? (toggle.dataset.mbCloseLabel || '关闭导航') : (toggle.dataset.mbOpenLabel || '打开导航')); menu.dataset.expanded = String(expanded); };
+    setExpanded(false);
+    toggle.addEventListener('click', () => setExpanded(toggle.getAttribute('aria-expanded') !== 'true'));
+    header.addEventListener('keydown', event => { if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true' && !event.defaultPrevented) { setExpanded(false); toggle.focus(); } });
+    const media = window.matchMedia('(min-width: 768px)');
+    media.addEventListener('change', () => {
+      if (media.matches) { if (document.activeElement === toggle) menu.querySelector('a,button')?.focus(); setExpanded(false); }
+      else if (menu.contains(document.activeElement)) toggle.focus();
+    });
+    menu.addEventListener('click', event => { if (event.target.closest('a') && !event.defaultPrevented) { setExpanded(false); if (!media.matches) toggle.focus(); } });
+  }
+
+  function init(root = document) {
+    mountIcons(root);
+    const definitions = [['[data-mb-search]',initSearch],['[data-mb-tabs]',initTabs],['[data-mb-header]',initHeader]];
+    for (const [selector, setup] of definitions) for (const node of find(root, selector)) { if (!initialized.has(node)) { initialized.add(node); setup(node); } }
+    for (const dismiss of find(root, '[data-mb-dismiss]')) if (!initialized.has(dismiss)) {
+      initialized.add(dismiss);
+      dismiss.addEventListener('click', () => {
+        const badge = dismiss.closest('.mb-badge'); if (!badge) return;
+        if (!emit(badge, 'mb:beforedismiss', { badge }, true)) return;
+        const next = badge.nextElementSibling;
+        emit(badge, 'mb:dismiss', { text: badge.textContent.trim() }); badge.remove();
+        if (next?.matches('button,a[href],input,[tabindex="0"]')) next.focus();
+      });
+    }
+  }
+  window.MobbinHTML = { version: '1.0.0', init, setLoading, setSearchState, iconNames: Object.keys(icons), selectTab: (tabs, value) => emit(tabs,'mb:select',{value}) };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', () => init(), { once: true }); else init();
+})();
+</script><script id="mb-motion-runtime">(() => {
+  // designs/mobbin-motion-kit/core.js
+  function reducedMotion(node) {
+    return node.closest('[data-mb-reduced="true"]') !== null || Boolean(node.ownerDocument.defaultView?.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
+  }
+  function observePreferences(node, callback) {
+    const media = node.ownerDocument.defaultView?.matchMedia?.("(prefers-reduced-motion: reduce)");
+    media?.addEventListener("change", callback);
+    const observer = typeof MutationObserver === "undefined" ? null : new MutationObserver(callback);
+    const scope = node.closest("[data-mb-motion-scope]") || node.ownerDocument.documentElement;
+    observer?.observe(scope, { attributes: true, attributeFilter: ["data-mb-reduced"] });
+    return () => {
+      media?.removeEventListener("change", callback);
+      observer?.disconnect();
+    };
+  }
+  function tween(node, frames, options) {
+    if (reducedMotion(node) || !node.animate) return { finished: Promise.resolve(), cancel() {
+    } };
+    const animation = node.animate(frames, { fill: "both", ...options });
+    return { finished: animation.finished.catch(() => {
+    }), cancel: () => animation.cancel() };
+  }
+  function dispatch(node, name, detail) {
+    node.dispatchEvent(new CustomEvent(name, { bubbles: true, detail }));
+  }
+  function createReveal(node, options = {}) {
+    let observer;
+    let animation;
+    let destroyed = false;
+    let visible = false;
+    const duration = options.duration ?? 1e3, delay = options.delay ?? 0;
+    function finish() {
+      visible = true;
+      observer?.disconnect();
+      animation?.cancel();
+      node.dataset.mbRevealState = "visible";
+    }
+    function show(instant = false) {
+      if (destroyed || visible) return;
+      visible = true;
+      observer?.disconnect();
+      node.dataset.mbRevealState = "visible";
+      if (!instant && !reducedMotion(node)) {
+        animation = tween(node, [{ opacity: 0, transform: "translateY(24px)" }, { opacity: 1, transform: "translateY(0)" }], { duration, delay, easing: "cubic-bezier(0.19,1,0.22,1)" });
+        const pending = animation;
+        pending.finished.then(() => pending.cancel());
+      }
+    }
+    function replay() {
+      observer?.disconnect();
+      animation?.cancel();
+      visible = false;
+      if (reducedMotion(node) || typeof IntersectionObserver === "undefined") {
+        finish();
+        return;
+      }
+      node.dataset.mbRevealState = "pending";
+      observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) show();
+      }, { threshold: options.threshold ?? 0.2 });
+      observer.observe(node);
+    }
+    const onFocus = finish;
+    node.addEventListener("focusin", onFocus);
+    const stopPreferences = observePreferences(node, () => {
+      if (reducedMotion(node)) finish();
+    });
+    replay();
+    return { replay, finish, destroy() {
+      destroyed = true;
+      observer?.disconnect();
+      animation?.cancel();
+      stopPreferences();
+      node.removeEventListener("focusin", onFocus);
+      delete node.dataset.mbRevealState;
+    } };
+  }
+  function createIconCycle(node, options = {}) {
+    const layers = [...node.querySelectorAll("[data-mb-icon-layer]")];
+    let index = 0;
+    let timer;
+    let animations = [];
+    let inView = true;
+    let hovering = false;
+    let destroyed = false;
+    const delay = options.firstDelay ?? 2540, interval = options.interval ?? 2040;
+    const clear = () => {
+      clearTimeout(timer);
+      animations.forEach((animation) => animation.cancel());
+      animations = [];
+    };
+    function schedule(wait = interval) {
+      clearTimeout(timer);
+      if (options.autoplay === false || destroyed || layers.length < 2 || !inView || hovering || node.ownerDocument.hidden || reducedMotion(node)) return;
+      timer = setTimeout(() => {
+        advance();
+        schedule();
+      }, wait);
+    }
+    function advance(instant = false) {
+      if (layers.length < 2) return;
+      clear();
+      const previous = layers[index];
+      index = (index + 1) % layers.length;
+      const next = layers[index];
+      layers.forEach((layer, position) => {
+        layer.dataset.active = String(position === index);
+      });
+      if (!instant && !reducedMotion(node)) {
+        animations = [
+          tween(previous, [{ opacity: 1, transform: "scale(1)" }, { opacity: 0, transform: "scale(.78)" }], { duration: 240, easing: "ease-out" }),
+          tween(next, [{ opacity: 0, transform: "scale(.72)", offset: 0 }, { opacity: 1, transform: "scale(1.02)", offset: 0.45 }, { opacity: 1, transform: "scale(.995)", offset: 0.68 }, { opacity: 1, transform: "scale(1.001)", offset: 0.85 }, { opacity: 1, transform: "scale(1)", offset: 1 }], { duration: 440, easing: "ease-out" })
+        ];
+        const pending = animations;
+        Promise.all(pending.map((animation) => animation.finished)).then(() => pending.forEach((animation) => animation.cancel()));
+      }
+    }
+    layers.forEach((layer, position) => {
+      layer.dataset.active = String(position === index);
+      layer.setAttribute("aria-hidden", "true");
+    });
+    const click = (event) => {
+      advance(event.detail === 0);
+      schedule();
+    };
+    const pause = () => {
+      hovering = true;
+      clearTimeout(timer);
+    };
+    const resume = () => {
+      hovering = false;
+      schedule();
+    };
+    const visibility = () => node.ownerDocument.hidden ? clearTimeout(timer) : schedule();
+    node.addEventListener("click", click);
+    node.addEventListener("pointerenter", pause);
+    node.addEventListener("pointerleave", resume);
+    node.addEventListener("focusin", pause);
+    node.addEventListener("focusout", resume);
+    node.ownerDocument.addEventListener("visibilitychange", visibility);
+    const stopPreferences = observePreferences(node, () => {
+      clear();
+      schedule();
+    });
+    const observer = typeof IntersectionObserver === "undefined" ? null : new IntersectionObserver((entries) => {
+      inView = entries.some((entry) => entry.isIntersecting);
+      if (inView) schedule(delay);
+      else clearTimeout(timer);
+    });
+    observer?.observe(node);
+    schedule(delay);
+    return { next: () => {
+      advance();
+      schedule();
+    }, destroy() {
+      destroyed = true;
+      clear();
+      observer?.disconnect();
+      stopPreferences();
+      node.removeEventListener("click", click);
+      node.removeEventListener("pointerenter", pause);
+      node.removeEventListener("pointerleave", resume);
+      node.removeEventListener("focusin", pause);
+      node.removeEventListener("focusout", resume);
+      node.ownerDocument.removeEventListener("visibilitychange", visibility);
+    } };
+  }
+  function createHero(node) {
+    let destroyed = false;
+    let cycles = [];
+    let timer;
+    let nextCycle = 0;
+    let paused = false;
+    let inView = true;
+    const slots = [...node.querySelectorAll("[data-mb-cycle]")];
+    node.querySelectorAll(".mb-hero-line").forEach((line, index) => line.style.setProperty("--mb-line-index", String(index)));
+    node.querySelectorAll(".mb-hero-slot").forEach((slot, index) => slot.style.setProperty("--mb-slot-index", String(index)));
+    function replay() {
+      if (destroyed) return;
+      clearTimeout(timer);
+      cycles.forEach((cycle) => cycle.destroy());
+      cycles = [];
+      nextCycle = 0;
+      delete node.dataset.mbHeroState;
+      void node.offsetWidth;
+      node.dataset.mbHeroState = reducedMotion(node) ? "static" : "playing";
+      cycles = slots.map((cycle) => createIconCycle(cycle, { autoplay: false }));
+      schedule(2540);
+    }
+    function schedule(delay = 2040) {
+      clearTimeout(timer);
+      if (destroyed || paused || !inView || !cycles.length || node.ownerDocument.hidden || reducedMotion(node)) return;
+      timer = setTimeout(() => {
+        cycles[nextCycle % cycles.length].next();
+        nextCycle++;
+        schedule();
+      }, delay);
+    }
+    const pause = () => {
+      paused = true;
+      clearTimeout(timer);
+    };
+    const resume = () => {
+      paused = false;
+      schedule();
+    };
+    const visibility = () => node.ownerDocument.hidden ? clearTimeout(timer) : schedule();
+    slots.forEach((slot) => {
+      slot.addEventListener("pointerenter", pause);
+      slot.addEventListener("pointerleave", resume);
+      slot.addEventListener("focusin", pause);
+      slot.addEventListener("focusout", resume);
+    });
+    node.ownerDocument.addEventListener("visibilitychange", visibility);
+    const observer = typeof IntersectionObserver === "undefined" ? null : new IntersectionObserver((entries) => {
+      inView = entries.some((entry) => entry.isIntersecting);
+      if (inView) schedule(nextCycle === 0 ? 2540 : 2040);
+      else clearTimeout(timer);
+    });
+    observer?.observe(node);
+    const stopPreferences = observePreferences(node, replay);
+    replay();
+    return { replay, destroy() {
+      destroyed = true;
+      clearTimeout(timer);
+      cycles.forEach((cycle) => cycle.destroy());
+      stopPreferences();
+      observer?.disconnect();
+      node.ownerDocument.removeEventListener("visibilitychange", visibility);
+      slots.forEach((slot) => {
+        slot.removeEventListener("pointerenter", pause);
+        slot.removeEventListener("pointerleave", resume);
+        slot.removeEventListener("focusin", pause);
+        slot.removeEventListener("focusout", resume);
+      });
+      delete node.dataset.mbHeroState;
+    } };
+  }
+  function createSceneDeck(node, options = {}) {
+    const scenes = [...node.querySelectorAll("[data-mb-scene]")].filter((scene) => scene.closest("[data-mb-deck]") === node);
+    let animations = [];
+    let revision = 0;
+    let destroyed = false;
+    let value = options.value ?? node.dataset.mbValue ?? scenes.find((scene) => !scene.hidden)?.dataset.mbScene;
+    if (!scenes.some((scene) => scene.dataset.mbScene === value)) value = scenes[0]?.dataset.mbScene;
+    const setInactive = (scene, inactive) => {
+      scene.setAttribute("aria-hidden", String(inactive));
+      scene.inert = inactive;
+      scene.toggleAttribute("inert", inactive);
+    };
+    function settle() {
+      animations.forEach((animation) => animation.cancel());
+      animations = [];
+      scenes.forEach((scene) => {
+        const inactive = scene.dataset.mbScene !== value;
+        scene.hidden = inactive;
+        setInactive(scene, inactive);
+      });
+      node.setAttribute("aria-busy", "false");
+    }
+    function focusScene(scene) {
+      const heading = scene.querySelector("[data-mb-scene-focus],h1,h2,h3") || scene;
+      const previous = heading.getAttribute("tabindex");
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+      if (previous === null) heading.removeAttribute("tabindex");
+      else heading.setAttribute("tabindex", previous);
+    }
+    async function go(nextValue, settings = {}) {
+      nextValue = String(nextValue);
+      const next = scenes.find((scene) => scene.dataset.mbScene === String(nextValue));
+      if (destroyed || !next || nextValue === value) return false;
+      const previous = scenes.find((scene) => scene.dataset.mbScene === value);
+      const from = value, previousIndex = scenes.indexOf(previous), nextIndex = scenes.indexOf(next);
+      const request = ++revision;
+      const direction = settings.direction ?? (nextIndex >= previousIndex ? 1 : -1);
+      animations.forEach((animation) => animation.cancel());
+      animations = [];
+      value = String(nextValue);
+      node.dataset.mbValue = value;
+      scenes.forEach((scene) => {
+        scene.hidden = scene !== previous && scene !== next;
+        setInactive(scene, scene !== next);
+      });
+      const mustMoveFocus = previous?.contains(node.ownerDocument.activeElement) || settings.focus;
+      if (mustMoveFocus) focusScene(next);
+      dispatch(node, "mb:scenechange", { from, value, direction });
+      if (settings.instant || reducedMotion(node) || !next.animate) {
+        settle();
+        dispatch(node, "mb:sceneend", { value });
+        return true;
+      }
+      node.setAttribute("aria-busy", "true");
+      const showcase = (options.preset ?? node.dataset.mbPreset) === "showcase";
+      const duration = options.duration ?? (showcase ? 500 : 360);
+      const easing = showcase ? "cubic-bezier(0.22,1,0.36,1)" : "cubic-bezier(0.32,0.72,0,1)";
+      const inTransform = showcase ? "translateY(8px) scale(.98)" : `translateX(${24 * direction}px)`;
+      const outTransform = showcase ? "translateY(-8px) scale(.98)" : `translateX(${-12 * direction}px)`;
+      animations = [tween(next, [{ opacity: 0, transform: inTransform }, { opacity: 1, transform: "none" }], { duration, easing })];
+      if (previous) animations.push(tween(previous, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: outTransform }], { duration: showcase ? duration : Math.min(180, duration), easing: "ease-out" }));
+      const pending = animations;
+      await Promise.all(pending.map((animation) => animation.finished));
+      if (destroyed || request !== revision) return false;
+      settle();
+      dispatch(node, "mb:sceneend", { value });
+      return true;
+    }
+    const click = (event) => {
+      const control = event.target.closest("[data-mb-go]");
+      if (event.defaultPrevented || !control || control.closest("[data-mb-deck]") !== node || control.disabled) return;
+      if (control.tagName === "A") return;
+      const target = control.dataset.mbGo;
+      const index = scenes.findIndex((scene) => scene.dataset.mbScene === value);
+      const next = target === "next" ? scenes[index + 1] : target === "previous" ? scenes[index - 1] : scenes.find((scene) => scene.dataset.mbScene === target);
+      if (next) go(next.dataset.mbScene, { instant: event.detail === 0, focus: control.dataset.mbFocus === "true" });
+    };
+    const stopPreferences = observePreferences(node, () => {
+      if (reducedMotion(node)) {
+        revision++;
+        settle();
+      }
+    });
+    node.dataset.mbValue = value ?? "";
+    settle();
+    if (options.controls !== false) node.addEventListener("click", click);
+    return { go, get value() {
+      return value;
+    }, destroy() {
+      destroyed = true;
+      revision++;
+      settle();
+      stopPreferences();
+      node.removeEventListener("click", click);
+    } };
+  }
+  function createLoadGate(node, options = {}) {
+    const overlay = node.querySelector("[data-mb-loader]"), content = node.querySelector("[data-mb-load-content]");
+    let timeout;
+    let animation;
+    let version = 0;
+    let destroyed = false;
+    let restoreFocus;
+    function unlock() {
+      clearTimeout(timeout);
+      animation?.cancel();
+      if (overlay) overlay.hidden = true;
+      if (content) {
+        content.inert = false;
+        content.removeAttribute("inert");
+        content.removeAttribute("aria-busy");
+      }
+      node.dataset.mbLoadState = "ready";
+      if (restoreFocus?.isConnected) restoreFocus.focus({ preventScroll: true });
+      restoreFocus = null;
+    }
+    function start() {
+      if (destroyed) return;
+      version++;
+      clearTimeout(timeout);
+      animation?.cancel();
+      node.dataset.mbLoadState = "loading";
+      if (overlay) overlay.hidden = false;
+      if (content) {
+        if (content.contains(node.ownerDocument.activeElement)) {
+          restoreFocus = node.ownerDocument.activeElement;
+          overlay?.focus({ preventScroll: true });
+        }
+        content.inert = true;
+        content.setAttribute("inert", "");
+        content.setAttribute("aria-busy", "true");
+      }
+      timeout = setTimeout(() => {
+        dispatch(node, "mb:loadtimeout", {});
+        ready();
+      }, options.maxWait ?? 1e4);
+    }
+    async function ready() {
+      if (destroyed || node.dataset.mbLoadState === "ready") return;
+      const request = ++version;
+      clearTimeout(timeout);
+      node.dataset.mbLoadState = "leaving";
+      if (overlay) {
+        animation = tween(overlay, [{ opacity: 1, transform: "translateY(0)" }, { opacity: 0, transform: "translateY(-12px)" }], { duration: options.exitDuration ?? 280, easing: "cubic-bezier(0.32,0.72,0,1)" });
+        await animation.finished;
+      }
+      if (destroyed || request !== version) return;
+      unlock();
+      dispatch(node, "mb:ready", {});
+    }
+    async function waitFor(promise) {
+      start();
+      const request = version;
+      await Promise.resolve(promise).catch((error) => dispatch(node, "mb:loaderror", { error }));
+      if (request === version && !destroyed) await ready();
+    }
+    const stopPreferences = observePreferences(node, () => {
+      if (reducedMotion(node) && node.dataset.mbLoadState === "leaving") {
+        version++;
+        unlock();
+        dispatch(node, "mb:ready", {});
+      }
+    });
+    unlock();
+    return { start, ready, waitFor, destroy() {
+      destroyed = true;
+      version++;
+      stopPreferences();
+      unlock();
+    } };
+  }
+
+  // designs/mobbin-motion-kit/html-entry.js
+  var controllers = /* @__PURE__ */ new WeakMap();
+  var matches = (root, selector) => [root.matches?.(selector) ? root : null, ...root.querySelectorAll(selector)].filter(Boolean);
+  function init(root = document) {
+    const definitions = [
+      ["[data-mb-hero]", (node) => createHero(node)],
+      ["[data-mb-reveal]", (node) => {
+        const group = node.closest("[data-mb-reveal-group]");
+        const siblings = group ? [...group.querySelectorAll("[data-mb-reveal]")].filter((item) => item.closest("[data-mb-reveal-group]") === group) : [];
+        return createReveal(node, { delay: Number(node.dataset.mbDelay ?? Math.max(0, siblings.indexOf(node)) * Number(group?.dataset.mbStagger ?? 100)) });
+      }],
+      ["[data-mb-deck]", (node) => createSceneDeck(node)],
+      ["[data-mb-load-gate]", (node) => {
+        const gate = createLoadGate(node);
+        if (node.dataset.mbAutoLoad === "true") gate.waitFor(Promise.all([document.fonts?.ready, document.readyState === "complete" ? Promise.resolve() : new Promise((resolve) => window.addEventListener("load", resolve, { once: true }))]));
+        return gate;
+      }],
+      ["[data-mb-cycle]", (node) => node.closest("[data-mb-hero]") ? null : createIconCycle(node)]
+    ];
+    for (const [selector, create] of definitions) for (const node of matches(root, selector)) {
+      if (controllers.has(node)) continue;
+      const controller2 = create(node);
+      if (controller2) controllers.set(node, controller2);
+    }
+  }
+  function controller(node) {
+    return controllers.get(node);
+  }
+  function destroy(root) {
+    for (const node of matches(root, "[data-mb-hero],[data-mb-reveal],[data-mb-deck],[data-mb-load-gate],[data-mb-cycle]")) {
+      controllers.get(node)?.destroy();
+      controllers.delete(node);
+    }
+  }
+  window.MobbinMotion = { version: "1.1.0", init, controller, destroy, createHero, createReveal, createSceneDeck, createLoadGate, reducedMotion };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", () => init(), { once: true });
+  else init();
+})();
+</script><script id="mb-motion-tokens" type="application/json">{
+  "version": "1.1.0",
+  "sourceUrl": "https://mobbin.com/homepage",
+  "capturedAt": "2026-12-04",
+  "tokens": {
+    "hero.line.duration": {
+      "value": 500,
+      "unit": "ms",
+      "origin": "source",
+      "source": "1k6xfzf-m3k_2.css .heroTitleLine"
+    },
+    "hero.line.stagger": {
+      "value": 60,
+      "unit": "ms",
+      "origin": "source",
+      "source": "heroTitleLineSecond/Third delays 60/120ms"
+    },
+    "hero.support.delay": {
+      "value": 180,
+      "unit": "ms",
+      "origin": "source",
+      "source": "heroSupportingReveal"
+    },
+    "hero.blur": {
+      "value": 8,
+      "unit": "px",
+      "origin": "source",
+      "source": "titleReveal/supportingReveal keyframes"
+    },
+    "hero.icon.openDelay": {
+      "value": 1400,
+      "unit": "ms",
+      "origin": "source",
+      "source": "0qj3ecqz__fed.js HeroTextAnimation/v"
+    },
+    "hero.icon.openDuration": {
+      "value": 260,
+      "unit": "ms",
+      "origin": "source",
+      "source": "hero-slot-open"
+    },
+    "hero.icon.enterDelay": {
+      "value": 90,
+      "unit": "ms",
+      "origin": "source",
+      "source": "hero-slot-inner animationDelay"
+    },
+    "hero.icon.duration": {
+      "value": 440,
+      "unit": "ms",
+      "origin": "source",
+      "source": "0xqyn8hc8g_i9.js module590687"
+    },
+    "hero.icon.firstCycle": {
+      "value": 2540,
+      "unit": "ms",
+      "origin": "source",
+      "source": "HeroTextAnimation E useRef2540"
+    },
+    "hero.icon.cycleInterval": {
+      "value": 2040,
+      "unit": "ms",
+      "origin": "source",
+      "source": "440+1600"
+    },
+    "reveal.duration": {
+      "value": 1000,
+      "unit": "ms",
+      "origin": "source",
+      "source": "1lnxq14d6rp2p.js module673195"
+    },
+    "reveal.offset": {
+      "value": 24,
+      "unit": "px",
+      "origin": "source",
+      "source": "Reveal translateY24"
+    },
+    "reveal.threshold": {
+      "value": 0.2,
+      "origin": "source",
+      "source": "useRevealOnScroll IntersectionObserver"
+    },
+    "reveal.ease": {
+      "value": "cubic-bezier(0.19,1,0.22,1)",
+      "origin": "source",
+      "source": "ENTRANCE_EASE"
+    },
+    "showcase.duration": {
+      "value": 500,
+      "unit": "ms",
+      "origin": "source",
+      "source": "0qj3ecqz__fed.js N/b layer variants"
+    },
+    "showcase.offset": {
+      "value": 8,
+      "unit": "px",
+      "origin": "source",
+      "source": "incoming y8/outgoing y-8"
+    },
+    "showcase.restScale": {
+      "value": 0.98,
+      "origin": "source",
+      "source": "Animations card restScale"
+    },
+    "showcase.ease": {
+      "value": "cubic-bezier(0.22,1,0.36,1)",
+      "origin": "source",
+      "source": "N/y layer transition"
+    },
+    "page.enterDuration": {
+      "value": 360,
+      "unit": "ms",
+      "origin": "extension",
+      "source": "Reusable page-deck implementation; not verified Mobbin router timing"
+    },
+    "page.exitDuration": {
+      "value": 180,
+      "unit": "ms",
+      "origin": "extension",
+      "source": "Reusable page-deck implementation"
+    },
+    "page.offset": {
+      "value": 24,
+      "unit": "px",
+      "origin": "extension",
+      "source": "Reusable horizontal navigation continuity"
+    },
+    "loader.exitDuration": {
+      "value": 280,
+      "unit": "ms",
+      "origin": "extension",
+      "source": "Opt-in resource loading gate; not a claimed Mobbin full-screen loader"
+    },
+    "loader.maxWait": {
+      "value": 10000,
+      "unit": "ms",
+      "origin": "extension",
+      "source": "Prevent permanently blocked content"
+    }
+  }
+}
+</script><script id="mb-motion-guide" type="application/json">"# Mobbin Style · 页面布局与动效 1.1\n\n补充首屏序列、图标轮换、滚动入场、展示卡片切换、资源加载门控和页面进退场。HTML 与 React 共享同一套独立实现的动效内核；保留原有七类基础组件。官网来源为 [公开营销首页](https://mobbin.com/homepage)，源码与实时 DOM 于 2026-12-04 核对。\n\n## 来源与范围\n\n| 能力 | 依据 | 本包实现 |\n| --- | --- | --- |\n| 首屏标题 / 副标题入场 | 官网 CSS 实测绑定：500ms；三行延迟0/60/120ms；副标题180ms；从 .25em / 12px 上移与8px blur 恢复 | HeroIntro + HeroLine + HeroSupport；显式使用，支持重播 |\n| 行内图标展开与轮换 | JS：1400ms + index×60 开槽；260ms 宽度展开；90ms 后图标进入；440ms缩放 .72→1.02→.995→1.001→1；首次2540ms，后续2040ms | HeroIconSlot；本地 Lucide 替代 App 图标；轮换目标改为确定性的轮流顺序，便于复用与测试；轮换动画保留缩放轮廓，简化透明度并省略图标层模糊；不复制原品牌素材 |\n| 模块滚动入场 | 官网 Reveal：IntersectionObserver threshold .2；Y24px→0；1000ms，cubic-bezier(.19,1,.22,1)，可配置延迟 | Reveal / RevealGroup；进入一次；焦点进入时立即可见；无 JS 时内容可见 |\n| 展示卡片内容切换 | 官网层切换：500ms，cubic-bezier(.22,1,.36,1)；上下8px，restScale .98 | MotionDeck preset=showcase；支持手动切换，未默认让所有卡片自动播放 |\n| 首屏真实资源 loading → ready | 本次补充，不能把标题动画误称为已观察到的官网全屏预加载器 | LoadGate；Promise / 数据状态驱动；280ms 退出；默认10秒超时释放；错误也释放 |\n| 整页 / 路由转场 | 本次补充，未获得官网路由统一出场时序的证据 | MotionDeck preset=page 或 PageTransition；进入360ms、退出180ms，方向连续；不接管 router / href |\n| 功能与案例布局 | 官网六类功能展示、图文分栏、案例横滑结构 | FeatureGrid / Tile / Split、StoryRail / Card；普通站点布局适配，不宣称整站逐像素复刻 |\n\n精确值和来源状态见 `motion-tokens.json`；证据 URL 与文件散列见 `evidence/sources.json`。实页 computed-style 与截图证明首屏动画绑定；时序主要取自官网实际 CSS / JS 声明，非逐帧录屏测量。官网完整 vendor 代码只留在本次研究目录，不作为本包运行依赖。\n\n## HTML 接入\n\n先加载基础 `mobbin.css` 和 `mobbin.js`，再加载 `mobbin-motion.css` 与 `mobbin-motion.js`。普通业务页面不需要 React、npm 或远程 CDN。要单 HTML 时把四份内容内联；单文件 `motion-preview.html` 已内嵌基础与动效 CSS / JS、Token 和本说明。\n\n- 标题：`data-mb-hero` 容器内使用 `.mb-hero-line`、`.mb-hero-support`、`.mb-hero-slot`；图标层为 `data-mb-icon-layer`。行和槽位序号自动设置。\n- 模块：`data-mb-reveal`；父容器可加 `data-mb-reveal-group`、`data-mb-stagger=\"100\"`。通过 `data-mb-delay` 单独覆盖延迟。\n- 内容切换：`data-mb-deck` + `.mb-scene-stack` + 各 `.mb-scene[data-mb-scene=\"唯一值\"]`；初始 `data-mb-value`，其余层默认 hidden。`data-mb-preset=\"showcase\"` 使用官网展示层节奏，默认 page 为新增整页节奏。\n- 原生按钮可使用 `data-mb-go=\"某一页值|next|previous\"`。不接管链接；已有 Tabs / router 继续拥有选中与导航逻辑，在回调中调用控制器 `go` 即可。\n- 资源：`data-mb-load-gate` 容器包含 `[data-mb-loader]` 和 `[data-mb-load-content]`。加载器默认 hidden；显式 `waitFor(promise)` 才启动。`data-mb-auto-load=\"true\"` 是可选的文档字体 / load 等待。\n\n```js\nMobbinMotion.init(container); // 可重复调用；不重复绑定。\nconst deck = MobbinMotion.controller(document.getElementById('my-deck'));\nawait deck.go('details', { focus: true });\nawait deck.go('overview', { instant: true }); // 键盘 / 高频场景。\n\nconst gate = MobbinMotion.controller(document.getElementById('my-load-gate'));\nawait gate.waitFor(loadMyExistingData()); // 真实 Promise，拒绝 / 超时均释放内容。\nMobbinMotion.controller(document.getElementById('my-hero')).replay();\n// 动态插入新组件后 init；移除大区域前 destroy，清理观察器 / 定时器。\nMobbinMotion.destroy(container);\n```\n\n`mb:scenechange` 在逻辑页面改变时发出，detail 包含 from / value / direction；`mb:sceneend` 在当前最后一次转场完成后发出。过期请求不会覆盖新页面。`mb:ready` 表示门控已释放；`mb:loadtimeout` / `mb:loaderror` 可用于接入自己的错误与重试提示。\n\n## React 接入\n\n导入 `@mtkit/mobbin-ui/styles.css` 即包含动效样式；无需增加 Motion / GSAP。新增导出：HeroIntro、HeroLine、HeroSupport、HeroIconSlot、Reveal、RevealGroup、MotionDeck、MotionScene、PageTransition、LoadGate、FeatureGrid、FeatureTile、FeatureSplit、StoryRail、StoryCard。\n\n```tsx\n<HeroIntro replayKey={replay}>\n  <h1 className=\"mb-hero-title\">\n    <HeroLine>让灵感<HeroIconSlot label=\"切换灵感图标\">\n      <Icon name=\"grid\" /><Icon name=\"heart\" />\n    <\/HeroIconSlot>有迹可循。<\/HeroLine>\n  <\/h1>\n  <HeroSupport>原页面的介绍和操作<\/HeroSupport>\n<\/HeroIntro>\n\n<RevealGroup className=\"mb-feature-grid\" stagger={100}>\n  <FeatureTile>原页面的功能模块 A<\/FeatureTile>\n  <FeatureTile>原页面的功能模块 B<\/FeatureTile>\n<\/RevealGroup>\n\n<MotionDeck value={page} preset=\"page\" instant={keyboardAction}>\n  <MotionScene value=\"overview\"><Overview /><\/MotionScene>\n  <MotionScene value=\"details\"><Details /><\/MotionScene>\n<\/MotionDeck>\n// 按钮使用 setPage 更新受控 value，不同时加原生 data-mb-go。\n\n<PageTransition pageKey={pathname}>{existingRouteContent}<\/PageTransition>\n// 保留现有 router；pageKey 改变才转场。不要缓存带密码等敏感表单的旧页内容。\n\n<LoadGate loading={pending} label=\"正在准备内容\">\n  {!pending && <HeroIntro>{page}<\/HeroIntro>}\n<\/LoadGate>\n```\n\nMotionDeck 适合已有多层页面；PageTransition 适合路由给出单个新 children，会暂时保留上一份 React 内容以完成退出，之后卸载。原内容存在持续副作用时，优先使用已知场景的 MotionDeck，或将副作用提升到稳定的业务层。页面高度由布局控制，不对高度做逐帧动画。PageTransition 非路由管理器，不改变 URL 或处理业务权限。\n\nLoadGate 是受控数据状态包装，不能为展示动效强迫用户等待。减少动态效果时仍等待真实数据，完成后即时释放；不要在生产代码使用演示的固定延时。先渲染 Skeleton / 保留高度，再在 ready 后挂载 HeroIntro，可衔接完整首屏序列。\n\n## 交互、无障碍与性能\n\n- 尊重系统 prefers-reduced-motion，并支持在带 `data-mb-motion-scope` 的容器设置 `data-mb-reduced=\"true\"`。动画和淡入全部跳过；进行中的转场即时收尾，内容不会卡在半透明状态。\n- 键盘触发原生翻页按钮时即时完成；移动焦点不等待动画。非活动层 hidden / inert / aria-hidden，避免离场页面仍可操作或重复朗读；需要时把焦点移到新标题。\n- 首屏图标在离开视口、页面隐藏、悬停或聚焦时暂停；销毁时清理观察器、事件和计时器。循环只用于明确选择的图标区域，不附加到每个模块。\n- 大部分只动画 transform / opacity。首屏标题沿用官网有限的8px模糊；行内图标开槽沿用一次性的宽度展开，这是为保留文字让位效果的明确例外，不用于列表 / 持续布局动画。\n- JS 未执行时，正文和首屏默认可见；Reveal 只在成功启用观察器后标为待入场，键盘焦点进入立即显示。\n- 这些能力显式启用；不要为高频筛选、每次按键或原本静态的所有内容强加动画。\n\n## 预览\n\n`preview.html` / HTML 包中的 `motion-preview.html` 可离线打开。顶部可以重播首屏、体验模拟慢请求、切换减少动态效果。模块支持重播与展示层切换；页面支持前进 / 后退和快速连续切换；资源区在 HTTP 下真实读取随包 JSON，在 file 模式使用内嵌示例数据。全部演示行为独立于核心库。\n"</script>
+<script>
+const scope=document.documentElement;
+document.getElementById('reduce-motion').addEventListener('click',event=>{const reduced=scope.dataset.mbReduced!=='true';scope.dataset.mbReduced=String(reduced);event.currentTarget.setAttribute('aria-pressed',String(reduced));event.currentTarget.textContent=`减少动态效果：${reduced?'开':'关'}`;});
+document.getElementById('replay-hero').addEventListener('click',()=>{document.getElementById('intro').scrollIntoView({behavior:MobbinMotion.reducedMotion(scope)?'auto':'smooth'});MobbinMotion.controller(document.getElementById('hero-demo')).replay();});
+document.getElementById('replay-loader').addEventListener('click',async()=>{const gate=MobbinMotion.controller(document.getElementById('intro'));await gate.waitFor(new Promise(resolve=>setTimeout(resolve,1200)));MobbinMotion.controller(document.getElementById('hero-demo')).replay();});
+document.getElementById('replay-modules').addEventListener('click',()=>document.querySelectorAll('#modules [data-mb-reveal]').forEach(node=>MobbinMotion.controller(node).replay()));
+const deck=document.getElementById('page-deck'),pages=['overview','browse','detail'];
+deck.addEventListener('mb:scenechange',event=>{if(event.target!==deck)return;const index=pages.indexOf(event.detail.value);deck.querySelectorAll('[data-mb-go]').forEach(button=>{const target=button.dataset.mbGo;if(pages.includes(target)){if(target===event.detail.value)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}if(target==='previous')button.disabled=index===0;if(target==='next')button.disabled=index===pages.length-1;});document.getElementById('page-status').textContent=`第 ${index+1} / 3 页`;});
+async function loadResources(slow){const gate=MobbinMotion.controller(document.getElementById('resource-gate'));const status=document.getElementById('load-status');status.textContent=slow?'模拟慢请求中…':'读取随包示例数据…';const task=slow?new Promise(resolve=>setTimeout(()=>resolve({label:'模拟请求已完成'}),1500)):location.protocol==='file:'?Promise.resolve({label:'离线示例数据已读取'}):fetch('./sample-data.json',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('读取失败');return response.json();});let failed=false;await gate.waitFor(task.then(data=>{document.getElementById('loaded-value').textContent=data.label;}).catch(()=>{failed=true;}));status.textContent=failed?'读取失败，界面已释放，可重试。':'内容已就绪。';}
+document.getElementById('load-data').addEventListener('click',()=>loadResources(false));document.getElementById('slow-data').addEventListener('click',()=>loadResources(true));
+</script></body></html>

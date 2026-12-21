@@ -1,0 +1,64 @@
+{
+  "id": "NavBar",
+  "label": "底部导航栏",
+  "usage": "跨任务切换，当前入口有持续的选中反馈。",
+  "api": "items, active, onSelect",
+  "kind": "components",
+  "scenario": "在需要随时切换的顶层任务之间导航。局部视图切换使用分页标签。",
+  "refs": [
+    "feed",
+    "reels",
+    "search",
+    "profile",
+    "dm"
+  ],
+  "deps": [
+    "IconButton"
+  ],
+  "category": "导航与切换",
+  "controls": {},
+  "exportName": "BottomTab",
+  "scope": "图标导航，标记当前任务。",
+  "referenceType": "BottomTab",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "items",
+      "label": "选项",
+      "type": "[图标名, 标签][]"
+    },
+    {
+      "key": "active",
+      "label": "选中索引",
+      "type": "number"
+    },
+    {
+      "key": "onSelect",
+      "label": "选择回调",
+      "type": "函数"
+    }
+  ],
+  "tokens": [],
+  "tokenRefs": [
+    "semantic.radius.full",
+    "component.IconButton.height"
+  ],
+  "example": "<BottomTab items={routes} active={index} onSelect={setIndex} />",
+  "visible": {
+    "icons": [
+      "house",
+      "clapperboard",
+      "send",
+      "search",
+      "circle-user-round"
+    ],
+    "media": []
+  },
+  "code": "export function NavBar({\n  active,\n  onSelect,\n  items = [\n    ['house', '首页'],\n    ['clapperboard', '短视频'],\n    ['send', '消息'],\n    ['search', '搜索'],\n    ['circle-user-round', '个人资料'],\n  ],\n}) {\n  let [v, set] = state(0)\n  return (\n    <nav className=\"row\">\n      {items.map(([name, label], i) => (\n        <IconButton\n          key={name}\n          {...{ name, label }}\n          active={i === (active ?? v)}\n          onClick={() => {\n            set(i)\n            onSelect?.(i)\n          }}\n        />\n      ))}\n    </nav>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "semantic.radius.full"
+  ],
+  "key": "instagram-h5/components/BottomTab"
+}

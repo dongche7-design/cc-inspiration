@@ -1,0 +1,58 @@
+{
+  "id": "Post",
+  "label": "图文内容块",
+  "usage": "纵向阅读单条详情，头部标识来源，图片区下方紧邻操作与描述。",
+  "api": "author, text, items, onComment, onOpen",
+  "kind": "modules",
+  "scenario": "纵向阅读单条详情，头部标识来源，图片区下方紧邻操作与描述。",
+  "refs": [
+    "feed"
+  ],
+  "deps": [
+    "Row",
+    "Carousel",
+    "Actions",
+    "Icon"
+  ],
+  "category": "内容浏览",
+  "controls": {
+    "author": [
+      "作者",
+      "Mira"
+    ],
+    "text": [
+      "正文",
+      "海岸线上的夏日"
+    ]
+  },
+  "exportName": "Post",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Post />",
+  "visible": {
+    "icons": [
+      "ellipsis",
+      "heart",
+      "message-circle",
+      "send",
+      "bookmark"
+    ],
+    "media": [
+      1,
+      0
+    ]
+  },
+  "code": "export function Post({\n  author = 'mira.rossi',\n  text = 'A little summer in Positano ☀',\n  items,\n  onComment,\n  onOpen,\n}) {\n  return (\n    <article>\n      <div className=\"pad\">\n        <Row name={author} note=\"Positano, Italy\" onClick={onOpen} action={<Icon name=\"ellipsis\" />} />\n      </div>\n      <Carousel items={items} />\n      <div className=\"inset\">\n        <Actions onComment={onComment} />\n        <b>{author}</b> {text}\n      </div>\n    </article>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Avatar.radius",
+    "component.Reaction.active",
+    "semantic.color.action.primary",
+    "semantic.color.text.secondary",
+    "semantic.space.tight",
+    "semantic.font.caption"
+  ],
+  "key": "instagram-h5/modules/Post",
+  "thumb": "preview/Post.webp"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "Rail",
+  "label": "悬浮操作列",
+  "usage": "沉浸阅读时把常用操作收在画面一侧。",
+  "api": "onComment",
+  "kind": "modules",
+  "scenario": "沉浸阅读时把常用操作收在画面一侧。",
+  "refs": [
+    "reels"
+  ],
+  "deps": [
+    "Reaction",
+    "IconButton",
+    "Bookmark"
+  ],
+  "category": "反馈与操作",
+  "controls": {},
+  "exportName": "Rail",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Rail />",
+  "visible": {
+    "icons": [
+      "heart",
+      "message-circle",
+      "bookmark"
+    ],
+    "media": []
+  },
+  "code": "export function Rail({ onComment }) {\n  return (\n    <div className=\"stack rail\">\n      <Reaction />\n      <IconButton name=\"message-circle\" label=\"评论\" onClick={onComment} />\n      <Bookmark />\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Reaction.active"
+  ],
+  "key": "instagram-h5/modules/Rail",
+  "thumb": "preview/Rail.webp"
+}

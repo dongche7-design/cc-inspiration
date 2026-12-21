@@ -1,0 +1,10 @@
+import { build } from 'esbuild';
+import { mkdir, writeFile, copyFile } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
+import './tokens.mjs';
+await mkdir('dist', { recursive: true });
+await build({ entryPoints: ['src/index.ts'], outfile: 'dist/index.js', bundle: true, format: 'esm', platform: 'browser', target: 'es2020', external: ['react', 'react-dom', 'react/jsx-runtime'], sourcemap: true });
+await build({ entryPoints: ['styles.css'], outfile: 'dist/styles.css', bundle: true, minify: false });
+execFileSync('node', ['node_modules/typescript/bin/tsc', '-p', 'tsconfig.lib.json'], { stdio: 'inherit' });
+for (const name of ['Button', 'Icon', 'Card', 'SearchInput', 'Tabs', 'Badge', 'Header', 'Motion', 'Layouts']) await copyFile(`dist/components/${name}.d.ts`, `src/components/${name}.d.ts`);
+await writeFile('dist/README.txt', 'Import components from @mtkit/mobbin-ui and CSS from @mtkit/mobbin-ui/styles.css.\n');

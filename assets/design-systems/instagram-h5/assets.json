@@ -1,0 +1,4790 @@
+{
+  "assets": {
+    "Button": {
+      "id": "Button",
+      "label": "按钮",
+      "usage": "任务提交用主操作，行内强调用紧凑实色，同组低优先级用弱底。",
+      "api": "variant, disabled, onClick, children",
+      "kind": "components",
+      "scenario": "当用户需要读懂动作含义再做决定时，使用文字按钮。高频且含义明确的动作可用图标按钮。",
+      "refs": [
+        "join",
+        "profile"
+      ],
+      "deps": [],
+      "category": "操作",
+      "controls": {
+        "variant": [
+          "类型",
+          [
+            "primary",
+            "accent",
+            "secondary"
+          ]
+        ],
+        "children": [
+          "文字",
+          "继续"
+        ],
+        "disabled": [
+          "禁用",
+          false
+        ]
+      },
+      "exportName": "Button",
+      "scope": "主操作、强调和次操作按 variant 切换。",
+      "referenceType": "Button",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "variant",
+          "label": "类型",
+          "type": "primary / accent / secondary"
+        },
+        {
+          "key": "disabled",
+          "label": "禁用",
+          "type": "boolean"
+        },
+        {
+          "key": "onClick",
+          "label": "点击",
+          "type": "函数"
+        },
+        {
+          "key": "children",
+          "label": "内容",
+          "type": "ReactNode"
+        }
+      ],
+      "tokens": [
+        "primary.fill",
+        "accent.fill",
+        "secondary.fill",
+        "height",
+        "radius",
+        "compactRadius"
+      ],
+      "tokenRefs": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong"
+      ],
+      "example": "<Button onClick={submit}>确定</Button>",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong"
+      ],
+      "key": "instagram-h5/components/Button"
+    },
+    "Icon": {
+      "id": "Icon",
+      "label": "图标图形",
+      "usage": "为文字或输入框提供视觉提示。图形本身不接收点击，也不单独获得焦点。",
+      "api": "name, filled",
+      "kind": "components",
+      "scenario": "先看图形有没有独立动作。搜索框前的放大镜提示可以输入，文字旁的心形可以标识喜欢数量。需要点击时改用图标按钮。",
+      "previewGroup": "icons",
+      "mode": "仅展示",
+      "role": "graphic",
+      "refs": [
+        "feed"
+      ],
+      "deps": [],
+      "category": "图形素材",
+      "controls": {
+        "name": [
+          "图形",
+          [
+            "heart",
+            "search",
+            "clock",
+            "bookmark",
+            "send",
+            "bell"
+          ]
+        ],
+        "filled": [
+          "实心",
+          false
+        ]
+      },
+      "exportName": "Icon",
+      "classification": "graphic",
+      "properties": [
+        {
+          "key": "name",
+          "label": "图标名",
+          "type": "string"
+        },
+        {
+          "key": "filled",
+          "label": "填充",
+          "type": "boolean"
+        }
+      ],
+      "tokens": [
+        "size"
+      ],
+      "tokenRefs": [
+        "component.Icon.size"
+      ],
+      "example": "<Icon name=\"heart\" />",
+      "visible": {
+        "icons": [
+          "heart",
+          "clock",
+          "lock"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size"
+      ],
+      "key": "instagram-h5/components/Icon"
+    },
+    "IconButton": {
+      "id": "IconButton",
+      "label": "图标按钮",
+      "usage": "图形能明确表达一个操作时，用按钮接收点击和键盘输入。",
+      "api": "name, label, onClick, active, count, disabled",
+      "kind": "components",
+      "scenario": "关闭、返回、分享等单次操作只绑定点击。需要保留状态时传入 active，给按钮设置能读出动作的名称。",
+      "previewGroup": "icons",
+      "family": "IconButton",
+      "mode": "单次操作",
+      "role": "action",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Icon"
+      ],
+      "category": "操作",
+      "controls": {
+        "name": [
+          "图形",
+          [
+            "x",
+            "bell",
+            "send",
+            "search",
+            "heart"
+          ]
+        ],
+        "label": [
+          "操作名",
+          "关闭"
+        ],
+        "disabled": [
+          "禁用",
+          false
+        ]
+      },
+      "exportName": "IconButton",
+      "scope": "独立的图标操作，可选中或附带计数。",
+      "referenceType": null,
+      "classification": "extension",
+      "properties": [
+        {
+          "key": "name",
+          "label": "图标名",
+          "type": "string"
+        },
+        {
+          "key": "label",
+          "label": "操作名称",
+          "type": "string"
+        },
+        {
+          "key": "onClick",
+          "label": "点击",
+          "type": "函数"
+        },
+        {
+          "key": "active",
+          "label": "选中",
+          "type": "boolean"
+        },
+        {
+          "key": "count",
+          "label": "计数",
+          "type": "number"
+        },
+        {
+          "key": "disabled",
+          "label": "禁用",
+          "type": "boolean"
+        }
+      ],
+      "tokens": [
+        "height"
+      ],
+      "tokenRefs": [
+        "component.IconButton.height",
+        "component.Icon.size"
+      ],
+      "example": "<IconButton name=\"x\" label=\"关闭\" onClick={close} />",
+      "visible": {
+        "icons": [
+          "x"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height"
+      ],
+      "key": "instagram-h5/components/IconButton"
+    },
+    "Photo": {
+      "id": "Photo",
+      "label": "图片",
+      "usage": "同组封面统一比例，传入外部图片与内容描述。",
+      "api": "src, alt, ratio",
+      "kind": "components",
+      "scenario": "重点在图片内容时使用，比例取决于同组图片的呈现方式。表达人物身份时用头像。",
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "deps": [],
+      "category": "信息展示",
+      "controls": {
+        "index": [
+          "示例照片",
+          0,
+          0,
+          8
+        ],
+        "ratio": [
+          "宽高比",
+          [
+            "1",
+            "3/4",
+            "4/5",
+            "16/9"
+          ]
+        ]
+      },
+      "exportName": "Image",
+      "scope": "单张图片，裁切到指定宽高比。",
+      "referenceType": "Image",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "src",
+          "label": "图片地址",
+          "type": "string"
+        },
+        {
+          "key": "alt",
+          "label": "图片说明",
+          "type": "string"
+        },
+        {
+          "key": "ratio",
+          "label": "宽高比",
+          "type": "string"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Image src={src} alt={title} ratio=\"4/5\" />",
+      "visible": {
+        "icons": [],
+        "media": [
+          0
+        ]
+      },
+      "bindings": [],
+      "key": "instagram-h5/components/Image"
+    },
+    "Avatar": {
+      "id": "Avatar",
+      "label": "头像",
+      "usage": "圆形裁剪表示身份，外圈提示内容入口。",
+      "api": "src, alt, size, ring",
+      "kind": "components",
+      "scenario": "当人物或组织身份需要被快速识别时使用。图片旁保留可读名称。",
+      "refs": [
+        "profile",
+        "feed"
+      ],
+      "deps": [
+        "Photo"
+      ],
+      "category": "信息展示",
+      "controls": {
+        "ring": [
+          "外圈",
+          true
+        ],
+        "size": [
+          "头像尺寸",
+          72,
+          24,
+          140
+        ],
+        "index": [
+          "示例照片",
+          1,
+          0,
+          8
+        ]
+      },
+      "exportName": "Avatar",
+      "scope": "圆形头像，可显示外圈。",
+      "referenceType": "Avatar",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "src",
+          "label": "图片地址",
+          "type": "string"
+        },
+        {
+          "key": "alt",
+          "label": "图片说明",
+          "type": "string"
+        },
+        {
+          "key": "size",
+          "label": "尺寸",
+          "type": "number"
+        },
+        {
+          "key": "ring",
+          "label": "外圈",
+          "type": "boolean"
+        }
+      ],
+      "tokens": [
+        "radius"
+      ],
+      "tokenRefs": [
+        "component.Avatar.radius"
+      ],
+      "example": "<Avatar src={src} alt={name} />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "bindings": [
+        "component.Avatar.radius"
+      ],
+      "key": "instagram-h5/components/Avatar"
+    },
+    "Badge": {
+      "id": "Badge",
+      "label": "徽标",
+      "usage": "用短标签指示进行中的状态，保留文字。",
+      "api": "children",
+      "kind": "components",
+      "scenario": "状态会影响用户下一步判断时使用。让用户在不辨别颜色的情况下也能读懂状态。",
+      "refs": [
+        "live"
+      ],
+      "deps": [],
+      "category": "信息展示",
+      "controls": {
+        "children": [
+          "文字",
+          "直播中"
+        ]
+      },
+      "exportName": "Badge",
+      "scope": "文字徽标，说明当前状态。",
+      "referenceType": "Badge",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "children",
+          "label": "内容",
+          "type": "ReactNode"
+        }
+      ],
+      "tokens": [
+        "active"
+      ],
+      "tokenRefs": [
+        "component.Badge.active",
+        "semantic.radius.full",
+        "semantic.font.caption"
+      ],
+      "example": "<Badge>进行中</Badge>",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "component.Badge.active",
+        "semantic.radius.full",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/components/Badge"
+    },
+    "Stat": {
+      "id": "Stat",
+      "label": "统计数值",
+      "usage": "突出数值，标签补充单位或口径。",
+      "api": "value, label",
+      "kind": "components",
+      "scenario": "展示一个可独立理解的数字时使用。多个数字并排时统一单位和标签位置。",
+      "refs": [
+        "stats",
+        "profile"
+      ],
+      "deps": [],
+      "category": "信息展示",
+      "controls": {
+        "value": [
+          "数值",
+          "2,748"
+        ],
+        "label": [
+          "标签",
+          "喜欢"
+        ]
+      },
+      "exportName": "Statistic",
+      "scope": "将一个数值与口径组合展示。",
+      "referenceType": null,
+      "classification": "extension",
+      "properties": [
+        {
+          "key": "value",
+          "label": "数值",
+          "type": "number / string"
+        },
+        {
+          "key": "label",
+          "label": "标签",
+          "type": "string"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.font.subtitle",
+        "semantic.font.caption"
+      ],
+      "example": "<Statistic value={total} label=\"浏览量\" />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/components/Statistic"
+    },
+    "Chart": {
+      "id": "Chart",
+      "label": "占比条",
+      "usage": "在共同分母下比较部分占比，同时显示百分比。",
+      "api": "value, label",
+      "kind": "components",
+      "scenario": "需要比较部分和整体的关系时使用。只看绝对数量时用数据指标。",
+      "refs": [
+        "stats"
+      ],
+      "deps": [],
+      "category": "信息展示",
+      "controls": {
+        "value": [
+          "百分比",
+          63,
+          0,
+          100
+        ],
+        "label": [
+          "标签",
+          "新访客"
+        ]
+      },
+      "exportName": "ProportionBar",
+      "scope": "表达部分占整体的百分比，不承担翻页或进度控制。",
+      "referenceType": null,
+      "classification": "extension",
+      "properties": [
+        {
+          "key": "value",
+          "label": "数值",
+          "type": "number · 0–100"
+        },
+        {
+          "key": "label",
+          "label": "标签",
+          "type": "string"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.space.tight",
+        "semantic.radius.full"
+      ],
+      "example": "<ProportionBar label={label} value={percentage} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "semantic.space.tight",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/components/ProportionBar"
+    },
+    "Reaction": {
+      "id": "Reaction",
+      "label": "喜欢计数",
+      "usage": "公开表态与计数同步切换，可撤销。",
+      "api": "initial, onChange",
+      "kind": "components",
+      "scenario": "用户能表达喜欢并看到总数时使用。再点一次撤销，图形与数字同步恢复。只展示数量时用静态图标和文字。",
+      "previewGroup": "icons",
+      "family": "IconButton",
+      "mode": "喜欢计数",
+      "role": "counter",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "IconButton"
+      ],
+      "category": "操作",
+      "controls": {
+        "initial": [
+          "初始计数",
+          124,
+          0,
+          99999
+        ]
+      },
+      "exportName": "Reaction",
+      "classification": "variant",
+      "properties": [
+        {
+          "key": "initial",
+          "label": "初始数量",
+          "type": "number"
+        },
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [
+        "active"
+      ],
+      "tokenRefs": [
+        "component.Reaction.active",
+        "component.IconButton.height",
+        "component.Icon.size"
+      ],
+      "example": "<Reaction initial={count} onChange={onChange} />",
+      "visible": {
+        "icons": [
+          "heart"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "key": "instagram-h5/components/Reaction"
+    },
+    "Bookmark": {
+      "id": "Bookmark",
+      "label": "收藏按钮",
+      "usage": "个人稍后查看，切换图标填充，不改变公开计数。",
+      "api": "onChange",
+      "kind": "components",
+      "scenario": "用户需要保存或移除个人标记时使用。仅切换自己的状态，保留原内容和浏览位置。",
+      "previewGroup": "icons",
+      "family": "IconButton",
+      "mode": "收藏切换",
+      "role": "toggle",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "IconButton"
+      ],
+      "category": "操作",
+      "controls": {},
+      "exportName": "Bookmark",
+      "classification": "variant",
+      "properties": [
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "component.IconButton.height",
+        "component.Icon.size"
+      ],
+      "example": "<Bookmark onChange={onChange} />",
+      "visible": {
+        "icons": [
+          "bookmark"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height"
+      ],
+      "key": "instagram-h5/components/Bookmark"
+    },
+    "Search": {
+      "id": "Search",
+      "label": "搜索框",
+      "usage": "集合内查找，输入即时更新结果，清空后恢复。",
+      "api": "placeholder, onChange",
+      "kind": "components",
+      "scenario": "需要输入关键词筛选集合时使用。放大镜只提示输入用途。若点放大镜才开始搜索，把提交动作交给独立按钮。",
+      "refs": [
+        "search",
+        "dm",
+        "settings"
+      ],
+      "deps": [
+        "Icon"
+      ],
+      "category": "输入与筛选",
+      "controls": {
+        "placeholder": [
+          "输入提示",
+          "搜索"
+        ]
+      },
+      "exportName": "SearchBar",
+      "scope": "输入即查询，放大镜仅提示用途。",
+      "referenceType": "SearchBar",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "placeholder",
+          "label": "占位提示",
+          "type": "string"
+        },
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [
+        "fill"
+      ],
+      "tokenRefs": [
+        "component.SearchBar.fill",
+        "component.Icon.size",
+        "semantic.size.control",
+        "semantic.radius.full"
+      ],
+      "example": "<SearchBar placeholder=\"搜索课程\" onChange={setQuery} />",
+      "visible": {
+        "icons": [
+          "search"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/components/SearchBar"
+    },
+    "Input": {
+      "id": "Input",
+      "label": "文本输入框",
+      "usage": "需要保留字段含义时，将标签固定在输入区内。",
+      "api": "label, type, onChange",
+      "kind": "components",
+      "scenario": "录入一个需要保留或提交的字段时使用。即时查找现有内容时用搜索框。",
+      "refs": [
+        "join",
+        "login"
+      ],
+      "deps": [],
+      "category": "输入与筛选",
+      "controls": {
+        "label": [
+          "标签",
+          "电子邮箱"
+        ],
+        "type": [
+          "类型",
+          [
+            "text",
+            "email",
+            "password"
+          ]
+        ]
+      },
+      "exportName": "Input",
+      "scope": "文本录入，保留字段标签。",
+      "referenceType": "Input",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "label",
+          "label": "标签",
+          "type": "string"
+        },
+        {
+          "key": "type",
+          "label": "输入类型",
+          "type": "text / email / password 等"
+        },
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [
+        "height",
+        "radius"
+      ],
+      "tokenRefs": [
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary"
+      ],
+      "example": "<Input label={label} onChange={setValue} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary"
+      ],
+      "key": "instagram-h5/components/Input"
+    },
+    "Code": {
+      "id": "Code",
+      "label": "验证码输入框",
+      "usage": "短数字串分格显示，保持单一焦点并支持粘贴。",
+      "api": "length, onChange",
+      "kind": "components",
+      "scenario": "输入具有固定长度的数字串时使用。长度不固定时保留连续输入框。",
+      "refs": [
+        "join"
+      ],
+      "deps": [],
+      "category": "输入与筛选",
+      "controls": {
+        "length": [
+          "位数",
+          6,
+          4,
+          8
+        ]
+      },
+      "exportName": "CodeInput",
+      "scope": "固定长度的数字分格，共用一个输入焦点。",
+      "referenceType": null,
+      "classification": "extension",
+      "properties": [
+        {
+          "key": "length",
+          "label": "位数",
+          "type": "number"
+        },
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.size.field",
+        "semantic.radius.medium"
+      ],
+      "example": "<CodeInput length={6} onChange={setValue} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "semantic.size.field",
+        "semantic.radius.medium"
+      ],
+      "key": "instagram-h5/components/CodeInput"
+    },
+    "Tabs": {
+      "id": "Tabs",
+      "label": "选项卡",
+      "usage": "同区域并列视图，切换内容并明确当前位置。",
+      "api": "items, active, onSelect",
+      "kind": "components",
+      "scenario": "用户在同一区域切换几种并列视图时使用。只改变结果范围时用筛选标签。",
+      "refs": [
+        "profile",
+        "reels",
+        "stats"
+      ],
+      "deps": [],
+      "category": "导航与切换",
+      "controls": {},
+      "exportName": "Tabs",
+      "scope": "常规选项卡，通过下划线标记当前视图。",
+      "referenceType": "Tabs",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "items",
+          "label": "选项",
+          "type": "string[]"
+        },
+        {
+          "key": "active",
+          "label": "选中索引",
+          "type": "number"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.size.control"
+      ],
+      "example": "<Tabs items={views} active={index} onSelect={setIndex} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "semantic.size.control"
+      ],
+      "key": "instagram-h5/components/Tabs"
+    },
+    "Topics": {
+      "id": "Topics",
+      "label": "筛选",
+      "usage": "可横向滚动的轻量单选，缩小内容集合。",
+      "api": "items, onSelect",
+      "kind": "components",
+      "scenario": "用户需要快速缩小同一组结果时使用。保留默认或全部选项以便恢复。",
+      "refs": [
+        "search"
+      ],
+      "deps": [
+        "Tabs"
+      ],
+      "category": "输入与筛选",
+      "controls": {},
+      "exportName": "Filter",
+      "scope": "按钮筛选栏，横向单选。",
+      "referenceType": "Filter",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "items",
+          "label": "选项",
+          "type": "string[]"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.color.surface.subtle",
+        "semantic.radius.full"
+      ],
+      "example": "<Filter items={categories} onSelect={setIndex} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "semantic.size.control",
+        "semantic.color.surface.subtle",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/components/Filter"
+    },
+    "Dots": {
+      "id": "Dots",
+      "label": "分页器",
+      "usage": "提示小型图集的当前位置和总量。",
+      "api": "count, active, onSelect",
+      "kind": "components",
+      "scenario": "用户在少量同类内容中逐项浏览时使用。需要按名称跳转时改用标签。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [],
+      "category": "导航与切换",
+      "controls": {
+        "count": [
+          "总数",
+          3,
+          2,
+          8
+        ]
+      },
+      "exportName": "Indicator",
+      "scope": "点状分页器，随当前页切换。",
+      "referenceType": "Indicator",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "count",
+          "label": "总页数",
+          "type": "number"
+        },
+        {
+          "key": "active",
+          "label": "选中索引",
+          "type": "number"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary"
+      ],
+      "example": "<Indicator count={total} active={index} onSelect={goTo} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary"
+      ],
+      "key": "instagram-h5/components/Indicator"
+    },
+    "Row": {
+      "id": "Row",
+      "label": "列表项",
+      "usage": "左侧识别主体，第二行显示补充信息，右端放独立操作。",
+      "api": "name, note, src, action, onClick",
+      "kind": "components",
+      "scenario": "需要在多条对象之间比较或进入详情时使用。整行与末端操作分别响应，点击末端按钮不应打开详情。",
+      "refs": [
+        "dm",
+        "comment",
+        "feed"
+      ],
+      "deps": [
+        "Avatar"
+      ],
+      "category": "信息展示",
+      "controls": {
+        "name": [
+          "名称",
+          "Mira"
+        ],
+        "note": [
+          "说明",
+          "今天 10:42"
+        ]
+      },
+      "exportName": "ListItem",
+      "scope": "基础列表的单行或双行列表项。",
+      "referenceType": "List",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "name",
+          "label": "名称",
+          "type": "string"
+        },
+        {
+          "key": "note",
+          "label": "说明",
+          "type": "string"
+        },
+        {
+          "key": "src",
+          "label": "图片地址",
+          "type": "string"
+        },
+        {
+          "key": "action",
+          "label": "末端操作",
+          "type": "ReactNode"
+        },
+        {
+          "key": "onClick",
+          "label": "点击",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "example": "<ListItem name={title} note={time} action={<Bookmark />} onClick={open} />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "bindings": [
+        "component.Avatar.radius",
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/components/ListItem"
+    },
+    "Sheet": {
+      "id": "Sheet",
+      "label": "半页弹窗",
+      "usage": "短时任务可覆盖局部画面，提供退出入口。",
+      "api": "title, onClose, children",
+      "kind": "components",
+      "scenario": "用户完成一次短操作后还要回到原位置时使用。多步骤任务可单独成页。",
+      "refs": [
+        "comment",
+        "stats"
+      ],
+      "deps": [
+        "IconButton"
+      ],
+      "category": "浮层",
+      "controls": {
+        "title": [
+          "标题",
+          "详情"
+        ]
+      },
+      "exportName": "BottomSheet",
+      "scope": "底部弹出，包含标题、内容和可选关闭操作。",
+      "referenceType": "BottomSheet",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "title",
+          "label": "标题",
+          "type": "string"
+        },
+        {
+          "key": "onClose",
+          "label": "关闭回调",
+          "type": "函数"
+        },
+        {
+          "key": "children",
+          "label": "内容",
+          "type": "ReactNode"
+        }
+      ],
+      "tokens": [
+        "fill"
+      ],
+      "tokenRefs": [
+        "component.BottomSheet.fill"
+      ],
+      "example": "<BottomSheet title={title} onClose={close}>{children}</Sheet>",
+      "visible": {
+        "icons": [
+          "x"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/components/BottomSheet"
+    },
+    "NavBar": {
+      "id": "NavBar",
+      "label": "底部导航栏",
+      "usage": "跨任务切换，当前入口有持续的选中反馈。",
+      "api": "items, active, onSelect",
+      "kind": "components",
+      "scenario": "在需要随时切换的顶层任务之间导航。局部视图切换使用分页标签。",
+      "refs": [
+        "feed",
+        "reels",
+        "search",
+        "profile",
+        "dm"
+      ],
+      "deps": [
+        "IconButton"
+      ],
+      "category": "导航与切换",
+      "controls": {},
+      "exportName": "BottomTab",
+      "scope": "图标导航，标记当前任务。",
+      "referenceType": "BottomTab",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "items",
+          "label": "选项",
+          "type": "[图标名, 标签][]"
+        },
+        {
+          "key": "active",
+          "label": "选中索引",
+          "type": "number"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.radius.full",
+        "component.IconButton.height"
+      ],
+      "example": "<BottomTab items={routes} active={index} onSelect={setIndex} />",
+      "visible": {
+        "icons": [
+          "house",
+          "clapperboard",
+          "send",
+          "search",
+          "circle-user-round"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/components/BottomTab"
+    },
+    "Toolbar": {
+      "id": "Toolbar",
+      "label": "底部功能栏",
+      "usage": "将一组编辑操作放在画布边缘，图标下方显示工具名称，用选中态标明当前工具。",
+      "api": "items, onSelect",
+      "kind": "components",
+      "scenario": "需要在多种工具间反复切换时使用，例如裁剪、添加文字和调整滤镜。单个操作用一个按钮即可。",
+      "refs": [
+        "creator"
+      ],
+      "deps": [
+        "Icon"
+      ],
+      "category": "操作",
+      "controls": {},
+      "exportName": "BottomBar",
+      "scope": "编辑工具型，底部展示一组图标和工具名称。",
+      "referenceType": "BottomBar",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "items",
+          "label": "选项",
+          "type": "[图标名, 标签][]"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [
+        "fill"
+      ],
+      "tokenRefs": [
+        "component.BottomBar.fill",
+        "component.Icon.size",
+        "semantic.color.text.inverse"
+      ],
+      "example": "<BottomBar items={tools} onSelect={setTool} />",
+      "visible": {
+        "icons": [
+          "music",
+          "type",
+          "layers",
+          "sliders-horizontal"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.BottomBar.fill",
+        "semantic.color.text.inverse"
+      ],
+      "key": "instagram-h5/components/BottomBar"
+    },
+    "MusicCard": {
+      "id": "MusicCard",
+      "label": "黑胶音乐卡",
+      "usage": "在阅读和对话中试听短音频，封套控制播放，转发独立响应。转速和声音为 H5 示例。",
+      "api": "audioSrc, cover, title, subtitle, onShare",
+      "kind": "modules",
+      "scenario": "在阅读和对话中试听短音频，封套控制播放，转发独立响应。转速和声音为 H5 示例。",
+      "refs": [
+        "vinyl"
+      ],
+      "deps": [
+        "Photo",
+        "IconButton"
+      ],
+      "category": "内容浏览",
+      "controls": {
+        "title": [
+          "标题",
+          "林间回声"
+        ],
+        "subtitle": [
+          "辅助信息",
+          "午后练习"
+        ]
+      },
+      "exportName": "MusicCard",
+      "tokens": [
+        "radius",
+        "caption",
+        "action"
+      ],
+      "tokenRefs": [
+        "component.MusicCard.radius",
+        "component.MusicCard.caption",
+        "component.MusicCard.action"
+      ],
+      "example": "<MusicCard />",
+      "visible": {
+        "icons": [
+          "send"
+        ],
+        "media": [
+          0
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.MusicCard.radius",
+        "component.MusicCard.caption",
+        "component.MusicCard.action"
+      ],
+      "key": "instagram-h5/modules/MusicCard"
+    },
+    "EmptyState": {
+      "id": "EmptyState",
+      "label": "线性图标空状态",
+      "usage": "集合暂无记录或数据尚未就绪时使用，保留上层导航，说明产生内容的条件。",
+      "api": "variant, title, description",
+      "kind": "modules",
+      "scenario": "集合暂无记录或数据尚未就绪时使用，保留上层导航，说明产生内容的条件。",
+      "refs": [
+        "empty-data",
+        "empty-history"
+      ],
+      "deps": [],
+      "category": "反馈与操作",
+      "controls": {
+        "variant": [
+          "线性图形",
+          [
+            "insights",
+            "comments"
+          ]
+        ]
+      },
+      "exportName": "EmptyState",
+      "tokens": [
+        "title",
+        "description",
+        "stroke"
+      ],
+      "tokenRefs": [
+        "component.EmptyState.title",
+        "component.EmptyState.description",
+        "component.EmptyState.stroke"
+      ],
+      "example": "<EmptyState />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "component.EmptyState.title",
+        "component.EmptyState.description",
+        "component.EmptyState.stroke"
+      ],
+      "key": "instagram-h5/modules/EmptyState"
+    },
+    "Post": {
+      "id": "Post",
+      "label": "图文内容块",
+      "usage": "纵向阅读单条详情，头部标识来源，图片区下方紧邻操作与描述。",
+      "api": "author, text, items, onComment, onOpen",
+      "kind": "modules",
+      "scenario": "纵向阅读单条详情，头部标识来源，图片区下方紧邻操作与描述。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Row",
+        "Carousel",
+        "Actions",
+        "Icon"
+      ],
+      "category": "内容浏览",
+      "controls": {
+        "author": [
+          "作者",
+          "Mira"
+        ],
+        "text": [
+          "正文",
+          "海岸线上的夏日"
+        ]
+      },
+      "exportName": "Post",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Post />",
+      "visible": {
+        "icons": [
+          "ellipsis",
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1,
+          0
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/modules/Post"
+    },
+    "Stories": {
+      "id": "Stories",
+      "label": "横向头像栏",
+      "usage": "并排展示可横滑的入口，适合联系人或创作者。",
+      "api": "items, onOpen",
+      "kind": "modules",
+      "scenario": "并排展示可横滑的入口，适合联系人或创作者。",
+      "refs": [
+        "feed",
+        "profile",
+        "dm"
+      ],
+      "deps": [
+        "Avatar"
+      ],
+      "category": "内容浏览",
+      "controls": {},
+      "exportName": "Stories",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Stories />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "bindings": [
+        "component.Avatar.radius"
+      ],
+      "key": "instagram-h5/modules/Stories"
+    },
+    "Carousel": {
+      "id": "Carousel",
+      "label": "多图轮播",
+      "usage": "同一对象的多个视角，点击前进或通过圆点定位。",
+      "api": "items, ratio",
+      "kind": "modules",
+      "scenario": "同一对象的多个视角，点击前进或通过圆点定位。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Photo",
+        "Dots"
+      ],
+      "category": "内容浏览",
+      "controls": {
+        "ratio": [
+          "比例",
+          [
+            "4/5",
+            "1",
+            "3/4"
+          ]
+        ]
+      },
+      "exportName": "Carousel",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Carousel items={photos} />",
+      "visible": {
+        "icons": [],
+        "media": [
+          0
+        ]
+      },
+      "bindings": [
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary"
+      ],
+      "key": "instagram-h5/modules/Carousel"
+    },
+    "Actions": {
+      "id": "Actions",
+      "label": "内容操作栏",
+      "usage": "公开反馈在主侧，私人收藏移至末端。",
+      "api": "onComment, onShare",
+      "kind": "modules",
+      "scenario": "公开反馈在主侧，私人收藏移至末端。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Reaction",
+        "IconButton",
+        "Bookmark"
+      ],
+      "category": "反馈与操作",
+      "controls": {},
+      "exportName": "Actions",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Actions />",
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "key": "instagram-h5/modules/Actions"
+    },
+    "Grid": {
+      "id": "Grid",
+      "label": "三列媒体网格",
+      "usage": "浏览相互独立的视觉对象，点击进入单项。",
+      "api": "items, onOpen",
+      "kind": "modules",
+      "scenario": "浏览相互独立的视觉对象，点击进入单项。",
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "deps": [
+        "Photo"
+      ],
+      "category": "内容浏览",
+      "controls": {},
+      "exportName": "Grid",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Grid items={photos} onOpen={open} />",
+      "visible": {
+        "icons": [],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "bindings": [],
+      "key": "instagram-h5/modules/Grid"
+    },
+    "ProfileHeader": {
+      "id": "ProfileHeader",
+      "label": "身份与统计",
+      "usage": "先识别主体和影响力，再决定是否建立联系。",
+      "api": "name, bio, stats, onMessage",
+      "kind": "modules",
+      "scenario": "先识别主体和影响力，再决定是否建立联系。",
+      "refs": [
+        "profile"
+      ],
+      "deps": [
+        "Avatar",
+        "Stat",
+        "Button"
+      ],
+      "category": "身份与联系",
+      "controls": {
+        "name": [
+          "名称",
+          "Mira Rossi"
+        ],
+        "bio": [
+          "介绍",
+          "Visual diary · Italy"
+        ]
+      },
+      "exportName": "ProfileHeader",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<ProfileHeader />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Avatar.radius",
+        "semantic.font.subtitle",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/modules/ProfileHeader"
+    },
+    "Composer": {
+      "id": "Composer",
+      "label": "行内发送区",
+      "usage": "在当前上下文补充短文本，内容非空才显示发送。",
+      "api": "placeholder, onSend",
+      "kind": "modules",
+      "scenario": "在当前上下文补充短文本，内容非空才显示发送。",
+      "refs": [
+        "comment",
+        "live"
+      ],
+      "deps": [
+        "Avatar",
+        "Icon"
+      ],
+      "category": "反馈与操作",
+      "controls": {
+        "placeholder": [
+          "提示",
+          "添加评论…"
+        ]
+      },
+      "exportName": "Composer",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Composer />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.Avatar.radius"
+      ],
+      "key": "instagram-h5/modules/Composer"
+    },
+    "Comments": {
+      "id": "Comments",
+      "label": "讨论面板",
+      "usage": "保留原内容，读取回复、输入、发送后原位更新。",
+      "api": "title, initial, onClose",
+      "kind": "modules",
+      "scenario": "保留原内容，读取回复、输入、发送后原位更新。",
+      "refs": [
+        "comment"
+      ],
+      "deps": [
+        "Sheet",
+        "Row",
+        "Reaction",
+        "Composer"
+      ],
+      "category": "反馈与操作",
+      "controls": {},
+      "exportName": "Comments",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Comments />",
+      "visible": {
+        "icons": [
+          "heart"
+        ],
+        "media": [
+          0,
+          1
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/modules/Comments"
+    },
+    "MessageList": {
+      "id": "MessageList",
+      "label": "会话列表",
+      "usage": "按对象组织多条摘要，点击整行进入详情。",
+      "api": "items, onOpen",
+      "kind": "modules",
+      "scenario": "按对象组织多条摘要，点击整行进入详情。",
+      "refs": [
+        "dm"
+      ],
+      "deps": [
+        "Row",
+        "Icon"
+      ],
+      "category": "身份与联系",
+      "controls": {},
+      "exportName": "MessageList",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<MessageList />",
+      "visible": {
+        "icons": [
+          "video"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.Avatar.radius",
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/modules/MessageList"
+    },
+    "Rail": {
+      "id": "Rail",
+      "label": "悬浮操作列",
+      "usage": "沉浸阅读时把常用操作收在画面一侧。",
+      "api": "onComment",
+      "kind": "modules",
+      "scenario": "沉浸阅读时把常用操作收在画面一侧。",
+      "refs": [
+        "reels"
+      ],
+      "deps": [
+        "Reaction",
+        "IconButton",
+        "Bookmark"
+      ],
+      "category": "反馈与操作",
+      "controls": {},
+      "exportName": "Rail",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Rail />",
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "bookmark"
+        ],
+        "media": []
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "key": "instagram-h5/modules/Rail"
+    },
+    "Form": {
+      "id": "Form",
+      "label": "单任务表单",
+      "usage": "一次聚焦一个字段，填写后通过主操作推进。",
+      "api": "title, label, action, onSubmit",
+      "kind": "modules",
+      "scenario": "一次聚焦一个字段，填写后通过主操作推进。",
+      "refs": [
+        "join",
+        "login"
+      ],
+      "deps": [
+        "Input",
+        "Button"
+      ],
+      "category": "任务流程",
+      "controls": {
+        "title": [
+          "标题",
+          "加入活动"
+        ],
+        "label": [
+          "字段",
+          "姓名"
+        ],
+        "action": [
+          "按钮",
+          "确定"
+        ]
+      },
+      "exportName": "Form",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Form />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary"
+      ],
+      "key": "instagram-h5/modules/Form"
+    },
+    "MusicMessage": {
+      "id": "MusicMessage",
+      "label": "私信音乐分享",
+      "usage": "在对话中试听和转发音频，示例不发送真实消息。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "在对话中试听和转发音频，示例不发送真实消息。",
+      "refs": [
+        "vinyl",
+        "dm"
+      ],
+      "deps": [
+        "MusicCard",
+        "Avatar"
+      ],
+      "category": "私信",
+      "controls": {},
+      "exportName": "MusicMessage",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<MusicMessage />",
+      "visible": {
+        "icons": [
+          "send"
+        ],
+        "media": [
+          1,
+          0
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.MusicCard.radius",
+        "component.MusicCard.caption",
+        "component.MusicCard.action"
+      ],
+      "key": "instagram-h5/templates/MusicMessage"
+    },
+    "CommentHistory": {
+      "id": "CommentHistory",
+      "label": "评论记录",
+      "usage": "通过标签切换评论方向，在空内容区说明记录来源。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "通过标签切换评论方向，在空内容区说明记录来源。",
+      "refs": [
+        "empty-history"
+      ],
+      "deps": [
+        "EmptyState",
+        "Tabs"
+      ],
+      "category": "个人主页",
+      "controls": {},
+      "exportName": "CommentHistory",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<CommentHistory />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "semantic.size.control",
+        "component.EmptyState.title",
+        "component.EmptyState.description",
+        "component.EmptyState.stroke"
+      ],
+      "key": "instagram-h5/templates/CommentHistory"
+    },
+    "Feed": {
+      "id": "Feed",
+      "label": "动态首页",
+      "usage": "连续浏览内容，试试切图、喜欢与评论。",
+      "api": "title, open",
+      "kind": "templates",
+      "scenario": "连续浏览内容，试试切图、喜欢与评论。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Stories",
+        "Post",
+        "Comments",
+        "Story",
+        "NavBar"
+      ],
+      "category": "首页",
+      "controls": {},
+      "exportName": "Feed",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Feed />",
+      "visible": {
+        "icons": [
+          "plus",
+          "heart",
+          "ellipsis",
+          "message-circle",
+          "send",
+          "bookmark",
+          "house",
+          "clapperboard",
+          "search",
+          "circle-user-round"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/templates/Feed"
+    },
+    "Profile": {
+      "id": "Profile",
+      "label": "个人主页",
+      "usage": "查看主体、切换内容分类，再打开单个作品。",
+      "api": "title, open",
+      "kind": "templates",
+      "scenario": "查看主体、切换内容分类，再打开单个作品。",
+      "refs": [
+        "profile"
+      ],
+      "deps": [
+        "ProfileHeader",
+        "Stories",
+        "Tabs",
+        "Grid",
+        "Story",
+        "NavBar"
+      ],
+      "category": "个人主页",
+      "controls": {},
+      "exportName": "Profile",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Profile />",
+      "visible": {
+        "icons": [
+          "plus",
+          "menu",
+          "house",
+          "clapperboard",
+          "send",
+          "search",
+          "circle-user-round"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "component.Reaction.active",
+        "semantic.size.control",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/templates/Profile"
+    },
+    "Explore": {
+      "id": "Explore",
+      "label": "搜索与发现",
+      "usage": "探索内容池，输入旅行或美食可缩小集合。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "探索内容池，输入旅行或美食可缩小集合。",
+      "refs": [
+        "search"
+      ],
+      "deps": [
+        "Search",
+        "Topics",
+        "Grid",
+        "Story",
+        "NavBar"
+      ],
+      "category": "搜索",
+      "controls": {},
+      "exportName": "Explore",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Explore />",
+      "visible": {
+        "icons": [
+          "search",
+          "house",
+          "clapperboard",
+          "send",
+          "circle-user-round"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.color.surface.subtle"
+      ],
+      "key": "instagram-h5/templates/Explore"
+    },
+    "Reels": {
+      "id": "Reels",
+      "label": "沉浸浏览",
+      "usage": "单项占满视野，点击图片切换，右侧操作。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "单项占满视野，点击图片切换，右侧操作。",
+      "refs": [
+        "reels"
+      ],
+      "deps": [
+        "Photo",
+        "Tabs",
+        "Rail",
+        "Row",
+        "Comments",
+        "NavBar"
+      ],
+      "category": "短视频",
+      "controls": {},
+      "exportName": "Reels",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Reels />",
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "bookmark",
+          "house",
+          "clapperboard",
+          "send",
+          "search",
+          "circle-user-round"
+        ],
+        "media": [
+          3,
+          1
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.size.control",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/templates/Reels"
+    },
+    "Inbox": {
+      "id": "Inbox",
+      "label": "消息收件箱",
+      "usage": "检索联系人并进入会话。",
+      "api": "title",
+      "kind": "templates",
+      "scenario": "检索联系人并进入会话。",
+      "refs": [
+        "dm"
+      ],
+      "deps": [
+        "Stories",
+        "Search",
+        "MessageList",
+        "Comments",
+        "NavBar"
+      ],
+      "category": "私信",
+      "controls": {},
+      "exportName": "Inbox",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Inbox />",
+      "visible": {
+        "icons": [
+          "square-pen",
+          "search",
+          "video",
+          "house",
+          "clapperboard",
+          "send",
+          "circle-user-round"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/templates/Inbox"
+    },
+    "Discussion": {
+      "id": "Discussion",
+      "label": "内容评论",
+      "usage": "在详情之上查看讨论，输入文字发送。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "在详情之上查看讨论，输入文字发送。",
+      "refs": [
+        "comment",
+        "feed"
+      ],
+      "deps": [
+        "Feed"
+      ],
+      "category": "首页",
+      "controls": {},
+      "exportName": "Discussion",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Discussion />",
+      "visible": {
+        "icons": [
+          "plus",
+          "heart",
+          "ellipsis",
+          "message-circle",
+          "send",
+          "bookmark",
+          "x"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/templates/Discussion"
+    },
+    "Story": {
+      "id": "Story",
+      "label": "全屏故事",
+      "usage": "连续切换单项，图像上叠加身份与操作。",
+      "api": "index, name, onClose",
+      "kind": "templates",
+      "scenario": "连续切换单项，图像上叠加身份与操作。",
+      "refs": [
+        "story"
+      ],
+      "deps": [
+        "Photo",
+        "Actions"
+      ],
+      "category": "首页",
+      "controls": {},
+      "exportName": "Story",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Story />",
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "key": "instagram-h5/templates/Story"
+    },
+    "Editor": {
+      "id": "Editor",
+      "label": "媒体编辑",
+      "usage": "画布下方选择工具，照片变化仅示意选择反馈。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "画布下方选择工具，照片变化仅示意选择反馈。",
+      "refs": [
+        "creator"
+      ],
+      "deps": [
+        "Photo",
+        "Toolbar"
+      ],
+      "category": "创作与分析",
+      "controls": {},
+      "exportName": "Editor",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Editor />",
+      "visible": {
+        "icons": [
+          "music",
+          "type",
+          "layers",
+          "sliders-horizontal"
+        ],
+        "media": [
+          0
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.BottomBar.fill",
+        "semantic.color.text.inverse"
+      ],
+      "key": "instagram-h5/templates/Editor"
+    },
+    "Signup": {
+      "id": "Signup",
+      "label": "分步输入",
+      "usage": "先收集一项信息，再输入六位数字，演示无真实提交。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "先收集一项信息，再输入六位数字，演示无真实提交。",
+      "refs": [
+        "join"
+      ],
+      "deps": [
+        "Form",
+        "Code",
+        "Button"
+      ],
+      "category": "新手引导",
+      "controls": {},
+      "exportName": "Signup",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Signup />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary",
+        "semantic.size.field",
+        "semantic.radius.medium"
+      ],
+      "key": "instagram-h5/templates/Signup"
+    },
+    "Insights": {
+      "id": "Insights",
+      "label": "数据概览",
+      "usage": "先看汇总数据，再切换维度查看占比。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "先看汇总数据，再切换维度查看占比。",
+      "refs": [
+        "stats"
+      ],
+      "deps": [
+        "Stat",
+        "Tabs",
+        "Chart"
+      ],
+      "category": "创作与分析",
+      "controls": {},
+      "exportName": "Insights",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Insights />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "semantic.space.tight",
+        "semantic.radius.full",
+        "semantic.size.control"
+      ],
+      "key": "instagram-h5/templates/Insights"
+    },
+    "StreamLayout": {
+      "id": "StreamLayout",
+      "exportName": "StreamLayout",
+      "label": "图文信息流",
+      "category": "连续阅读",
+      "usage": "在内容流中浏览来源、切换多图并打开评论。",
+      "scenario": "在内容流中浏览来源、切换多图并打开评论。",
+      "api": "title, author, caption, items",
+      "deps": [
+        "Stories",
+        "Post",
+        "Comments",
+        "Story"
+      ],
+      "refs": [
+        "feed",
+        "comment"
+      ],
+      "kind": "patterns",
+      "controls": {
+        "title": [
+          "标题",
+          "旅行日记"
+        ],
+        "author": [
+          "作者",
+          "Mira"
+        ],
+        "caption": [
+          "正文",
+          "海岸线上的夏日"
+        ]
+      },
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<StreamLayout />",
+      "visible": {
+        "icons": [
+          "ellipsis",
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/patterns/StreamLayout"
+    },
+    "GalleryLayout": {
+      "id": "GalleryLayout",
+      "exportName": "GalleryLayout",
+      "label": "可筛选图库",
+      "category": "探索与查找",
+      "usage": "通过搜索和单选标签缩小集合，点击封面查看单项。",
+      "scenario": "通过搜索和单选标签缩小集合，点击封面查看单项。",
+      "api": "title, placeholder, items",
+      "deps": [
+        "Search",
+        "Topics",
+        "Grid",
+        "Sheet",
+        "Photo"
+      ],
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "kind": "patterns",
+      "controls": {
+        "title": [
+          "标题",
+          "发现灵感"
+        ],
+        "placeholder": [
+          "提示",
+          "搜索图片"
+        ]
+      },
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<GalleryLayout />",
+      "visible": {
+        "icons": [
+          "search"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.color.surface.subtle",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/patterns/GalleryLayout"
+    },
+    "DirectoryLayout": {
+      "id": "DirectoryLayout",
+      "exportName": "DirectoryLayout",
+      "label": "可收藏列表",
+      "category": "探索与查找",
+      "usage": "按名称查找对象，独立收藏，选择一行展开详情。",
+      "scenario": "按名称查找对象，独立收藏，选择一行展开详情。",
+      "api": "title, placeholder, items",
+      "deps": [
+        "Search",
+        "Row",
+        "Bookmark",
+        "Sheet",
+        "Photo"
+      ],
+      "refs": [
+        "dm",
+        "feed"
+      ],
+      "kind": "patterns",
+      "controls": {
+        "title": [
+          "标题",
+          "创作者"
+        ],
+        "placeholder": [
+          "提示",
+          "搜索名称"
+        ]
+      },
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<DirectoryLayout />",
+      "visible": {
+        "icons": [
+          "search",
+          "bookmark"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/patterns/DirectoryLayout"
+    },
+    "SummaryLayout": {
+      "id": "SummaryLayout",
+      "exportName": "SummaryLayout",
+      "label": "数据总览",
+      "category": "数据分析",
+      "usage": "先读关键数据，再从占比切到明细。",
+      "scenario": "先读关键数据，再从占比切到明细。",
+      "api": "title, label, value, metrics",
+      "deps": [
+        "Stat",
+        "Tabs",
+        "Chart"
+      ],
+      "refs": [
+        "stats"
+      ],
+      "kind": "patterns",
+      "controls": {
+        "title": [
+          "标题",
+          "内容表现"
+        ],
+        "label": [
+          "标签",
+          "新访客"
+        ],
+        "value": [
+          "占比",
+          68,
+          0,
+          100
+        ]
+      },
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<SummaryLayout />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "semantic.space.tight",
+        "semantic.radius.full",
+        "semantic.size.control"
+      ],
+      "key": "instagram-h5/patterns/SummaryLayout"
+    }
+  },
+  "devices": {
+    "defaultId": "393",
+    "acceptance": [
+      "393",
+      "375",
+      "320",
+      "430",
+      "iphone-duo-closed",
+      "iphone-duo-partially-open",
+      "iphone-duo-fully-open"
+    ],
+    "devices": [
+      {
+        "id": "393",
+        "label": "标准",
+        "width": 393,
+        "height": 852,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "375",
+        "label": "紧凑",
+        "width": 375,
+        "height": 812,
+        "radius": 39,
+        "corners": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "320",
+        "label": "小屏",
+        "width": 320,
+        "height": 640,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "430",
+        "label": "大屏",
+        "width": 430,
+        "height": 932,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-duo-closed",
+        "label": "iPhone Duo · 收起外屏",
+        "width": 466,
+        "height": 678,
+        "radius": 59,
+        "corners": [
+          8,
+          59,
+          59,
+          8
+        ],
+        "posture": "closed",
+        "hinge": null
+      },
+      {
+        "id": "iphone-duo-partially-open",
+        "label": "iPhone Duo · 半展开内屏",
+        "width": 669,
+        "height": 951,
+        "radius": 59,
+        "corners": [
+          59,
+          59,
+          59,
+          59
+        ],
+        "posture": "partially-open",
+        "hinge": {
+          "y": 455.5,
+          "height": 40
+        }
+      },
+      {
+        "id": "iphone-duo-fully-open",
+        "label": "iPhone Duo · 完全展开内屏",
+        "width": 669,
+        "height": 951,
+        "radius": 59,
+        "corners": [
+          59,
+          59,
+          59,
+          59
+        ],
+        "posture": "fully-open",
+        "hinge": null
+      },
+      {
+        "id": "iphone-18-pro-max",
+        "label": "iPhone 18 Pro Max",
+        "width": 440,
+        "height": 956,
+        "radius": 62,
+        "corners": [
+          62,
+          62,
+          62,
+          62
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-18-pro",
+        "label": "iPhone 18 Pro",
+        "width": 402,
+        "height": 874,
+        "radius": 62,
+        "corners": [
+          62,
+          62,
+          62,
+          62
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-17e",
+        "label": "iPhone 17e",
+        "width": 390,
+        "height": 844,
+        "radius": 47.33,
+        "corners": [
+          47.33,
+          47.33,
+          47.33,
+          47.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-air",
+        "label": "iPhone Air",
+        "width": 420,
+        "height": 912,
+        "radius": 62,
+        "corners": [
+          62,
+          62,
+          62,
+          62
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-17-pro-max",
+        "label": "iPhone 17 Pro Max",
+        "width": 440,
+        "height": 956,
+        "radius": 62,
+        "corners": [
+          62,
+          62,
+          62,
+          62
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-17-pro",
+        "label": "iPhone 17 Pro",
+        "width": 402,
+        "height": 874,
+        "radius": 62,
+        "corners": [
+          62,
+          62,
+          62,
+          62
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-17",
+        "label": "iPhone 17",
+        "width": 402,
+        "height": 874,
+        "radius": 62,
+        "corners": [
+          62,
+          62,
+          62,
+          62
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-16e",
+        "label": "iPhone 16e",
+        "width": 390,
+        "height": 844,
+        "radius": 47.33,
+        "corners": [
+          47.33,
+          47.33,
+          47.33,
+          47.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-16-pro-max",
+        "label": "iPhone 16 Pro Max",
+        "width": 440,
+        "height": 956,
+        "radius": 62,
+        "corners": [
+          62,
+          62,
+          62,
+          62
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-16-pro",
+        "label": "iPhone 16 Pro",
+        "width": 402,
+        "height": 874,
+        "radius": 62,
+        "corners": [
+          62,
+          62,
+          62,
+          62
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-16-plus",
+        "label": "iPhone 16 Plus",
+        "width": 430,
+        "height": 932,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-16",
+        "label": "iPhone 16",
+        "width": 393,
+        "height": 852,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-15-pro-max",
+        "label": "iPhone 15 Pro Max",
+        "width": 430,
+        "height": 932,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-15-pro",
+        "label": "iPhone 15 Pro",
+        "width": 393,
+        "height": 852,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-15-plus",
+        "label": "iPhone 15 Plus",
+        "width": 430,
+        "height": 932,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-15",
+        "label": "iPhone 15",
+        "width": 393,
+        "height": 852,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-14-pro-max",
+        "label": "iPhone 14 Pro Max",
+        "width": 430,
+        "height": 932,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-14-pro",
+        "label": "iPhone 14 Pro",
+        "width": 393,
+        "height": 852,
+        "radius": 55,
+        "corners": [
+          55,
+          55,
+          55,
+          55
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-14-plus",
+        "label": "iPhone 14 Plus",
+        "width": 428,
+        "height": 926,
+        "radius": 53.33,
+        "corners": [
+          53.33,
+          53.33,
+          53.33,
+          53.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-14",
+        "label": "iPhone 14",
+        "width": 390,
+        "height": 844,
+        "radius": 47.33,
+        "corners": [
+          47.33,
+          47.33,
+          47.33,
+          47.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-se-3rd-generation",
+        "label": "iPhone SE（第 3 代）",
+        "width": 375,
+        "height": 667,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-13-pro-max",
+        "label": "iPhone 13 Pro Max",
+        "width": 428,
+        "height": 926,
+        "radius": 53.33,
+        "corners": [
+          53.33,
+          53.33,
+          53.33,
+          53.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-13-pro",
+        "label": "iPhone 13 Pro",
+        "width": 390,
+        "height": 844,
+        "radius": 47.33,
+        "corners": [
+          47.33,
+          47.33,
+          47.33,
+          47.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-13-mini",
+        "label": "iPhone 13 mini",
+        "width": 375,
+        "height": 812,
+        "radius": 44,
+        "corners": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-13",
+        "label": "iPhone 13",
+        "width": 390,
+        "height": 844,
+        "radius": 47.33,
+        "corners": [
+          47.33,
+          47.33,
+          47.33,
+          47.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-12-pro-max",
+        "label": "iPhone 12 Pro Max",
+        "width": 428,
+        "height": 926,
+        "radius": 53.33,
+        "corners": [
+          53.33,
+          53.33,
+          53.33,
+          53.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-12-pro",
+        "label": "iPhone 12 Pro",
+        "width": 390,
+        "height": 844,
+        "radius": 47.33,
+        "corners": [
+          47.33,
+          47.33,
+          47.33,
+          47.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-12-mini",
+        "label": "iPhone 12 mini",
+        "width": 375,
+        "height": 812,
+        "radius": 44,
+        "corners": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-12",
+        "label": "iPhone 12",
+        "width": 390,
+        "height": 844,
+        "radius": 47.33,
+        "corners": [
+          47.33,
+          47.33,
+          47.33,
+          47.33
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-se-2nd-generation",
+        "label": "iPhone SE（第 2 代）",
+        "width": 375,
+        "height": 667,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-11-pro-max",
+        "label": "iPhone 11 Pro Max",
+        "width": 414,
+        "height": 896,
+        "radius": 39,
+        "corners": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-11-pro",
+        "label": "iPhone 11 Pro",
+        "width": 375,
+        "height": 812,
+        "radius": 39,
+        "corners": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-11",
+        "label": "iPhone 11",
+        "width": 414,
+        "height": 896,
+        "radius": 41.5,
+        "corners": [
+          41.5,
+          41.5,
+          41.5,
+          41.5
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-xs-max",
+        "label": "iPhone XS Max",
+        "width": 414,
+        "height": 896,
+        "radius": 39,
+        "corners": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-xs",
+        "label": "iPhone XS",
+        "width": 375,
+        "height": 812,
+        "radius": 39,
+        "corners": [
+          39,
+          39,
+          39,
+          39
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-xr",
+        "label": "iPhone XR",
+        "width": 414,
+        "height": 896,
+        "radius": 41.5,
+        "corners": [
+          41.5,
+          41.5,
+          41.5,
+          41.5
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-8-plus",
+        "label": "iPhone 8 Plus",
+        "width": 414,
+        "height": 736,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-8",
+        "label": "iPhone 8",
+        "width": 375,
+        "height": 667,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-7-plus",
+        "label": "iPhone 7 Plus",
+        "width": 414,
+        "height": 736,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-7",
+        "label": "iPhone 7",
+        "width": 375,
+        "height": 667,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-se-1st-generation",
+        "label": "iPhone SE（第 1 代）",
+        "width": 320,
+        "height": 568,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-6s-plus",
+        "label": "iPhone 6s Plus",
+        "width": 414,
+        "height": 736,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-6s",
+        "label": "iPhone 6s",
+        "width": 375,
+        "height": 667,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-6-plus",
+        "label": "iPhone 6 Plus",
+        "width": 414,
+        "height": 736,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-6",
+        "label": "iPhone 6",
+        "width": 375,
+        "height": 667,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      },
+      {
+        "id": "iphone-5s",
+        "label": "iPhone 5s",
+        "width": 320,
+        "height": 568,
+        "radius": 0,
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "posture": "phone",
+        "hinge": null
+      }
+    ]
+  },
+  "types": [
+    {
+      "id": "Button",
+      "exportName": "Button",
+      "label": "按钮",
+      "classification": "mapped",
+      "category": "操作",
+      "referenceType": "Button",
+      "scenario": "当用户需要读懂动作含义再做决定时，使用文字按钮。高频且含义明确的动作可用图标按钮。",
+      "tokenRefs": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong"
+      ]
+    },
+    {
+      "id": "Icon",
+      "exportName": "Icon",
+      "label": "图标图形",
+      "classification": "graphic",
+      "category": "图形素材",
+      "role": "graphic",
+      "scenario": "先看图形有没有独立动作。搜索框前的放大镜提示可以输入，文字旁的心形可以标识喜欢数量。需要点击时改用图标按钮。",
+      "tokenRefs": [
+        "component.Icon.size"
+      ]
+    },
+    {
+      "id": "IconButton",
+      "exportName": "IconButton",
+      "label": "图标按钮",
+      "classification": "extension",
+      "category": "操作",
+      "family": "IconButton",
+      "role": "action",
+      "referenceType": null,
+      "scenario": "关闭、返回、分享等单次操作只绑定点击。需要保留状态时传入 active，给按钮设置能读出动作的名称。",
+      "tokenRefs": [
+        "component.IconButton.height",
+        "component.Icon.size"
+      ]
+    },
+    {
+      "id": "Photo",
+      "exportName": "Image",
+      "label": "图片",
+      "classification": "mapped",
+      "category": "信息展示",
+      "referenceType": "Image",
+      "scenario": "重点在图片内容时使用，比例取决于同组图片的呈现方式。表达人物身份时用头像。",
+      "tokenRefs": []
+    },
+    {
+      "id": "Avatar",
+      "exportName": "Avatar",
+      "label": "头像",
+      "classification": "mapped",
+      "category": "信息展示",
+      "referenceType": "Avatar",
+      "scenario": "当人物或组织身份需要被快速识别时使用。图片旁保留可读名称。",
+      "tokenRefs": [
+        "component.Avatar.radius"
+      ]
+    },
+    {
+      "id": "Badge",
+      "exportName": "Badge",
+      "label": "徽标",
+      "classification": "mapped",
+      "category": "信息展示",
+      "referenceType": "Badge",
+      "scenario": "状态会影响用户下一步判断时使用。让用户在不辨别颜色的情况下也能读懂状态。",
+      "tokenRefs": [
+        "component.Badge.active",
+        "semantic.radius.full",
+        "semantic.font.caption"
+      ]
+    },
+    {
+      "id": "Stat",
+      "exportName": "Statistic",
+      "label": "统计数值",
+      "classification": "extension",
+      "category": "信息展示",
+      "referenceType": null,
+      "scenario": "展示一个可独立理解的数字时使用。多个数字并排时统一单位和标签位置。",
+      "tokenRefs": [
+        "semantic.font.subtitle",
+        "semantic.font.caption"
+      ]
+    },
+    {
+      "id": "Chart",
+      "exportName": "ProportionBar",
+      "label": "占比条",
+      "classification": "extension",
+      "category": "信息展示",
+      "referenceType": null,
+      "scenario": "需要比较部分和整体的关系时使用。只看绝对数量时用数据指标。",
+      "tokenRefs": [
+        "semantic.space.tight",
+        "semantic.radius.full"
+      ]
+    },
+    {
+      "id": "Reaction",
+      "exportName": "Reaction",
+      "label": "喜欢计数",
+      "classification": "variant",
+      "category": "操作",
+      "family": "IconButton",
+      "role": "counter",
+      "scenario": "用户能表达喜欢并看到总数时使用。再点一次撤销，图形与数字同步恢复。只展示数量时用静态图标和文字。",
+      "tokenRefs": [
+        "component.Reaction.active",
+        "component.IconButton.height",
+        "component.Icon.size"
+      ]
+    },
+    {
+      "id": "Bookmark",
+      "exportName": "Bookmark",
+      "label": "收藏按钮",
+      "classification": "variant",
+      "category": "操作",
+      "family": "IconButton",
+      "role": "toggle",
+      "scenario": "用户需要保存或移除个人标记时使用。仅切换自己的状态，保留原内容和浏览位置。",
+      "tokenRefs": [
+        "component.IconButton.height",
+        "component.Icon.size"
+      ]
+    },
+    {
+      "id": "Search",
+      "exportName": "SearchBar",
+      "label": "搜索框",
+      "classification": "mapped",
+      "category": "输入与筛选",
+      "referenceType": "SearchBar",
+      "scenario": "需要输入关键词筛选集合时使用。放大镜只提示输入用途。若点放大镜才开始搜索，把提交动作交给独立按钮。",
+      "tokenRefs": [
+        "component.SearchBar.fill",
+        "component.Icon.size",
+        "semantic.size.control",
+        "semantic.radius.full"
+      ]
+    },
+    {
+      "id": "Input",
+      "exportName": "Input",
+      "label": "文本输入框",
+      "classification": "mapped",
+      "category": "输入与筛选",
+      "referenceType": "Input",
+      "scenario": "录入一个需要保留或提交的字段时使用。即时查找现有内容时用搜索框。",
+      "tokenRefs": [
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary"
+      ]
+    },
+    {
+      "id": "Code",
+      "exportName": "CodeInput",
+      "label": "验证码输入框",
+      "classification": "extension",
+      "category": "输入与筛选",
+      "referenceType": null,
+      "scenario": "输入具有固定长度的数字串时使用。长度不固定时保留连续输入框。",
+      "tokenRefs": [
+        "semantic.size.field",
+        "semantic.radius.medium"
+      ]
+    },
+    {
+      "id": "Tabs",
+      "exportName": "Tabs",
+      "label": "选项卡",
+      "classification": "mapped",
+      "category": "导航与切换",
+      "referenceType": "Tabs",
+      "scenario": "用户在同一区域切换几种并列视图时使用。只改变结果范围时用筛选标签。",
+      "tokenRefs": [
+        "semantic.size.control"
+      ]
+    },
+    {
+      "id": "Topics",
+      "exportName": "Filter",
+      "label": "筛选",
+      "classification": "mapped",
+      "category": "输入与筛选",
+      "referenceType": "Filter",
+      "scenario": "用户需要快速缩小同一组结果时使用。保留默认或全部选项以便恢复。",
+      "tokenRefs": [
+        "semantic.color.surface.subtle",
+        "semantic.radius.full"
+      ]
+    },
+    {
+      "id": "Dots",
+      "exportName": "Indicator",
+      "label": "分页器",
+      "classification": "mapped",
+      "category": "导航与切换",
+      "referenceType": "Indicator",
+      "scenario": "用户在少量同类内容中逐项浏览时使用。需要按名称跳转时改用标签。",
+      "tokenRefs": [
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary"
+      ]
+    },
+    {
+      "id": "Row",
+      "exportName": "ListItem",
+      "label": "列表项",
+      "classification": "mapped",
+      "category": "信息展示",
+      "referenceType": "List",
+      "scenario": "需要在多条对象之间比较或进入详情时使用。整行与末端操作分别响应，点击末端按钮不应打开详情。",
+      "tokenRefs": [
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ]
+    },
+    {
+      "id": "Sheet",
+      "exportName": "BottomSheet",
+      "label": "半页弹窗",
+      "classification": "mapped",
+      "category": "浮层",
+      "referenceType": "BottomSheet",
+      "scenario": "用户完成一次短操作后还要回到原位置时使用。多步骤任务可单独成页。",
+      "tokenRefs": [
+        "component.BottomSheet.fill"
+      ]
+    },
+    {
+      "id": "NavBar",
+      "exportName": "BottomTab",
+      "label": "底部导航栏",
+      "classification": "mapped",
+      "category": "导航与切换",
+      "referenceType": "BottomTab",
+      "scenario": "在需要随时切换的顶层任务之间导航。局部视图切换使用分页标签。",
+      "tokenRefs": [
+        "semantic.radius.full",
+        "component.IconButton.height"
+      ]
+    },
+    {
+      "id": "Toolbar",
+      "exportName": "BottomBar",
+      "label": "底部功能栏",
+      "classification": "mapped",
+      "category": "操作",
+      "referenceType": "BottomBar",
+      "scenario": "需要在多种工具间反复切换时使用，例如裁剪、添加文字和调整滤镜。单个操作用一个按钮即可。",
+      "tokenRefs": [
+        "component.BottomBar.fill",
+        "component.Icon.size",
+        "semantic.color.text.inverse"
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "StreamLayout",
+      "key": "instagram-h5/patterns/StreamLayout",
+      "kind": "patterns",
+      "category": "连续阅读",
+      "exportName": "StreamLayout",
+      "label": "图文信息流",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "visible": {
+        "icons": [
+          "ellipsis",
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "deps": [
+        "Stories",
+        "Post",
+        "Comments",
+        "Story"
+      ],
+      "refs": [
+        "feed",
+        "comment"
+      ],
+      "api": "title, author, caption, items",
+      "scenario": "在内容流中浏览来源、切换多图并打开评论。"
+    },
+    {
+      "id": "GalleryLayout",
+      "key": "instagram-h5/patterns/GalleryLayout",
+      "kind": "patterns",
+      "category": "探索与查找",
+      "exportName": "GalleryLayout",
+      "label": "可筛选图库",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.color.surface.subtle",
+        "component.BottomSheet.fill"
+      ],
+      "visible": {
+        "icons": [
+          "search"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "deps": [
+        "Search",
+        "Topics",
+        "Grid",
+        "Sheet",
+        "Photo"
+      ],
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "api": "title, placeholder, items",
+      "scenario": "通过搜索和单选标签缩小集合，点击封面查看单项。"
+    },
+    {
+      "id": "DirectoryLayout",
+      "key": "instagram-h5/patterns/DirectoryLayout",
+      "kind": "patterns",
+      "category": "探索与查找",
+      "exportName": "DirectoryLayout",
+      "label": "可收藏列表",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "visible": {
+        "icons": [
+          "search",
+          "bookmark"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "deps": [
+        "Search",
+        "Row",
+        "Bookmark",
+        "Sheet",
+        "Photo"
+      ],
+      "refs": [
+        "dm",
+        "feed"
+      ],
+      "api": "title, placeholder, items",
+      "scenario": "按名称查找对象，独立收藏，选择一行展开详情。"
+    },
+    {
+      "id": "SummaryLayout",
+      "key": "instagram-h5/patterns/SummaryLayout",
+      "kind": "patterns",
+      "category": "数据分析",
+      "exportName": "SummaryLayout",
+      "label": "数据总览",
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "semantic.space.tight",
+        "semantic.radius.full",
+        "semantic.size.control"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [
+        "Stat",
+        "Tabs",
+        "Chart"
+      ],
+      "refs": [
+        "stats"
+      ],
+      "api": "title, label, value, metrics",
+      "scenario": "先读关键数据，再从占比切到明细。"
+    }
+  ],
+  "icons": {
+    "send": [
+      [
+        "path",
+        {
+          "d": "M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M20.7 3.3 9.34 14.66"
+        }
+      ]
+    ],
+    "x": [
+      [
+        "path",
+        {
+          "d": "M18 6 6 18"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "m6 6 12 12"
+        }
+      ]
+    ],
+    "plus": [
+      [
+        "path",
+        {
+          "d": "M5 12h14"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M12 5v14"
+        }
+      ]
+    ],
+    "ellipsis": [
+      [
+        "circle",
+        {
+          "cx": "12",
+          "cy": "12",
+          "r": "1"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "19",
+          "cy": "12",
+          "r": "1"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "5",
+          "cy": "12",
+          "r": "1"
+        }
+      ]
+    ],
+    "heart": [
+      [
+        "path",
+        {
+          "d": "M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"
+        }
+      ]
+    ],
+    "search": [
+      [
+        "path",
+        {
+          "d": "m21 21-4.34-4.34"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "11",
+          "cy": "11",
+          "r": "8"
+        }
+      ]
+    ],
+    "arrow-left": [
+      [
+        "path",
+        {
+          "d": "m12 19-7-7 7-7"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M19 12H5"
+        }
+      ]
+    ],
+    "clapperboard": [
+      [
+        "path",
+        {
+          "d": "m12.296 3.464 3.02 3.956"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "m6.18 5.276 3.1 3.899"
+        }
+      ]
+    ],
+    "repeat-2": [
+      [
+        "path",
+        {
+          "d": "m2 9 3-3 3 3"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M13 18H7a2 2 0 0 1-2-2V6"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "m22 15-3 3-3-3"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M11 6h6a2 2 0 0 1 2 2v10"
+        }
+      ]
+    ],
+    "house": [
+      [
+        "path",
+        {
+          "d": "M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+        }
+      ]
+    ],
+    "eye-off": [
+      [
+        "path",
+        {
+          "d": "M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.8 10.8 0 0 1-1.444 2.49"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M14.084 14.158a3 3 0 0 1-4.242-4.242"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "m2 2 20 20"
+        }
+      ]
+    ],
+    "message-circle": [
+      [
+        "path",
+        {
+          "d": "M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+        }
+      ]
+    ],
+    "bookmark": [
+      [
+        "path",
+        {
+          "d": "M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+        }
+      ]
+    ],
+    "sliders-horizontal": [
+      [
+        "path",
+        {
+          "d": "M10 5H3"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M12 19H3"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M14 3v4"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M16 17v4"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M21 12h-9"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M21 19h-5"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M21 5h-7"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M8 10v4"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M8 12H3"
+        }
+      ]
+    ],
+    "chevron-down": [
+      [
+        "path",
+        {
+          "d": "m6 9 6 6 6-6"
+        }
+      ]
+    ],
+    "chevron-right": [
+      [
+        "path",
+        {
+          "d": "m9 18 6-6-6-6"
+        }
+      ]
+    ],
+    "check": [
+      [
+        "path",
+        {
+          "d": "M20 6 9 17l-5-5"
+        }
+      ]
+    ],
+    "plus-circle": [
+      [
+        "circle",
+        {
+          "cx": "12",
+          "cy": "12",
+          "r": "10"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M8 12h8"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M12 8v8"
+        }
+      ]
+    ],
+    "volume-x": [
+      [
+        "path",
+        {
+          "d": "M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "m16.5 14.5 5-5"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "m16.5 9.5 5 5"
+        }
+      ]
+    ],
+    "circle-user-round": [
+      [
+        "path",
+        {
+          "d": "M17.925 20.056a6 6 0 0 0-11.851.001"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "12",
+          "cy": "11",
+          "r": "4"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "12",
+          "cy": "12",
+          "r": "10"
+        }
+      ]
+    ],
+    "at-sign": [
+      [
+        "circle",
+        {
+          "cx": "12",
+          "cy": "12",
+          "r": "4"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"
+        }
+      ]
+    ],
+    "music": [
+      [
+        "path",
+        {
+          "d": "M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "18",
+          "cy": "16",
+          "r": "3"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "6",
+          "cy": "19",
+          "r": "3"
+        }
+      ]
+    ],
+    "type": [
+      [
+        "path",
+        {
+          "d": "M12 4v16"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M9 20h6"
+        }
+      ]
+    ],
+    "layers": [
+      [
+        "path",
+        {
+          "d": "M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"
+        }
+      ]
+    ],
+    "arrow-right": [
+      [
+        "path",
+        {
+          "d": "M5 12h14"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "m12 5 7 7-7 7"
+        }
+      ]
+    ],
+    "mic": [
+      [
+        "path",
+        {
+          "d": "M12 19v3"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M19 10v2a7 7 0 0 1-14 0v-2"
+        }
+      ],
+      [
+        "rect",
+        {
+          "x": "9",
+          "y": "2",
+          "width": "6",
+          "height": "13",
+          "rx": "3"
+        }
+      ]
+    ],
+    "video": [
+      [
+        "path",
+        {
+          "d": "m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"
+        }
+      ],
+      [
+        "rect",
+        {
+          "x": "2",
+          "y": "6",
+          "width": "14",
+          "height": "12",
+          "rx": "2"
+        }
+      ]
+    ],
+    "refresh-cw": [
+      [
+        "path",
+        {
+          "d": "M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M21 3v5h-5"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M8 16H3v5"
+        }
+      ]
+    ],
+    "smile": [
+      [
+        "path",
+        {
+          "d": "M15 10V9"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M16.472 15a6 6 0 0 1-8.943 0"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M9 10V9"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "12",
+          "cy": "12",
+          "r": "10"
+        }
+      ]
+    ],
+    "users": [
+      [
+        "path",
+        {
+          "d": "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M16 3.128a4 4 0 0 1 0 7.744"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M22 21v-2a4 4 0 0 0-3-3.87"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "9",
+          "cy": "7",
+          "r": "4"
+        }
+      ]
+    ],
+    "arrow-up": [
+      [
+        "path",
+        {
+          "d": "m5 12 7-7 7 7"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M12 19V5"
+        }
+      ]
+    ],
+    "square-pen": [
+      [
+        "path",
+        {
+          "d": "M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"
+        }
+      ]
+    ],
+    "phone": [
+      [
+        "path",
+        {
+          "d": "M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+        }
+      ]
+    ],
+    "thumbs-up": [
+      [
+        "path",
+        {
+          "d": "M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M7 10v12"
+        }
+      ]
+    ],
+    "thumbs-down": [
+      [
+        "path",
+        {
+          "d": "M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M17 14V2"
+        }
+      ]
+    ],
+    "menu": [
+      [
+        "path",
+        {
+          "d": "M4 5h16"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M4 12h16"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M4 19h16"
+        }
+      ]
+    ],
+    "grid-3x3": [
+      [
+        "rect",
+        {
+          "width": "18",
+          "height": "18",
+          "x": "3",
+          "y": "3",
+          "rx": "2"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M3 9h18"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M3 15h18"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M9 3v18"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M15 3v18"
+        }
+      ]
+    ],
+    "user-round-plus": [
+      [
+        "path",
+        {
+          "d": "M2 21a8 8 0 0 1 13.292-6"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "10",
+          "cy": "8",
+          "r": "5"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M19 16v6"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M22 19h-6"
+        }
+      ]
+    ],
+    "trending-up": [
+      [
+        "path",
+        {
+          "d": "M16 7h6v6"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "m22 7-8.5 8.5-5-5L2 17"
+        }
+      ]
+    ],
+    "info": [
+      [
+        "circle",
+        {
+          "cx": "12",
+          "cy": "12",
+          "r": "10"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M12 16v-4"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M12 8h.01"
+        }
+      ]
+    ],
+    "archive": [
+      [
+        "rect",
+        {
+          "width": "20",
+          "height": "5",
+          "x": "2",
+          "y": "3",
+          "rx": "1"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M10 12h4"
+        }
+      ]
+    ],
+    "activity": [
+      [
+        "path",
+        {
+          "d": "M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
+        }
+      ]
+    ],
+    "bell": [
+      [
+        "path",
+        {
+          "d": "M10.268 21a2 2 0 0 0 3.464 0"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"
+        }
+      ]
+    ],
+    "clock": [
+      [
+        "circle",
+        {
+          "cx": "12",
+          "cy": "12",
+          "r": "10"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M12 6v6l4 2"
+        }
+      ]
+    ],
+    "lock": [
+      [
+        "rect",
+        {
+          "width": "18",
+          "height": "11",
+          "x": "3",
+          "y": "11",
+          "rx": "2",
+          "ry": "2"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M7 11V7a5 5 0 0 1 10 0v4"
+        }
+      ]
+    ],
+    "user-round-x": [
+      [
+        "path",
+        {
+          "d": "m16.5 16.5 5 5"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "M2 21a8 8 0 0 1 11.531-7.18"
+        }
+      ],
+      [
+        "path",
+        {
+          "d": "m21.5 16.5-5 5"
+        }
+      ],
+      [
+        "circle",
+        {
+          "cx": "10",
+          "cy": "8",
+          "r": "5"
+        }
+      ]
+    ]
+  },
+  "fit": {
+    "suitable": "当用户先看图或视频，再决定关注、收藏或讨论时，可优先复用内容流、媒体网格和轻量操作。",
+    "limited": "如果核心任务是比价、结算或多字段录入，建议只借用局部组件，另行设计信息层级与主流程。"
+  }
+}

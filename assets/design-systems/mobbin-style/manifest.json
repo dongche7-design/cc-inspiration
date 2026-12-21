@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "id": "mobbin-style",
+  "name": "Mobbin Style",
+  "version": "1.1.0",
+  "description": "参考 Mobbin 营销官网的白底、近黑主操作、浅灰表面与柔和圆角，包含 HTML / React 基础组件、模块布局与按需启用的动效。",
+  "source": {
+    "url": "https://mobbin.com/",
+    "captured_at": "2026-12-03",
+    "registered_at": "2026-12-04",
+    "scope": "仅营销官网，非 /sites 外层或 /discover 资源应用",
+    "provenance": "基础与动效参数取自官网 CSS / JS；组件 API、状态和布局独立实现；加载门控与整页转场为补充。",
+    "motion_captured_at": "2026-12-04",
+    "marketing_alias": "https://mobbin.com/homepage",
+    "brand_reviewed_at": "2026-12-16"
+  },
+  "guide": "GUIDE.md",
+  "shared": {
+    "design": "html/design.md",
+    "tokens": "html/tokens.json",
+    "source_report": "html/reference/website-style.md",
+    "source_tokens": "html/reference/source-extracted.json",
+    "icons": "html/assets/icons",
+    "notices": "html/THIRD_PARTY_NOTICES.md",
+    "motion_guide": "motion/MOTION.md",
+    "motion_tokens": "motion/motion-tokens.json",
+    "motion_preview": "motion/preview.html",
+    "motion_evidence": "motion/evidence/sources.json",
+    "motion_validation": "motion/VALIDATION.json",
+    "brand": "brand.json"
+  },
+  "targets": {
+    "html": {
+      "summary": "普通 HTML 或单文件页面改造；无 React、npm、构建依赖。",
+      "files": {
+        "guide": "html/START_HERE.md",
+        "prompt": "html/APPLY_PROMPT.md",
+        "css": "html/mobbin.css",
+        "javascript": "html/mobbin.js",
+        "snippets": "html/snippets",
+        "snippets_json": "html/snippets.json",
+        "reference_page": "html/Mobbin-HTML-Style-Pack.html",
+        "starter": "html/starter.html",
+        "single_file_starter": "html/starter.single.html",
+        "validation": "html/CHECKS.md",
+        "motion_css": "html/mobbin-motion.css",
+        "motion_runtime": "html/mobbin-motion.js",
+        "motion_snippets": "html/motion-snippets",
+        "motion_guide": "html/MOTION.md",
+        "motion_tokens": "html/motion-tokens.json",
+        "motion_preview": "html/motion-preview.html"
+      },
+      "commands": {
+        "optional_regenerate": "python3 scripts/build.py"
+      }
+    },
+    "react": {
+      "summary": "React + TypeScript 组件与 npm 包，提供 Vite 预览、ESM/CSS 构建、类型声明及测试。",
+      "files": {
+        "guide": "react/README.md",
+        "prompt": "react/APPLY_PROMPT.md",
+        "project": "react",
+        "package_json": "react/package.json",
+        "lockfile": "react/package-lock.json",
+        "source": "react/src",
+        "exports": "react/src/index.ts",
+        "esm": "react/dist/index.js",
+        "types": "react/dist/index.d.ts",
+        "css": "react/dist/styles.css",
+        "tokens": "react/tokens/tokens.json",
+        "npm_package": "downloads/mtkit-mobbin-ui-0.2.0.tgz",
+        "preview_source": "react/demo",
+        "preview_built": "react/site/index.html",
+        "offline_reference": "react/preview.html",
+        "validation": "react/VALIDATION.json",
+        "motion_guide": "react/MOTION.md",
+        "motion_components": "react/src/components/Motion.tsx",
+        "layout_components": "react/src/components/Layouts.tsx",
+        "motion_tokens": "react/tokens/motion-tokens.json",
+        "motion_preview_source": "react/demo/MotionLab.tsx"
+      },
+      "commands": {
+        "install": "npm ci",
+        "preview": "npm run dev",
+        "test": "npm test",
+        "build": "npm run build",
+        "package": "npm pack",
+        "motion_preview": "npm run dev # visit /?view=motion"
+      },
+      "package_name": "@mtkit/mobbin-ui",
+      "package_version": "0.2.0",
+      "tested_react_version": "18.3.1",
+      "peer_range": "React 18.3.1 / 19；19 未单独验证"
+    }
+  },
+  "downloads": {
+    "html_style_pack": "downloads/mobbin-html-style-pack.zip",
+    "react_source": "downloads/mobbin-ui-kit-source.zip",
+    "npm_package": "downloads/mtkit-mobbin-ui-0.2.0.tgz"
+  },
+  "components": [
+    "Button",
+    "Icon",
+    "Card",
+    "SearchInput",
+    "Tabs",
+    "Badge",
+    "Header"
+  ],
+  "icon_count": 32,
+  "caveats": [
+    "系统字体替代 Saans，未包含其专有字体文件。",
+    "Lucide 图标为替代素材，非 Mobbin 原始图标。",
+    "不是 Mobbin 官方组件库；补充值已标来源。",
+    "首屏 / Reveal / 展示层使用官网参数并适配素材；加载门控与整页转场是补充实现。"
+  ],
+  "verification": {
+    "artifact_files": "本次已复制、校验文件与压缩包，可跨聊天从 Skill 目录读取。",
+    "behavior": "2026-12-04：HTML 11项、React 22项、类型 / 构建 / 独立安装 / SSR / 类型消费通过；Chrome 验证桌面与375×812、真实加载、连续翻页、减少动态效果和移动菜单。"
+  },
+  "motion_components": [
+    "HeroIntro",
+    "HeroLine",
+    "HeroSupport",
+    "HeroIconSlot",
+    "Reveal",
+    "RevealGroup",
+    "MotionDeck",
+    "MotionScene",
+    "PageTransition",
+    "LoadGate"
+  ],
+  "layout_components": [
+    "FeatureGrid",
+    "FeatureTile",
+    "FeatureSplit",
+    "StoryRail",
+    "StoryCard"
+  ],
+  "kind": "implementation"
+}

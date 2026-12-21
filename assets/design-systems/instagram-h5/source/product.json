@@ -1,0 +1,233 @@
+{
+  "productId": "instagram-h5",
+  "asOf": "2026-12-13",
+  "category": "影像社交",
+  "positioning": {
+    "text": "用照片和短视频分享生活，在关注动态中了解朋友近况，在探索页发现新兴趣，再通过评论或私信展开交流。",
+    "refs": [
+      "store",
+      "connect"
+    ]
+  },
+  "audience": [
+    {
+      "name": "日常分享者",
+      "text": "通过动态和限时内容与朋友保持联系。",
+      "refs": [
+        "store",
+        "connect"
+      ]
+    },
+    {
+      "name": "兴趣浏览者",
+      "text": "浏览推荐、搜索主题，发现值得关注的作品与作者。",
+      "refs": [
+        "store"
+      ]
+    },
+    {
+      "name": "内容创作者",
+      "text": "制作图文和短视频，展示作品，触达关注者以外的受众。",
+      "refs": [
+        "create",
+        "store"
+      ]
+    }
+  ],
+  "context": {
+    "text": "Pew 2026 年美国成人调查中，18–29 岁受访者有 79% 使用 Instagram，30–49 岁为 64%。这两个数字表示各年龄组的使用率，不能推算全球用户构成。",
+    "refs": [
+      "pew"
+    ]
+  },
+  "sources": [
+    {
+      "id": "store",
+      "kind": "official",
+      "title": "Instagram · App Store",
+      "url": "https://apps.apple.com/us/app/instagram/id389801252",
+      "note": "产品定位、动态、限时内容、探索、短视频与聊天。"
+    },
+    {
+      "id": "connect",
+      "kind": "official",
+      "title": "Meta · 好友与内容互动",
+      "url": "https://about.fb.com/news/2025/08/new-instagram-features-help-you-connect/",
+      "note": "好友互动、转发及从 Reels 发起对话。"
+    },
+    {
+      "id": "create",
+      "kind": "official",
+      "title": "Meta · 创作者与作品分发",
+      "url": "https://about.fb.com/news/2025/06/inspiring-creativity-that-brings-people-together/",
+      "note": "创作者工具与面向未关注用户的试发机制。"
+    },
+    {
+      "id": "messages",
+      "kind": "official",
+      "title": "Meta · 私信功能",
+      "url": "https://about.fb.com/news/2025/02/new-instagram-dm-features-stay-connected/",
+      "note": "聊天内分享、消息与媒体互动。"
+    },
+    {
+      "id": "pew",
+      "kind": "industry",
+      "title": "Pew Research Center · 2026 美国社交媒体调查",
+      "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+      "note": "美国成人按年龄的使用率，调查期为 2026 年 1 月 30 日至 6 月 18 日。"
+    }
+  ],
+  "framework": [
+    {
+      "id": "feed",
+      "name": "动态互动",
+      "features": [
+        "Feed 动态",
+        "Stories 限时动态",
+        "评论"
+      ],
+      "keywords": [
+        "社区",
+        "图文",
+        "信息流",
+        "社交",
+        "评论",
+        "点赞",
+        "feed",
+        "帖子"
+      ],
+      "steps": [
+        "打开首页",
+        "浏览帖子",
+        "展开评论",
+        "发送回复"
+      ],
+      "refs": [
+        "store",
+        "connect"
+      ],
+      "assets": [
+        "Feed",
+        "Post",
+        "Comments",
+        "StreamLayout"
+      ],
+      "reuse": "适合图文社区。帖子保留作者与内容的关系，评论面板让人回复后能回到原位置。",
+      "limit": "正文前置、长文折叠、横滑切图需另行实现。"
+    },
+    {
+      "id": "discovery",
+      "name": "兴趣发现",
+      "features": [
+        "Explore 探索",
+        "主题搜索",
+        "Reels 短视频"
+      ],
+      "keywords": [
+        "探索",
+        "发现",
+        "网格",
+        "画廊",
+        "搜索",
+        "短视频",
+        "相册",
+        "推荐",
+        "reels"
+      ],
+      "steps": [
+        "进入探索",
+        "搜索主题",
+        "浏览结果",
+        "查看作品"
+      ],
+      "refs": [
+        "store",
+        "connect"
+      ],
+      "assets": [
+        "Explore",
+        "Grid",
+        "Reels",
+        "GalleryLayout"
+      ],
+      "reuse": "适合灵感图库和作品集。用网格并排比较封面，打开单项后聚焦内容。",
+      "limit": "推荐排序、真实视频播放和搜索服务需单独接入。"
+    },
+    {
+      "id": "publish",
+      "name": "创作发布",
+      "features": [
+        "媒体编辑",
+        "图文与短视频发布",
+        "个人主页"
+      ],
+      "keywords": [
+        "编辑",
+        "创作",
+        "发布",
+        "作品集",
+        "主页",
+        "作者"
+      ],
+      "steps": [
+        "选择素材",
+        "编辑内容",
+        "分享作品",
+        "查看个人主页"
+      ],
+      "refs": [
+        "create",
+        "store"
+      ],
+      "assets": [
+        "Editor",
+        "Toolbar",
+        "Profile"
+      ],
+      "reuse": "适合拍摄或编辑页面的工具布局，以及创作者个人主页的作品陈列。",
+      "limit": "原型仅演示工具选择和主页展示，未实现媒体处理、上传或真实发布。"
+    },
+    {
+      "id": "conversation",
+      "name": "私信交流",
+      "features": [
+        "Direct 私信",
+        "群聊",
+        "媒体分享"
+      ],
+      "keywords": [
+        "私信",
+        "对话",
+        "消息",
+        "聊天",
+        "好友",
+        "分享",
+        "收件箱"
+      ],
+      "steps": [
+        "打开收件箱",
+        "选择会话",
+        "分享内容",
+        "继续对话"
+      ],
+      "refs": [
+        "messages",
+        "store"
+      ],
+      "assets": [
+        "Inbox",
+        "MessageList",
+        "Composer"
+      ],
+      "reuse": "适合联系人选择和会话收件箱。头像、名称与摘要帮助用户定位对话对象。",
+      "limit": "示例只在本地更新，消息投递、权限与历史记录需由业务接入。"
+    }
+  ],
+  "fit": {
+    "suitable": "当用户先看图或视频，再决定关注、收藏或讨论时，可优先复用内容流、媒体网格和轻量操作。",
+    "limited": "如果核心任务是比价、结算或多字段录入，建议只借用局部组件，另行设计信息层级与主流程。"
+  },
+  "gaps": [
+    "流程按用户任务归纳，导航与功能可能随地区和版本变化。H5 只覆盖列出的示例资产。"
+  ]
+}

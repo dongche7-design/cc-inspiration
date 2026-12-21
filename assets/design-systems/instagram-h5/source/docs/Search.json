@@ -1,0 +1,63 @@
+{
+  "id": "Search",
+  "label": "搜索框",
+  "usage": "集合内查找，输入即时更新结果，清空后恢复。",
+  "api": "placeholder, onChange",
+  "kind": "components",
+  "scenario": "需要输入关键词筛选集合时使用。放大镜只提示输入用途。若点放大镜才开始搜索，把提交动作交给独立按钮。",
+  "refs": [
+    "search",
+    "dm",
+    "settings"
+  ],
+  "deps": [
+    "Icon"
+  ],
+  "category": "输入与筛选",
+  "controls": {
+    "placeholder": [
+      "输入提示",
+      "搜索"
+    ]
+  },
+  "exportName": "SearchBar",
+  "scope": "输入即查询，放大镜仅提示用途。",
+  "referenceType": "SearchBar",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "placeholder",
+      "label": "占位提示",
+      "type": "string"
+    },
+    {
+      "key": "onChange",
+      "label": "变化回调",
+      "type": "函数"
+    }
+  ],
+  "tokens": [
+    "fill"
+  ],
+  "tokenRefs": [
+    "component.SearchBar.fill",
+    "component.Icon.size",
+    "semantic.size.control",
+    "semantic.radius.full"
+  ],
+  "example": "<SearchBar placeholder=\"搜索课程\" onChange={setQuery} />",
+  "visible": {
+    "icons": [
+      "search"
+    ],
+    "media": []
+  },
+  "code": "export function Search({ placeholder = '搜索', onChange }) {\n  const [v, set] = state('')\n  function change(v) {\n    set(v)\n    onChange?.(v)\n  }\n  return (\n    <label className=\"row search\">\n      <Icon name=\"search\" />\n      <input\n        type=\"search\"\n        value={v}\n        aria-label={placeholder}\n        placeholder={placeholder}\n        onChange={(e) => change(e.target.value)}\n      />\n    </label>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.SearchBar.fill",
+    "semantic.size.control",
+    "semantic.radius.full"
+  ],
+  "key": "instagram-h5/components/SearchBar"
+}

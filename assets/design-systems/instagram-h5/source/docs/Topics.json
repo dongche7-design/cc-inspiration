@@ -1,0 +1,49 @@
+{
+  "id": "Topics",
+  "label": "筛选",
+  "usage": "可横向滚动的轻量单选，缩小内容集合。",
+  "api": "items, onSelect",
+  "kind": "components",
+  "scenario": "用户需要快速缩小同一组结果时使用。保留默认或全部选项以便恢复。",
+  "refs": [
+    "search"
+  ],
+  "deps": [
+    "Tabs"
+  ],
+  "category": "输入与筛选",
+  "controls": {},
+  "exportName": "Filter",
+  "scope": "按钮筛选栏，横向单选。",
+  "referenceType": "Filter",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "items",
+      "label": "选项",
+      "type": "string[]"
+    },
+    {
+      "key": "onSelect",
+      "label": "选择回调",
+      "type": "函数"
+    }
+  ],
+  "tokens": [],
+  "tokenRefs": [
+    "semantic.color.surface.subtle",
+    "semantic.radius.full"
+  ],
+  "example": "<Filter items={categories} onSelect={setIndex} />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Topics({ items = ['为你推荐', '旅行', '美食', '建筑', '自然'], onSelect }) {\n  return <Tabs {...{ items, onSelect }} chips />\n}",
+  "bindings": [
+    "semantic.size.control",
+    "semantic.color.surface.subtle",
+    "semantic.radius.full"
+  ],
+  "key": "instagram-h5/components/Filter"
+}

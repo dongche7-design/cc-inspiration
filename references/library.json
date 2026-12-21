@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "emblematic",
+      "name": "Emblematic",
+      "type": "website",
+      "entry": "https://emblematic.dev/",
+      "summary": "可查收录网站的字体、色彩、字号和间距，并获取 DESIGN.md 或 Token，适合把网页风格参考转成可执行的视觉规范。",
+      "tags": [
+        "设计风格",
+        "Design Token",
+        "DESIGN.md",
+        "网站参考",
+        "Agent",
+        "网页风格",
+        "CSS",
+        "MCP"
+      ],
+      "user_notes": "CC 认为这个站点不错，要求加入“CC的灵感”初始收藏。",
+      "added_at": "2026-12-03",
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "source-read",
+      "source_note": "依据官方首页与 MCP 文档中的取样范围、检索工具及规范输出。",
+      "archived": false,
+      "category": "visual-reference",
+      "links": [
+        {
+          "label": "MCP 说明",
+          "url": "https://emblematic.dev/agents"
+        }
+      ]
+    },
+    {
+      "id": "mobbin",
+      "name": "Mobbin · iOS",
+      "type": "website",
+      "entry": "https://mobbin.com/discover/apps/ios/latest",
+      "summary": "浏览真实上线的 iOS 产品截图和多步流程，适合参考注册、搜索、筛选、付费和结账等界面及交互。",
+      "tags": [
+        "真实产品",
+        "App",
+        "网站参考",
+        "UI",
+        "UX",
+        "交互流程",
+        "iOS",
+        "移动端",
+        "注册",
+        "搜索",
+        "结账",
+        "截图"
+      ],
+      "user_notes": "CC 认为这个站点不错，要求加入“CC的灵感”初始收藏。",
+      "added_at": "2026-12-03",
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "source-read",
+      "source_note": "已核对 iOS 最新收录入口及 Mobbin 官网对真实产品屏幕与流程的说明。",
+      "archived": false,
+      "category": "product-flows",
+      "links": [
+        {
+          "label": "Mobbin 首页",
+          "url": "https://mobbin.com/"
+        }
+      ]
+    },
+    {
+      "id": "vercel-geist-pixel",
+      "name": "Vercel Geist Font · Pixel",
+      "type": "website",
+      "entry": "https://vercel.com/font?type=pixel#get",
+      "summary": "提供 Geist 字体家族、字形检查和可调字号与字距的交互预览，适合字体选型、像素风标题及字体展示页的设计参考。",
+      "tags": [
+        "字体",
+        "排版",
+        "Geist",
+        "Pixel",
+        "像素风",
+        "交互预览",
+        "网站参考"
+      ],
+      "user_notes": "CC 认为这个站点也不错，指定收藏 Pixel 字体入口。",
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-03",
+      "verification": "source-read",
+      "source_note": "已读取 Vercel 官方字体页：包含 Sans、Serif、Mono、Pixel，交互字形检查、字号与字距预览和字体获取入口；未实测预览操作或下载。",
+      "archived": false,
+      "added_at": "2026-12-03",
+      "category": "typography"
+    },
+    {
+      "id": "recent-design",
+      "added_at": "2026-12-06",
+      "user_notes": "",
+      "archived": false,
+      "name": "Recent Design",
+      "type": "website",
+      "category": "visual-reference",
+      "entry": "https://recent.design/",
+      "summary": "汇集网页、界面、品牌、动效、插画与 App 图标等视觉案例，适合项目初期快速探索风格、构图和呈现方式。",
+      "tags": [
+        "综合视觉灵感",
+        "网页",
+        "界面",
+        "品牌",
+        "动效",
+        "App 图标"
+      ],
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "source-read",
+      "source_note": "已核对 Recent Design 首页的内容分类和浏览导航。"
+    },
+    {
+      "id": "curated-design",
+      "added_at": "2026-12-06",
+      "user_notes": "",
+      "archived": false,
+      "name": "Curated",
+      "type": "website",
+      "category": "visual-reference",
+      "entry": "https://curated.design/",
+      "summary": "可按行业、风格或区块浏览真实网站，适合为首屏、作品列表、定价和 FAQ 找截图、页面结构与设计规范参考。",
+      "tags": [
+        "网页",
+        "作品集",
+        "区块",
+        "落地页",
+        "截图",
+        "DESIGN.md",
+        "MCP"
+      ],
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "tested",
+      "source_note": "已核对官网与 MCP 说明，并通过 MCP 验证过网站与作品区块检索。",
+      "links": [
+        {
+          "label": "MCP 接入说明",
+          "url": "https://curated.design/mcp/#connect"
+        }
+      ]
+    },
+    {
+      "id": "mobbin-mcp",
+      "added_at": "2026-12-06",
+      "user_notes": "",
+      "archived": false,
+      "name": "Mobbin MCP",
+      "type": "tool",
+      "category": "product-flows",
+      "entry": "https://mobbin.com/mcp",
+      "summary": "把 Mobbin 的真实产品界面带进 Agent，适合用自然语言批量查找和比较注册、付费墙、结账等交互模式。",
+      "tags": [
+        "MCP",
+        "Agent",
+        "真实产品",
+        "交互参考",
+        "付费墙",
+        "截图"
+      ],
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "source-read",
+      "source_note": "已读取 Mobbin MCP 官方产品页；当前官网标注适用于 Pro 和 Team，能力依据公开说明。"
+    },
+    {
+      "id": "motionsites",
+      "added_at": "2026-12-06",
+      "user_notes": "",
+      "archived": false,
+      "name": "MotionSites",
+      "type": "website",
+      "category": "web-motion",
+      "entry": "https://motionsites.org/zh/sites",
+      "summary": "按行业浏览整站、落地页与首屏示例及其布局、字体、配色和动效提示词，适合规划 H5 的页面结构和滚动节奏。",
+      "tags": [
+        "H5",
+        "落地页",
+        "整页动效",
+        "滚动",
+        "3D",
+        "网页提示词"
+      ],
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "source-read",
+      "source_note": "已读取官方中文站点库的公开内容与页面说明；部分案例聚焦单个首屏。",
+      "links": [
+        {
+          "label": "按动效浏览",
+          "url": "https://motionsites.org/motion"
+        }
+      ]
+    },
+    {
+      "id": "skiper-ui",
+      "added_at": "2026-12-06",
+      "user_notes": "",
+      "archived": false,
+      "name": "Skiper UI",
+      "type": "website",
+      "category": "micro-interactions",
+      "entry": "https://skiper-ui.com/components",
+      "summary": "展示可预览的 React/shadcn 动效组件，适合为悬停、滚动入场、切换或动态图标找交互参考。",
+      "tags": [
+        "React",
+        "shadcn",
+        "微交互",
+        "滚动",
+        "悬停",
+        "转场"
+      ],
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "source-read",
+      "source_note": "依据官方组件目录及 Quick Start；分为免费与 Pro，免费组件的使用说明要求署名。",
+      "links": [
+        {
+          "label": "使用文档",
+          "url": "https://skiper-ui.com/docs/quick-start"
+        }
+      ]
+    },
+    {
+      "id": "amicro-loaders",
+      "added_at": "2026-12-06",
+      "user_notes": "",
+      "archived": false,
+      "name": "Amicro Loaders",
+      "type": "website",
+      "category": "micro-interactions",
+      "entry": "https://amicro.dev/loaders",
+      "summary": "提供骨架屏、波形和形态过渡等加载动效参考，适合设计接口等待、表单提交和 AI 生成状态。",
+      "tags": [
+        "加载动效",
+        "微交互",
+        "骨架屏",
+        "等待反馈",
+        "React",
+        "Motion"
+      ],
+      "updated_at": "2026-12-06",
+      "verified_at": null,
+      "verification": "pending",
+      "source_note": "加载组件已通过项目的官方源码核实；Loaders 网页本次触发 Vercel 验证，网页可用性待确认。",
+      "links": [
+        {
+          "label": "官方加载组件源码",
+          "url": "https://github.com/Subhan-code/Amicro--Micro-transitions-/tree/main/registry/ui/loading"
+        }
+      ]
+    },
+    {
+      "id": "skillhub",
+      "added_at": "2026-12-06",
+      "user_notes": "",
+      "archived": false,
+      "name": "SkillHub",
+      "type": "website",
+      "category": "skill-marketplaces",
+      "entry": "https://skillhub.cn/",
+      "summary": "面向中文用户聚合全球同步和本土发布的 Agent Skills，适合按中文场景查找国内工具集成及工作流。",
+      "tags": [
+        "Skill 市场",
+        "中文",
+        "能力发现",
+        "国内工具",
+        "市场设计参考"
+      ],
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "source-read",
+      "source_note": "已核对官网公开简介与腾讯官方仓库的项目说明。"
+    },
+    {
+      "id": "skills-sh",
+      "added_at": "2026-12-06",
+      "user_notes": "",
+      "archived": false,
+      "name": "skills.sh",
+      "type": "website",
+      "category": "skill-marketplaces",
+      "entry": "https://www.skills.sh/",
+      "summary": "跨 Agent 的公开技能目录，按主题、发布者和排行找技能，适合定位可用于 Codex 等客户端的通用技能及安装入口。",
+      "tags": [
+        "Skill 市场",
+        "跨 Agent",
+        "Codex",
+        "GitHub",
+        "排行榜",
+        "市场设计参考"
+      ],
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "source-read",
+      "source_note": "已读取官方目录与文档，确认主题、官方发布者、排行和 CLI 安装入口。"
+    },
+    {
+      "id": "clawhub",
+      "added_at": "2026-12-06",
+      "user_notes": "",
+      "archived": false,
+      "name": "ClawHub",
+      "type": "website",
+      "category": "skill-marketplaces",
+      "entry": "https://clawhub.ai/",
+      "summary": "收录 OpenClaw 生态的 Skills 和插件，适合按任务、应用或关键词查找集成能力和同类条目。",
+      "tags": [
+        "OpenClaw",
+        "Skill 市场",
+        "插件",
+        "GitHub",
+        "能力发现",
+        "市场设计参考"
+      ],
+      "updated_at": "2026-12-06",
+      "verified_at": "2026-12-06",
+      "verification": "source-read",
+      "source_note": "已核对官网的 Plugins 与 Skills 分类，以及 GitHub 关键词筛选页。",
+      "links": [
+        {
+          "label": "GitHub 技能搜索",
+          "url": "https://clawhub.ai/skills?q=github"
+        }
+      ]
+    },
+    {
+      "id": "vercel-home",
+      "name": "Vercel 官网",
+      "entry": "https://vercel.com/home",
+      "summary": "展示开发者平台的产品叙事与功能分区，适合参考技术产品官网的内容结构、导航和行动入口。",
+      "tags": [
+        "官网",
+        "开发者产品",
+        "页面结构",
+        "模板参考"
+      ],
+      "verification": "source-read",
+      "verified_at": "2026-12-12",
+      "source_note": "已读取官方首页公开内容；这是官网参考页面，并非可直接下载的模板。",
+      "type": "website",
+      "category": "templates",
+      "user_notes": "CC 在本轮明确要求加入灵感库。",
+      "added_at": "2026-12-12",
+      "updated_at": "2026-12-12",
+      "archived": false
+    },
+    {
+      "id": "vercel-cms-templates",
+      "name": "Vercel CMS 模板",
+      "entry": "https://vercel.com/new/c-c-502a/templates?type=cms",
+      "summary": "用户提供的 CMS 模板筛选入口，适合寻找内容管理类项目的起始模板；当前页面访问待确认。",
+      "tags": [
+        "CMS",
+        "工程模板",
+        "内容管理",
+        "Vercel"
+      ],
+      "verification": "pending",
+      "verified_at": null,
+      "source_note": "用户指定为模板入口，本次网页读取不可达；未确认模板清单和个人空间访问状态。",
+      "type": "website",
+      "category": "templates",
+      "user_notes": "CC 在本轮明确要求加入灵感库。",
+      "added_at": "2026-12-12",
+      "updated_at": "2026-12-12",
+      "archived": false
+    },
+    {
+      "name": "Google Design · Gemini 视觉设计",
+      "type": "article",
+      "category": "visual-reference",
+      "entry": "https://design.google/library/gemini-ai-visual-design",
+      "summary": "解析 Gemini 如何用渐变、圆润形态与定向动效表达 AI 状态，适合参考思考与语音反馈、新功能引导及 AI 产品视觉语言。",
+      "tags": [
+        "Google Design",
+        "Gemini",
+        "AI 视觉设计",
+        "渐变",
+        "圆润形态",
+        "动效",
+        "思考状态",
+        "语音反馈",
+        "功能引导"
+      ],
+      "updated_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "verification": "source-read",
+      "source_note": "已读取 Google Design 官方文章 Illustrating the Gemini App，内容包含渐变、基础形态、定向动效与功能引导；这是设计案例文章，未提取或注册为可调用设计系统。",
+      "archived": false,
+      "id": "google-design-gemini-visual-design",
+      "added_at": "2026-12-13",
+      "user_notes": "CC 指定加入灵感收藏。"
+    },
+    {
+      "id": "deck-gallery-mcp",
+      "name": "Deck.Gallery MCP",
+      "type": "tool",
+      "category": "presentation-reference",
+      "entry": "https://www.deck.gallery/mcp/",
+      "links": [
+        {
+          "label": "Deck.Gallery 首页",
+          "url": "https://www.deck.gallery/"
+        }
+      ],
+      "summary": "通过 MCP 检索演示文稿、品牌指南与报告并返回结构说明和参考链接，适合 PPT 叙事编排、图表页面及提案版式参考。",
+      "tags": [
+        "PPT",
+        "演示文稿",
+        "提案",
+        "品牌指南",
+        "报告",
+        "图表",
+        "MCP",
+        "叙事结构"
+      ],
+      "user_notes": "CC 在灵感收藏上下文中提供该入口并询问是否已收录。",
+      "added_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "verification": "source-read",
+      "source_note": "已读取官方 MCP 介绍与 FAQ；连接器返回结构、设计原则和链接，不返回幻灯片图片；本轮仅收藏，未连接账号或实测 MCP。",
+      "archived": false
+    },
+    {
+      "id": "krea-ai",
+      "name": "Krea",
+      "type": "tool",
+      "category": "ai-creative-tools",
+      "entry": "https://www.krea.ai/",
+      "links": [
+        {
+          "label": "原始引导入口（指向文件区）",
+          "url": "https://www.krea.ai/onboarding?redirect_to=%2Ffiles"
+        },
+        {
+          "label": "Bots 创意团队",
+          "url": "https://www.krea.ai/bots"
+        }
+      ],
+      "summary": "聚合 AI 图像与视频生成、实时创作、编辑和画质增强，适合视觉风格探索、概念图及营销素材制作。",
+      "tags": [
+        "AI创作",
+        "图像生成",
+        "视频生成",
+        "实时创作",
+        "图像编辑",
+        "画质增强",
+        "概念图",
+        "营销素材"
+      ],
+      "user_notes": "CC 提供 onboarding 指向 files 的入口，询问是否已收录；主入口采用官网并保留原链接。",
+      "added_at": "2026-12-13",
+      "updated_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "verification": "source-read",
+      "source_note": "已读取官网公开功能介绍；原始 onboarding 链接未能直接读取，未登录、生成素材或实测付费功能。",
+      "archived": false
+    },
+    {
+      "name": "Krea Bots",
+      "type": "website",
+      "category": "ai-creative-tools",
+      "entry": "https://www.krea.ai/bots",
+      "summary": "以有分工和记忆的 AI 队友呈现创意团队协作，适合参考多 Agent 任务交接、项目与工作区记忆及创意工作流的产品设计。",
+      "tags": [
+        "Krea",
+        "Bots",
+        "AI队友",
+        "多Agent协作",
+        "任务交接",
+        "记忆",
+        "创意工作流",
+        "产品设计"
+      ],
+      "links": [
+        {
+          "label": "Krea 官网",
+          "url": "https://www.krea.ai/"
+        }
+      ],
+      "updated_at": "2026-12-13",
+      "verified_at": "2026-12-13",
+      "verification": "source-read",
+      "source_note": "已读取 Krea Bots 官方页面及 FAQ，描述角色分工、Bot 交接、排期和 craft/project/workspace 三层记忆；这些为官网说明，未登录或实测。",
+      "archived": false,
+      "id": "krea-bots",
+      "added_at": "2026-12-13",
+      "user_notes": "CC 在灵感收藏上下文中提供 Bots 专题页；与 Krea 综合工具入口分别收录。"
+    },
+    {
+      "id": "apple-human-interface-guidelines",
+      "name": "Apple Human Interface Guidelines（HIG）",
+      "type": "website",
+      "category": "visual-reference",
+      "entry": "https://developer.apple.com/design/human-interface-guidelines/",
+      "summary": "Apple 官方汇集各平台的布局、材质、组件和无障碍规范，适合设计或评审 iOS、iPadOS 与 macOS 界面时查阅。",
+      "tags": [
+        "Apple",
+        "苹果",
+        "HIG",
+        "设计规范",
+        "iOS",
+        "macOS",
+        "Liquid Glass"
+      ],
+      "links": [
+        {
+          "label": "Materials · 材质设计规范",
+          "url": "https://developer.apple.com/design/human-interface-guidelines/materials"
+        },
+        {
+          "label": "Adopting Liquid Glass · 官方采用指南",
+          "url": "https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass"
+        }
+      ],
+      "user_notes": "",
+      "added_at": "2026-12-21",
+      "updated_at": "2026-12-21",
+      "verified_at": "2026-12-21",
+      "verification": "source-read",
+      "source_note": "已读取 Apple Developer 的 HIG 官方目录并核对相关文档入口。",
+      "archived": false
+    },
+    {
+      "id": "swiftui-liquid-glass",
+      "name": "iOS 26+ Apple SwiftUI liquid-glass",
+      "type": "tool",
+      "category": "skill-marketplaces",
+      "entry": "https://github.com/openai/plugins/tree/main/plugins/build-ios-apps/skills/swiftui-liquid-glass",
+      "summary": "在 Codex 中调用 $swiftui-liquid-glass，可用原生 SwiftUI API 实现或评审 iOS 26+ 玻璃控件、过渡动效与旧版本回退。",
+      "tags": [
+        "Apple",
+        "SwiftUI",
+        "Liquid Glass",
+        "液态玻璃",
+        "iOS",
+        "Codex",
+        "Skill"
+      ],
+      "user_notes": "已安装到本机 Codex 用户级目录，可跨项目调用。",
+      "added_at": "2026-12-21",
+      "updated_at": "2026-12-21",
+      "verified_at": "2026-12-21",
+      "verification": "source-read",
+      "source_note": "已通过 Skills CLI 安装 OpenAI 插件仓库中的 Skill，并核对入口和参考文件。",
+      "archived": false,
+      "aliases": [
+        "SwiftUI Liquid Glass Skill",
+        "SwiftUI liquid-glass",
+        "Apple 原生液态玻璃",
+        "iOS Liquid Glass"
+      ],
+      "skill": "swiftui-liquid-glass",
+      "skill_entry": "assets/design-skills/swiftui-liquid-glass/SKILL.md"
+    },
+    {
+      "id": "gentpan-liquid-glass-web",
+      "name": "PC Liquid glass",
+      "entry": "https://github.com/gentpan/liquidglass",
+      "type": "tool",
+      "category": "skill-marketplaces",
+      "tags": [
+        "Liquid Glass",
+        "毛玻璃",
+        "液态玻璃",
+        "HTML5",
+        "Codex",
+        "导航",
+        "滑块"
+      ],
+      "summary": "调用 $liquid-glass-web 生成带边缘折射的网页导航和按压时呈玻璃效果的滑块，可直接用于桌面 HTML。",
+      "links": [
+        {
+          "label": "交互演示",
+          "url": "https://liquidglass.dev/#playground"
+        }
+      ],
+      "user_notes": "CC 指定收录 gentpan 版本。 默认使用 CC 确认的柔和回弹版；悬停保持选中项，点击或键盘确认后移动。",
+      "added_at": "2026-12-21",
+      "updated_at": "2026-12-21",
+      "verified_at": "2026-12-21",
+      "verification": "tested",
+      "source_note": "已安装 d5db099，在本机 Chromium 验证导航切换、滑块拖动和键盘调节。",
+      "archived": false,
+      "aliases": [
+        "gentpan · Liquid Glass Web",
+        "gentpan",
+        "PC 液态玻璃",
+        "Web Liquid Glass"
+      ],
+      "skill": "liquid-glass-web",
+      "skill_entry": "assets/design-skills/liquid-glass-web/SKILL.md",
+      "preview": "assets/design-skills/liquid-glass-web/assets/pc-liquid-glass.html"
+    }
+  ],
+  "categories": {
+    "visual-reference": "视觉灵感与网页规范",
+    "product-flows": "产品界面与流程",
+    "web-motion": "H5 与整页动效",
+    "micro-interactions": "组件动效与微交互",
+    "skill-marketplaces": "Skill 与插件市场",
+    "typography": "字体与排版",
+    "templates": "页面与工程模板",
+    "presentation-reference": "演示文稿与提案",
+    "ai-creative-tools": "AI 视觉创作工具"
+  }
+}

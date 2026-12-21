@@ -1,0 +1,57 @@
+{
+  "id": "motion-feedback",
+  "group": "Foundations",
+  "topic": "动效",
+  "title": "让反馈在减少动态效果时仍然可辨",
+  "scope": "component",
+  "method": "implementation",
+  "keywords": [
+    "动画",
+    "动效",
+    "过渡",
+    "减少动态"
+  ],
+  "links": [
+    "Reaction",
+    "Sheet"
+  ],
+  "refs": [
+    "feed",
+    "comment"
+  ],
+  "force": "recommended",
+  "basis": "style.css 中 dsc-heart 和 dsc-slide 仅在 no-preference 生效。样本只能支持操作与面板场景。",
+  "when": "喜欢状态改变或在遮罩内打开面板",
+  "rule": "保留选中图形、计数或最终面板位置，动画只补充变化过程。",
+  "except": "未取得原生曲线，不能把演示时长当成实测值。",
+  "verify": "开启减少动态效果后，图形和计数仍切换，面板可直接操作。",
+  "evidence": [
+    {
+      "id": "feed",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "feed",
+      "locator": "reviews/instagram-ios/scenes.json#feed",
+      "observation": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。 顶部导航、头像、故事环、添加角标、未读圆点、关注按钮、更多操作、帖子容器、页码圆点、点赞按钮、操作计数、收藏按钮、音量按钮、底部导航",
+      "sources": [
+        "S",
+        "C",
+        "L"
+      ]
+    },
+    {
+      "id": "comment",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "comment",
+      "locator": "reviews/instagram-ios/scenes.json#comment",
+      "observation": "评论入口 → 遮罩上半高弹层 → 展开 → 输入与发送。另见长按菜单。 底部面板、拖动柄、遮罩、头像、时间戳、点赞按钮、操作计数、回复链接、表情快捷项、文本框、发送按钮、弹出菜单",
+      "sources": [
+        "D",
+        "F"
+      ]
+    }
+  ]
+}

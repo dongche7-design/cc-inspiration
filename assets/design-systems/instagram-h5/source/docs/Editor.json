@@ -1,0 +1,40 @@
+{
+  "id": "Editor",
+  "label": "媒体编辑",
+  "usage": "画布下方选择工具，照片变化仅示意选择反馈。",
+  "api": "",
+  "kind": "templates",
+  "scenario": "画布下方选择工具，照片变化仅示意选择反馈。",
+  "refs": [
+    "creator"
+  ],
+  "deps": [
+    "Photo",
+    "Toolbar"
+  ],
+  "category": "创作与分析",
+  "controls": {},
+  "exportName": "Editor",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Editor />",
+  "visible": {
+    "icons": [
+      "music",
+      "type",
+      "layers",
+      "sliders-horizontal"
+    ],
+    "media": [
+      0
+    ]
+  },
+  "code": "export function Editor() {\n  let [v, set] = state(0)\n  return (\n    <div className=\"story\">\n      <Photo index={v} ratio=\"9/19\" />\n      <div className=\"bottom pad\">\n        <Toolbar onSelect={set} />\n      </div>\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.BottomBar.fill",
+    "semantic.color.text.inverse"
+  ],
+  "key": "instagram-h5/templates/Editor",
+  "thumb": "preview/Editor.webp"
+}

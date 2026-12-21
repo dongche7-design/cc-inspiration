@@ -1,0 +1,442 @@
+[
+  {
+    "id": "vinyl-preview",
+    "title": "在上下文中试听音频",
+    "group": "Patterns",
+    "topic": "页面流程",
+    "keywords": [
+      "音乐",
+      "音频",
+      "黑胶",
+      "试听"
+    ],
+    "links": [
+      "MusicCard",
+      "MusicMessage"
+    ],
+    "scope": "scene",
+    "refs": [
+      "vinyl"
+    ]
+  },
+  {
+    "id": "empty-region",
+    "title": "让空状态说明内容从何而来",
+    "group": "Foundations",
+    "topic": "内容",
+    "keywords": [
+      "空态",
+      "无记录",
+      "线性图标",
+      "空状态"
+    ],
+    "links": [
+      "EmptyState",
+      "CommentHistory"
+    ],
+    "scope": "scene",
+    "refs": [
+      "empty-data",
+      "empty-history"
+    ]
+  },
+  {
+    "id": "media-first",
+    "title": "让影像成为浏览主体",
+    "group": "主题风格",
+    "topic": "主题风格",
+    "keywords": [
+      "图片",
+      "图片墙",
+      "封面",
+      "媒体",
+      "影像"
+    ],
+    "links": [
+      "Post",
+      "Grid",
+      "Photo"
+    ],
+    "scope": "product",
+    "refs": [
+      "feed",
+      "search",
+      "profile"
+    ]
+  },
+  {
+    "id": "action-level",
+    "title": "区分内容操作与全局导航",
+    "group": "设计原则",
+    "topic": "设计原则",
+    "keywords": [
+      "操作层级",
+      "底栏",
+      "顶层",
+      "反馈"
+    ],
+    "links": [
+      "Actions",
+      "NavBar",
+      "Rail"
+    ],
+    "scope": "product",
+    "refs": [
+      "feed",
+      "reels"
+    ]
+  },
+  {
+    "id": "find-content",
+    "title": "按查找目标组织浏览入口",
+    "group": "UX",
+    "topic": "UX",
+    "keywords": [
+      "搜索",
+      "检索",
+      "查找",
+      "筛选",
+      "发现"
+    ],
+    "links": [
+      "Search",
+      "Topics",
+      "Grid",
+      "MessageList",
+      "Explore",
+      "Inbox"
+    ],
+    "scope": "pattern",
+    "refs": [
+      "search",
+      "dm",
+      "settings"
+    ]
+  },
+  {
+    "id": "task-depth",
+    "title": "按任务长度决定是否离开原页",
+    "group": "UX",
+    "topic": "UX",
+    "keywords": [
+      "弹层",
+      "评论",
+      "回复",
+      "表单",
+      "分步"
+    ],
+    "links": [
+      "Sheet",
+      "Comments",
+      "Signup",
+      "Form",
+      "Input",
+      "Code",
+      "Discussion"
+    ],
+    "scope": "pattern",
+    "refs": [
+      "comment",
+      "join"
+    ]
+  },
+  {
+    "id": "metric-context",
+    "title": "数字与统计口径一起展示",
+    "group": "Foundations",
+    "topic": "内容",
+    "keywords": [
+      "统计",
+      "数据",
+      "数字",
+      "占比"
+    ],
+    "links": [
+      "Stat",
+      "Chart",
+      "SummaryLayout",
+      "Insights"
+    ],
+    "scope": "pattern",
+    "refs": [
+      "profile",
+      "stats"
+    ]
+  },
+  {
+    "id": "immersive-tools",
+    "title": "将工具留在媒体边缘",
+    "group": "Foundations",
+    "topic": "布局",
+    "keywords": [
+      "全屏",
+      "沉浸",
+      "工具栏",
+      "侧栏"
+    ],
+    "links": [
+      "Toolbar",
+      "Rail",
+      "Reels",
+      "Editor",
+      "Story"
+    ],
+    "scope": "pattern",
+    "refs": [
+      "creator",
+      "reels",
+      "story"
+    ]
+  },
+  {
+    "id": "text-tone",
+    "title": "用文字角色控制强调程度",
+    "group": "Foundations",
+    "topic": "视觉",
+    "keywords": [
+      "字号",
+      "字重",
+      "文字",
+      "颜色",
+      "标题",
+      "对比"
+    ],
+    "links": [
+      "Row",
+      "Form",
+      "Button"
+    ],
+    "scope": "pattern",
+    "refs": [
+      "join",
+      "feed"
+    ]
+  },
+  {
+    "id": "motion-feedback",
+    "title": "让反馈在减少动态效果时仍然可辨",
+    "group": "Foundations",
+    "topic": "动效",
+    "keywords": [
+      "动画",
+      "动效",
+      "过渡",
+      "减少动态"
+    ],
+    "links": [
+      "Reaction",
+      "Sheet"
+    ],
+    "scope": "component",
+    "refs": [
+      "feed",
+      "comment"
+    ]
+  },
+  {
+    "id": "access-name",
+    "title": "为纯图标操作提供可读名称",
+    "group": "Foundations",
+    "topic": "可访问性",
+    "keywords": [
+      "无障碍",
+      "键盘",
+      "可访问",
+      "读屏"
+    ],
+    "links": [
+      "IconButton",
+      "Reaction",
+      "Bookmark"
+    ],
+    "scope": "component",
+    "refs": [
+      "feed"
+    ]
+  },
+  {
+    "id": "icon-target",
+    "title": "分别控制图形尺寸和按钮热区",
+    "group": "Foundations",
+    "topic": "热区",
+    "keywords": [
+      "热区",
+      "点击范围",
+      "误触",
+      "尺寸"
+    ],
+    "links": [
+      "IconButton"
+    ],
+    "scope": "component",
+    "refs": [
+      "feed"
+    ]
+  },
+  {
+    "id": "identity-state",
+    "title": "分开表达身份与临时状态",
+    "group": "Identity",
+    "topic": "识别",
+    "keywords": [
+      "身份",
+      "头像",
+      "在线",
+      "标记",
+      "状态"
+    ],
+    "links": [
+      "Avatar",
+      "Badge",
+      "ProfileHeader",
+      "Profile",
+      "MessageList"
+    ],
+    "scope": "pattern",
+    "refs": [
+      "profile",
+      "dm",
+      "live"
+    ]
+  },
+  {
+    "id": "icon-intent",
+    "title": "先判断是否可操作，再选择图形",
+    "group": "Components",
+    "topic": "组件选型",
+    "keywords": [
+      "图标",
+      "心形",
+      "爱心",
+      "仅展示",
+      "按钮"
+    ],
+    "links": [
+      "Icon",
+      "IconButton",
+      "Reaction",
+      "Bookmark"
+    ],
+    "scope": "component",
+    "refs": [
+      "feed"
+    ]
+  },
+  {
+    "id": "toggle-count",
+    "title": "区分计数反馈和个人标记",
+    "group": "Components",
+    "topic": "组件选型",
+    "keywords": [
+      "喜欢",
+      "点赞",
+      "计数",
+      "收藏",
+      "书签"
+    ],
+    "links": [
+      "Reaction",
+      "Bookmark"
+    ],
+    "scope": "component",
+    "refs": [
+      "feed"
+    ]
+  },
+  {
+    "id": "switch-scope",
+    "title": "按切换范围选择控件",
+    "group": "Components",
+    "topic": "组件选型",
+    "keywords": [
+      "标签",
+      "筛选",
+      "选项卡",
+      "导航"
+    ],
+    "links": [
+      "Topics",
+      "Tabs",
+      "NavBar"
+    ],
+    "scope": "component",
+    "refs": [
+      "search",
+      "reels",
+      "dm"
+    ]
+  },
+  {
+    "id": "media-collection",
+    "title": "区分多个对象和一组多图",
+    "group": "Patterns",
+    "topic": "模块组合",
+    "keywords": [
+      "多图",
+      "相册",
+      "网格",
+      "轮播",
+      "分页",
+      "横滑"
+    ],
+    "links": [
+      "Grid",
+      "Carousel",
+      "Dots"
+    ],
+    "scope": "pattern",
+    "refs": [
+      "search",
+      "feed"
+    ]
+  },
+  {
+    "id": "template-choice",
+    "title": "按阅读方式选择布局",
+    "group": "Patterns",
+    "topic": "模板",
+    "keywords": [
+      "画廊",
+      "图库",
+      "信息流",
+      "模板",
+      "目录",
+      "清单"
+    ],
+    "links": [
+      "GalleryLayout",
+      "StreamLayout",
+      "DirectoryLayout",
+      "Stories",
+      "Post"
+    ],
+    "scope": "pattern",
+    "refs": [
+      "search",
+      "feed",
+      "dm"
+    ]
+  },
+  {
+    "id": "reply-flow",
+    "title": "从详情进入讨论并完成回复",
+    "group": "Patterns",
+    "topic": "页面流程",
+    "keywords": [
+      "评论",
+      "回复",
+      "发送",
+      "讨论"
+    ],
+    "links": [
+      "Feed",
+      "Comments",
+      "Composer",
+      "Discussion"
+    ],
+    "scope": "scene",
+    "refs": [
+      "comment"
+    ]
+  }
+]

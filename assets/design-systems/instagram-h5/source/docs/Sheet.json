@@ -1,0 +1,63 @@
+{
+  "id": "Sheet",
+  "label": "半页弹窗",
+  "usage": "短时任务可覆盖局部画面，提供退出入口。",
+  "api": "title, onClose, children",
+  "kind": "components",
+  "scenario": "用户完成一次短操作后还要回到原位置时使用。多步骤任务可单独成页。",
+  "refs": [
+    "comment",
+    "stats"
+  ],
+  "deps": [
+    "IconButton"
+  ],
+  "category": "浮层",
+  "controls": {
+    "title": [
+      "标题",
+      "详情"
+    ]
+  },
+  "exportName": "BottomSheet",
+  "scope": "底部弹出，包含标题、内容和可选关闭操作。",
+  "referenceType": "BottomSheet",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "title",
+      "label": "标题",
+      "type": "string"
+    },
+    {
+      "key": "onClose",
+      "label": "关闭回调",
+      "type": "函数"
+    },
+    {
+      "key": "children",
+      "label": "内容",
+      "type": "ReactNode"
+    }
+  ],
+  "tokens": [
+    "fill"
+  ],
+  "tokenRefs": [
+    "component.BottomSheet.fill"
+  ],
+  "example": "<BottomSheet title={title} onClose={close}>{children}</Sheet>",
+  "visible": {
+    "icons": [
+      "x"
+    ],
+    "media": []
+  },
+  "code": "export function Sheet({ title = '评论', onClose, children }) {\n  return (\n    <section className=\"sheet stack\" role=\"dialog\" aria-label={title}>\n      <div className=\"row\">\n        <b className=\"grow\">{title}</b>\n        {onClose && <IconButton name=\"x\" label=\"关闭\" onClick={onClose} />}\n      </div>\n      {children}\n    </section>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.BottomSheet.fill"
+  ],
+  "key": "instagram-h5/components/BottomSheet"
+}

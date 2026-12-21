@@ -1,0 +1,181 @@
+[
+  {
+    "id": "StreamLayout",
+    "key": "instagram-h5/patterns/StreamLayout",
+    "kind": "patterns",
+    "category": "连续阅读",
+    "exportName": "StreamLayout",
+    "label": "图文信息流",
+    "bindings": [
+      "component.Icon.size",
+      "component.IconButton.height",
+      "component.Avatar.radius",
+      "component.Reaction.active",
+      "semantic.color.action.primary",
+      "semantic.color.text.secondary",
+      "semantic.space.tight",
+      "semantic.font.caption",
+      "component.BottomSheet.fill"
+    ],
+    "visible": {
+      "icons": [
+        "ellipsis",
+        "heart",
+        "message-circle",
+        "send",
+        "bookmark"
+      ],
+      "media": [
+        1,
+        3,
+        4,
+        2,
+        6,
+        5,
+        8,
+        7,
+        0
+      ]
+    },
+    "deps": [
+      "Stories",
+      "Post",
+      "Comments",
+      "Story"
+    ],
+    "refs": [
+      "feed",
+      "comment"
+    ],
+    "api": "title, author, caption, items",
+    "scenario": "在内容流中浏览来源、切换多图并打开评论。",
+    "thumb": "preview/StreamLayout.webp"
+  },
+  {
+    "id": "GalleryLayout",
+    "key": "instagram-h5/patterns/GalleryLayout",
+    "kind": "patterns",
+    "category": "探索与查找",
+    "exportName": "GalleryLayout",
+    "label": "可筛选图库",
+    "bindings": [
+      "component.Icon.size",
+      "component.IconButton.height",
+      "component.SearchBar.fill",
+      "semantic.size.control",
+      "semantic.radius.full",
+      "semantic.color.surface.subtle",
+      "component.BottomSheet.fill"
+    ],
+    "visible": {
+      "icons": [
+        "search"
+      ],
+      "media": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "deps": [
+      "Search",
+      "Topics",
+      "Grid",
+      "Sheet",
+      "Photo"
+    ],
+    "refs": [
+      "search",
+      "profile"
+    ],
+    "api": "title, placeholder, items",
+    "scenario": "通过搜索和单选标签缩小集合，点击封面查看单项。",
+    "thumb": "preview/GalleryLayout.webp"
+  },
+  {
+    "id": "DirectoryLayout",
+    "key": "instagram-h5/patterns/DirectoryLayout",
+    "kind": "patterns",
+    "category": "探索与查找",
+    "exportName": "DirectoryLayout",
+    "label": "可收藏列表",
+    "bindings": [
+      "component.Icon.size",
+      "component.IconButton.height",
+      "component.Avatar.radius",
+      "component.SearchBar.fill",
+      "semantic.size.control",
+      "semantic.radius.full",
+      "semantic.space.tight",
+      "semantic.font.caption",
+      "component.BottomSheet.fill"
+    ],
+    "visible": {
+      "icons": [
+        "search",
+        "bookmark"
+      ],
+      "media": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "deps": [
+      "Search",
+      "Row",
+      "Bookmark",
+      "Sheet",
+      "Photo"
+    ],
+    "refs": [
+      "dm",
+      "feed"
+    ],
+    "api": "title, placeholder, items",
+    "scenario": "按名称查找对象，独立收藏，选择一行展开详情。",
+    "thumb": "preview/DirectoryLayout.webp"
+  },
+  {
+    "id": "SummaryLayout",
+    "key": "instagram-h5/patterns/SummaryLayout",
+    "kind": "patterns",
+    "category": "数据分析",
+    "exportName": "SummaryLayout",
+    "label": "数据总览",
+    "bindings": [
+      "semantic.font.subtitle",
+      "semantic.font.caption",
+      "semantic.space.tight",
+      "semantic.radius.full",
+      "semantic.size.control"
+    ],
+    "visible": {
+      "icons": [],
+      "media": []
+    },
+    "deps": [
+      "Stat",
+      "Tabs",
+      "Chart"
+    ],
+    "refs": [
+      "stats"
+    ],
+    "api": "title, label, value, metrics",
+    "scenario": "先读关键数据，再从占比切到明细。",
+    "thumb": "preview/SummaryLayout.webp"
+  }
+]

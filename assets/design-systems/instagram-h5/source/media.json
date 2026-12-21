@@ -1,0 +1,92 @@
+[
+  {
+    "id": "demo-coast",
+    "index": 0,
+    "label": "海岸村落",
+    "group": "旅行风景",
+    "source": "AI 生成 · DSC 示例照片",
+    "file": "preview/demo-coast.webp",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "id": "demo-portrait",
+    "index": 1,
+    "label": "旅行人像",
+    "group": "人物头像",
+    "source": "AI 生成 · DSC 示例照片",
+    "file": "preview/demo-portrait.webp",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "id": "demo-breakfast",
+    "index": 2,
+    "label": "咖啡早餐",
+    "group": "生活记录",
+    "source": "AI 生成 · DSC 示例照片",
+    "file": "preview/demo-breakfast.webp",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "id": "demo-sailboat",
+    "index": 3,
+    "label": "海上帆船",
+    "group": "旅行风景",
+    "source": "AI 生成 · DSC 示例照片",
+    "file": "preview/demo-sailboat.webp",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "id": "demo-dog",
+    "index": 4,
+    "label": "金毛犬",
+    "group": "生活记录",
+    "source": "AI 生成 · DSC 示例照片",
+    "file": "preview/demo-dog.webp",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "id": "demo-arches",
+    "index": 5,
+    "label": "庭院拱廊",
+    "group": "城市建筑",
+    "source": "AI 生成 · DSC 示例照片",
+    "file": "preview/demo-arches.webp",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "id": "demo-lighthouse",
+    "index": 6,
+    "label": "日落灯塔",
+    "group": "旅行风景",
+    "source": "AI 生成 · DSC 示例照片",
+    "file": "preview/demo-lighthouse.webp",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "id": "demo-car",
+    "index": 7,
+    "label": "街边汽车",
+    "group": "城市建筑",
+    "source": "AI 生成 · DSC 示例照片",
+    "file": "preview/demo-car.webp",
+    "width": 400,
+    "height": 400
+  },
+  {
+    "id": "demo-cherries",
+    "index": 8,
+    "label": "新鲜樱桃",
+    "group": "生活记录",
+    "source": "AI 生成 · DSC 示例照片",
+    "file": "preview/demo-cherries.webp",
+    "width": 400,
+    "height": 400
+  }
+]

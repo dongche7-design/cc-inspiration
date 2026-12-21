@@ -1,0 +1,78 @@
+{
+  "id": "Avatar",
+  "label": "头像",
+  "usage": "圆形裁剪表示身份，外圈提示内容入口。",
+  "api": "src, alt, size, ring",
+  "kind": "components",
+  "scenario": "当人物或组织身份需要被快速识别时使用。图片旁保留可读名称。",
+  "refs": [
+    "profile",
+    "feed"
+  ],
+  "deps": [
+    "Photo"
+  ],
+  "category": "信息展示",
+  "controls": {
+    "ring": [
+      "外圈",
+      true
+    ],
+    "size": [
+      "头像尺寸",
+      72,
+      24,
+      140
+    ],
+    "index": [
+      "示例照片",
+      1,
+      0,
+      8
+    ]
+  },
+  "exportName": "Avatar",
+  "scope": "圆形头像，可显示外圈。",
+  "referenceType": "Avatar",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "src",
+      "label": "图片地址",
+      "type": "string"
+    },
+    {
+      "key": "alt",
+      "label": "图片说明",
+      "type": "string"
+    },
+    {
+      "key": "size",
+      "label": "尺寸",
+      "type": "number"
+    },
+    {
+      "key": "ring",
+      "label": "外圈",
+      "type": "boolean"
+    }
+  ],
+  "tokens": [
+    "radius"
+  ],
+  "tokenRefs": [
+    "component.Avatar.radius"
+  ],
+  "example": "<Avatar src={src} alt={name} />",
+  "visible": {
+    "icons": [],
+    "media": [
+      1
+    ]
+  },
+  "code": "export function Avatar({ index = 1, src, size = 48, ring = false, alt = '头像' }) {\n  return (\n    <div className={'av ' + (ring ? 'ring' : '')} style={{ width: size, height: size }}>\n      <Photo {...{ index, src, alt }} />\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Avatar.radius"
+  ],
+  "key": "instagram-h5/components/Avatar"
+}

@@ -1,0 +1,4690 @@
+{
+  "id": "instagram-h5",
+  "name": "Instagram Design System · 独立 H5",
+  "platform": "H5",
+  "status": "独立实现",
+  "version": "0.5.1",
+  "product": {
+    "productId": "instagram-h5",
+    "asOf": "2026-12-13",
+    "category": "影像社交",
+    "positioning": {
+      "text": "用照片和短视频分享生活，在关注动态中了解朋友近况，在探索页发现新兴趣，再通过评论或私信展开交流。",
+      "refs": [
+        "store",
+        "connect"
+      ]
+    },
+    "audience": [
+      {
+        "name": "日常分享者",
+        "text": "通过动态和限时内容与朋友保持联系。",
+        "refs": [
+          "store",
+          "connect"
+        ]
+      },
+      {
+        "name": "兴趣浏览者",
+        "text": "浏览推荐、搜索主题，发现值得关注的作品与作者。",
+        "refs": [
+          "store"
+        ]
+      },
+      {
+        "name": "内容创作者",
+        "text": "制作图文和短视频，展示作品，触达关注者以外的受众。",
+        "refs": [
+          "create",
+          "store"
+        ]
+      }
+    ],
+    "context": {
+      "text": "Pew 2026 年美国成人调查中，18–29 岁受访者有 79% 使用 Instagram，30–49 岁为 64%。这两个数字表示各年龄组的使用率，不能推算全球用户构成。",
+      "refs": [
+        "pew"
+      ]
+    },
+    "sources": [
+      {
+        "id": "store",
+        "kind": "official",
+        "title": "Instagram · App Store",
+        "url": "https://apps.apple.com/us/app/instagram/id389801252",
+        "note": "产品定位、动态、限时内容、探索、短视频与聊天。"
+      },
+      {
+        "id": "connect",
+        "kind": "official",
+        "title": "Meta · 好友与内容互动",
+        "url": "https://about.fb.com/news/2025/08/new-instagram-features-help-you-connect/",
+        "note": "好友互动、转发及从 Reels 发起对话。"
+      },
+      {
+        "id": "create",
+        "kind": "official",
+        "title": "Meta · 创作者与作品分发",
+        "url": "https://about.fb.com/news/2025/06/inspiring-creativity-that-brings-people-together/",
+        "note": "创作者工具与面向未关注用户的试发机制。"
+      },
+      {
+        "id": "messages",
+        "kind": "official",
+        "title": "Meta · 私信功能",
+        "url": "https://about.fb.com/news/2025/02/new-instagram-dm-features-stay-connected/",
+        "note": "聊天内分享、消息与媒体互动。"
+      },
+      {
+        "id": "pew",
+        "kind": "industry",
+        "title": "Pew Research Center · 2026 美国社交媒体调查",
+        "url": "https://www.pewresearch.org/internet/fact-sheet/social-media/",
+        "note": "美国成人按年龄的使用率，调查期为 2026 年 1 月 30 日至 6 月 18 日。"
+      }
+    ],
+    "framework": [
+      {
+        "id": "feed",
+        "name": "动态互动",
+        "features": [
+          "Feed 动态",
+          "Stories 限时动态",
+          "评论"
+        ],
+        "keywords": [
+          "社区",
+          "图文",
+          "信息流",
+          "社交",
+          "评论",
+          "点赞",
+          "feed",
+          "帖子"
+        ],
+        "steps": [
+          "打开首页",
+          "浏览帖子",
+          "展开评论",
+          "发送回复"
+        ],
+        "refs": [
+          "store",
+          "connect"
+        ],
+        "assets": [
+          "Feed",
+          "Post",
+          "Comments",
+          "StreamLayout"
+        ],
+        "reuse": "适合图文社区。帖子保留作者与内容的关系，评论面板让人回复后能回到原位置。",
+        "limit": "正文前置、长文折叠、横滑切图需另行实现。"
+      },
+      {
+        "id": "discovery",
+        "name": "兴趣发现",
+        "features": [
+          "Explore 探索",
+          "主题搜索",
+          "Reels 短视频"
+        ],
+        "keywords": [
+          "探索",
+          "发现",
+          "网格",
+          "画廊",
+          "搜索",
+          "短视频",
+          "相册",
+          "推荐",
+          "reels"
+        ],
+        "steps": [
+          "进入探索",
+          "搜索主题",
+          "浏览结果",
+          "查看作品"
+        ],
+        "refs": [
+          "store",
+          "connect"
+        ],
+        "assets": [
+          "Explore",
+          "Grid",
+          "Reels",
+          "GalleryLayout"
+        ],
+        "reuse": "适合灵感图库和作品集。用网格并排比较封面，打开单项后聚焦内容。",
+        "limit": "推荐排序、真实视频播放和搜索服务需单独接入。"
+      },
+      {
+        "id": "publish",
+        "name": "创作发布",
+        "features": [
+          "媒体编辑",
+          "图文与短视频发布",
+          "个人主页"
+        ],
+        "keywords": [
+          "编辑",
+          "创作",
+          "发布",
+          "作品集",
+          "主页",
+          "作者"
+        ],
+        "steps": [
+          "选择素材",
+          "编辑内容",
+          "分享作品",
+          "查看个人主页"
+        ],
+        "refs": [
+          "create",
+          "store"
+        ],
+        "assets": [
+          "Editor",
+          "Toolbar",
+          "Profile"
+        ],
+        "reuse": "适合拍摄或编辑页面的工具布局，以及创作者个人主页的作品陈列。",
+        "limit": "原型仅演示工具选择和主页展示，未实现媒体处理、上传或真实发布。"
+      },
+      {
+        "id": "conversation",
+        "name": "私信交流",
+        "features": [
+          "Direct 私信",
+          "群聊",
+          "媒体分享"
+        ],
+        "keywords": [
+          "私信",
+          "对话",
+          "消息",
+          "聊天",
+          "好友",
+          "分享",
+          "收件箱"
+        ],
+        "steps": [
+          "打开收件箱",
+          "选择会话",
+          "分享内容",
+          "继续对话"
+        ],
+        "refs": [
+          "messages",
+          "store"
+        ],
+        "assets": [
+          "Inbox",
+          "MessageList",
+          "Composer"
+        ],
+        "reuse": "适合联系人选择和会话收件箱。头像、名称与摘要帮助用户定位对话对象。",
+        "limit": "示例只在本地更新，消息投递、权限与历史记录需由业务接入。"
+      }
+    ],
+    "fit": {
+      "suitable": "当用户先看图或视频，再决定关注、收藏或讨论时，可优先复用内容流、媒体网格和轻量操作。",
+      "limited": "如果核心任务是比价、结算或多字段录入，建议只借用局部组件，另行设计信息层级与主流程。"
+    },
+    "gaps": [
+      "流程按用户任务归纳，导航与功能可能随地区和版本变化。H5 只覆盖列出的示例资产。"
+    ]
+  },
+  "theme": "light",
+  "scope": "按已观察结构独立实现，非官方资源。示例内容须换成业务数据。",
+  "sourceVersion": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+  "assets": [
+    {
+      "id": "Button",
+      "label": "按钮",
+      "usage": "任务提交用主操作，行内强调用紧凑实色，同组低优先级用弱底。",
+      "api": "variant, disabled, onClick, children",
+      "kind": "components",
+      "scenario": "当用户需要读懂动作含义再做决定时，使用文字按钮。高频且含义明确的动作可用图标按钮。",
+      "refs": [
+        "join",
+        "profile"
+      ],
+      "deps": [],
+      "category": "操作",
+      "controls": {
+        "variant": [
+          "类型",
+          [
+            "primary",
+            "accent",
+            "secondary"
+          ]
+        ],
+        "children": [
+          "文字",
+          "继续"
+        ],
+        "disabled": [
+          "禁用",
+          false
+        ]
+      },
+      "exportName": "Button",
+      "scope": "主操作、强调和次操作按 variant 切换。",
+      "referenceType": "Button",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "variant",
+          "label": "类型",
+          "type": "primary / accent / secondary"
+        },
+        {
+          "key": "disabled",
+          "label": "禁用",
+          "type": "boolean"
+        },
+        {
+          "key": "onClick",
+          "label": "点击",
+          "type": "函数"
+        },
+        {
+          "key": "children",
+          "label": "内容",
+          "type": "ReactNode"
+        }
+      ],
+      "tokens": [
+        "primary.fill",
+        "accent.fill",
+        "secondary.fill",
+        "height",
+        "radius",
+        "compactRadius"
+      ],
+      "tokenRefs": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong"
+      ],
+      "example": "<Button onClick={submit}>确定</Button>",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Button({ variant = 'primary', onClick, disabled, children = '继续' }) {\n  return (\n    <button className={'btn ' + variant} disabled={disabled} onClick={onClick}>\n      {children}\n    </button>\n  )\n}",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong"
+      ],
+      "key": "instagram-h5/components/Button"
+    },
+    {
+      "id": "Icon",
+      "label": "图标图形",
+      "usage": "为文字或输入框提供视觉提示。图形本身不接收点击，也不单独获得焦点。",
+      "api": "name, filled",
+      "kind": "components",
+      "scenario": "先看图形有没有独立动作。搜索框前的放大镜提示可以输入，文字旁的心形可以标识喜欢数量。需要点击时改用图标按钮。",
+      "previewGroup": "icons",
+      "mode": "仅展示",
+      "role": "graphic",
+      "refs": [
+        "feed"
+      ],
+      "deps": [],
+      "category": "图形素材",
+      "controls": {
+        "name": [
+          "图形",
+          [
+            "heart",
+            "search",
+            "clock",
+            "bookmark",
+            "send",
+            "bell"
+          ]
+        ],
+        "filled": [
+          "实心",
+          false
+        ]
+      },
+      "exportName": "Icon",
+      "classification": "graphic",
+      "properties": [
+        {
+          "key": "name",
+          "label": "图标名",
+          "type": "string"
+        },
+        {
+          "key": "filled",
+          "label": "填充",
+          "type": "boolean"
+        }
+      ],
+      "tokens": [
+        "size"
+      ],
+      "tokenRefs": [
+        "component.Icon.size"
+      ],
+      "example": "<Icon name=\"heart\" />",
+      "visible": {
+        "icons": [
+          "heart",
+          "clock",
+          "lock"
+        ],
+        "media": []
+      },
+      "code": "export function Icon({ name = 'heart', filled = false }) {\n  return (\n    <svg\n      data-icon={name}\n      width=\"24\"\n      height=\"24\"\n      viewBox=\"0 0 24 24\"\n      fill={filled ? 'currentColor' : 'none'}\n      stroke=\"currentColor\"\n      strokeWidth=\"1.9\"\n      strokeLinecap=\"round\"\n      strokeLinejoin=\"round\"\n      aria-hidden=\"true\"\n    >\n      {paths[name]?.map(([k, p], i) => React.createElement(k, { ...p, key: i }))}\n    </svg>\n  )\n}",
+      "bindings": [
+        "component.Icon.size"
+      ],
+      "key": "instagram-h5/components/Icon"
+    },
+    {
+      "id": "IconButton",
+      "label": "图标按钮",
+      "usage": "图形能明确表达一个操作时，用按钮接收点击和键盘输入。",
+      "api": "name, label, onClick, active, count, disabled",
+      "kind": "components",
+      "scenario": "关闭、返回、分享等单次操作只绑定点击。需要保留状态时传入 active，给按钮设置能读出动作的名称。",
+      "previewGroup": "icons",
+      "family": "IconButton",
+      "mode": "单次操作",
+      "role": "action",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Icon"
+      ],
+      "category": "操作",
+      "controls": {
+        "name": [
+          "图形",
+          [
+            "x",
+            "bell",
+            "send",
+            "search",
+            "heart"
+          ]
+        ],
+        "label": [
+          "操作名",
+          "关闭"
+        ],
+        "disabled": [
+          "禁用",
+          false
+        ]
+      },
+      "exportName": "IconButton",
+      "scope": "独立的图标操作，可选中或附带计数。",
+      "referenceType": null,
+      "classification": "extension",
+      "properties": [
+        {
+          "key": "name",
+          "label": "图标名",
+          "type": "string"
+        },
+        {
+          "key": "label",
+          "label": "操作名称",
+          "type": "string"
+        },
+        {
+          "key": "onClick",
+          "label": "点击",
+          "type": "函数"
+        },
+        {
+          "key": "active",
+          "label": "选中",
+          "type": "boolean"
+        },
+        {
+          "key": "count",
+          "label": "计数",
+          "type": "number"
+        },
+        {
+          "key": "disabled",
+          "label": "禁用",
+          "type": "boolean"
+        }
+      ],
+      "tokens": [
+        "height"
+      ],
+      "tokenRefs": [
+        "component.IconButton.height",
+        "component.Icon.size"
+      ],
+      "example": "<IconButton name=\"x\" label=\"关闭\" onClick={close} />",
+      "visible": {
+        "icons": [
+          "x"
+        ],
+        "media": []
+      },
+      "code": "export function IconButton({ name = 'bell', label = '通知', onClick, active, count, disabled = false }) {\n  const counted = count != null\n  return (\n    <button\n      type=\"button\"\n      data-action={name}\n      className={counted ? 'ib row react' + (active ? ' on' : '') : 'ib'}\n      aria-label={counted ? label + ' ' + count.toLocaleString('en-US') : label}\n      aria-pressed={active}\n      disabled={disabled}\n      onClick={onClick}\n    >\n      <Icon name={name} filled={active === true} />\n      {counted && <b>{count.toLocaleString('en-US')}</b>}\n    </button>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height"
+      ],
+      "key": "instagram-h5/components/IconButton"
+    },
+    {
+      "id": "Photo",
+      "label": "图片",
+      "usage": "同组封面统一比例，传入外部图片与内容描述。",
+      "api": "src, alt, ratio",
+      "kind": "components",
+      "scenario": "重点在图片内容时使用，比例取决于同组图片的呈现方式。表达人物身份时用头像。",
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "deps": [],
+      "category": "信息展示",
+      "controls": {
+        "index": [
+          "示例照片",
+          0,
+          0,
+          8
+        ],
+        "ratio": [
+          "宽高比",
+          [
+            "1",
+            "3/4",
+            "4/5",
+            "16/9"
+          ]
+        ]
+      },
+      "exportName": "Image",
+      "scope": "单张图片，裁切到指定宽高比。",
+      "referenceType": "Image",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "src",
+          "label": "图片地址",
+          "type": "string"
+        },
+        {
+          "key": "alt",
+          "label": "图片说明",
+          "type": "string"
+        },
+        {
+          "key": "ratio",
+          "label": "宽高比",
+          "type": "string"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Image src={src} alt={title} ratio=\"4/5\" />",
+      "visible": {
+        "icons": [],
+        "media": [
+          0
+        ]
+      },
+      "code": "export function Photo({ index = 0, src, alt = '海岸旅行', ratio = '1' }) {\n  return (\n    <div\n      className=\"pic\"\n      data-photo={src ? undefined : index % 9}\n      style={{ aspectRatio: ratio }}\n      role=\"img\"\n      aria-label={alt}\n    >\n      {src ? (\n        <img src={src} alt=\"\" />\n      ) : (\n        <div\n          style={{\n            backgroundPosition: (index % 3) * 50 + '% ' + (Math.floor(index / 3) % 3) * 50 + '%',\n          }}\n        />\n      )}\n    </div>\n  )\n}",
+      "bindings": [],
+      "key": "instagram-h5/components/Image"
+    },
+    {
+      "id": "Avatar",
+      "label": "头像",
+      "usage": "圆形裁剪表示身份，外圈提示内容入口。",
+      "api": "src, alt, size, ring",
+      "kind": "components",
+      "scenario": "当人物或组织身份需要被快速识别时使用。图片旁保留可读名称。",
+      "refs": [
+        "profile",
+        "feed"
+      ],
+      "deps": [
+        "Photo"
+      ],
+      "category": "信息展示",
+      "controls": {
+        "ring": [
+          "外圈",
+          true
+        ],
+        "size": [
+          "头像尺寸",
+          72,
+          24,
+          140
+        ],
+        "index": [
+          "示例照片",
+          1,
+          0,
+          8
+        ]
+      },
+      "exportName": "Avatar",
+      "scope": "圆形头像，可显示外圈。",
+      "referenceType": "Avatar",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "src",
+          "label": "图片地址",
+          "type": "string"
+        },
+        {
+          "key": "alt",
+          "label": "图片说明",
+          "type": "string"
+        },
+        {
+          "key": "size",
+          "label": "尺寸",
+          "type": "number"
+        },
+        {
+          "key": "ring",
+          "label": "外圈",
+          "type": "boolean"
+        }
+      ],
+      "tokens": [
+        "radius"
+      ],
+      "tokenRefs": [
+        "component.Avatar.radius"
+      ],
+      "example": "<Avatar src={src} alt={name} />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "code": "export function Avatar({ index = 1, src, size = 48, ring = false, alt = '头像' }) {\n  return (\n    <div className={'av ' + (ring ? 'ring' : '')} style={{ width: size, height: size }}>\n      <Photo {...{ index, src, alt }} />\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Avatar.radius"
+      ],
+      "key": "instagram-h5/components/Avatar"
+    },
+    {
+      "id": "Badge",
+      "label": "徽标",
+      "usage": "用短标签指示进行中的状态，保留文字。",
+      "api": "children",
+      "kind": "components",
+      "scenario": "状态会影响用户下一步判断时使用。让用户在不辨别颜色的情况下也能读懂状态。",
+      "refs": [
+        "live"
+      ],
+      "deps": [],
+      "category": "信息展示",
+      "controls": {
+        "children": [
+          "文字",
+          "直播中"
+        ]
+      },
+      "exportName": "Badge",
+      "scope": "文字徽标，说明当前状态。",
+      "referenceType": "Badge",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "children",
+          "label": "内容",
+          "type": "ReactNode"
+        }
+      ],
+      "tokens": [
+        "active"
+      ],
+      "tokenRefs": [
+        "component.Badge.active",
+        "semantic.radius.full",
+        "semantic.font.caption"
+      ],
+      "example": "<Badge>进行中</Badge>",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Badge({ children = '直播中' }) {\n  return <b className=\"badge\">{children}</b>\n}",
+      "bindings": [
+        "component.Badge.active",
+        "semantic.radius.full",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/components/Badge"
+    },
+    {
+      "id": "Stat",
+      "label": "统计数值",
+      "usage": "突出数值，标签补充单位或口径。",
+      "api": "value, label",
+      "kind": "components",
+      "scenario": "展示一个可独立理解的数字时使用。多个数字并排时统一单位和标签位置。",
+      "refs": [
+        "stats",
+        "profile"
+      ],
+      "deps": [],
+      "category": "信息展示",
+      "controls": {
+        "value": [
+          "数值",
+          "2,748"
+        ],
+        "label": [
+          "标签",
+          "喜欢"
+        ]
+      },
+      "exportName": "Statistic",
+      "scope": "将一个数值与口径组合展示。",
+      "referenceType": null,
+      "classification": "extension",
+      "properties": [
+        {
+          "key": "value",
+          "label": "数值",
+          "type": "number / string"
+        },
+        {
+          "key": "label",
+          "label": "标签",
+          "type": "string"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.font.subtitle",
+        "semantic.font.caption"
+      ],
+      "example": "<Statistic value={total} label=\"浏览量\" />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Stat({ value = '126', label = '作品' }) {\n  return (\n    <div>\n      <b>{value}</b>\n      <div className=\"caption\">{label}</div>\n    </div>\n  )\n}",
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/components/Statistic"
+    },
+    {
+      "id": "Chart",
+      "label": "占比条",
+      "usage": "在共同分母下比较部分占比，同时显示百分比。",
+      "api": "value, label",
+      "kind": "components",
+      "scenario": "需要比较部分和整体的关系时使用。只看绝对数量时用数据指标。",
+      "refs": [
+        "stats"
+      ],
+      "deps": [],
+      "category": "信息展示",
+      "controls": {
+        "value": [
+          "百分比",
+          63,
+          0,
+          100
+        ],
+        "label": [
+          "标签",
+          "新访客"
+        ]
+      },
+      "exportName": "ProportionBar",
+      "scope": "表达部分占整体的百分比，不承担翻页或进度控制。",
+      "referenceType": null,
+      "classification": "extension",
+      "properties": [
+        {
+          "key": "value",
+          "label": "数值",
+          "type": "number · 0–100"
+        },
+        {
+          "key": "label",
+          "label": "标签",
+          "type": "string"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.space.tight",
+        "semantic.radius.full"
+      ],
+      "example": "<ProportionBar label={label} value={percentage} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Chart({ label = '新访客', value = 63 }) {\n  return (\n    <div className=\"stack\">\n      <div className=\"row\">\n        <b>{label}</b>\n        <span className=\"end\">{value}%</span>\n      </div>\n      <div className=\"track\">\n        <div style={{ width: value + '%' }} />\n      </div>\n    </div>\n  )\n}",
+      "bindings": [
+        "semantic.space.tight",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/components/ProportionBar"
+    },
+    {
+      "id": "Reaction",
+      "label": "喜欢计数",
+      "usage": "公开表态与计数同步切换，可撤销。",
+      "api": "initial, onChange",
+      "kind": "components",
+      "scenario": "用户能表达喜欢并看到总数时使用。再点一次撤销，图形与数字同步恢复。只展示数量时用静态图标和文字。",
+      "previewGroup": "icons",
+      "family": "IconButton",
+      "mode": "喜欢计数",
+      "role": "counter",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "IconButton"
+      ],
+      "category": "操作",
+      "controls": {
+        "initial": [
+          "初始计数",
+          124,
+          0,
+          99999
+        ]
+      },
+      "exportName": "Reaction",
+      "classification": "variant",
+      "properties": [
+        {
+          "key": "initial",
+          "label": "初始数量",
+          "type": "number"
+        },
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [
+        "active"
+      ],
+      "tokenRefs": [
+        "component.Reaction.active",
+        "component.IconButton.height",
+        "component.Icon.size"
+      ],
+      "example": "<Reaction initial={count} onChange={onChange} />",
+      "visible": {
+        "icons": [
+          "heart"
+        ],
+        "media": []
+      },
+      "code": "export function Reaction({ initial = 2748, onChange }) {\n  const [yes, set] = state(false)\n  return (\n    <IconButton\n      name=\"heart\"\n      label=\"喜欢\"\n      active={yes}\n      count={initial + Number(yes)}\n      onClick={() => {\n        set(!yes)\n        onChange?.(!yes)\n      }}\n    />\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "key": "instagram-h5/components/Reaction"
+    },
+    {
+      "id": "Bookmark",
+      "label": "收藏按钮",
+      "usage": "个人稍后查看，切换图标填充，不改变公开计数。",
+      "api": "onChange",
+      "kind": "components",
+      "scenario": "用户需要保存或移除个人标记时使用。仅切换自己的状态，保留原内容和浏览位置。",
+      "previewGroup": "icons",
+      "family": "IconButton",
+      "mode": "收藏切换",
+      "role": "toggle",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "IconButton"
+      ],
+      "category": "操作",
+      "controls": {},
+      "exportName": "Bookmark",
+      "classification": "variant",
+      "properties": [
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "component.IconButton.height",
+        "component.Icon.size"
+      ],
+      "example": "<Bookmark onChange={onChange} />",
+      "visible": {
+        "icons": [
+          "bookmark"
+        ],
+        "media": []
+      },
+      "code": "export function Bookmark({ onChange }) {\n  const [yes, set] = state(false)\n  return (\n    <IconButton\n      name=\"bookmark\"\n      label=\"收藏\"\n      active={yes}\n      onClick={() => {\n        set(!yes)\n        onChange?.(!yes)\n      }}\n    />\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height"
+      ],
+      "key": "instagram-h5/components/Bookmark"
+    },
+    {
+      "id": "Search",
+      "label": "搜索框",
+      "usage": "集合内查找，输入即时更新结果，清空后恢复。",
+      "api": "placeholder, onChange",
+      "kind": "components",
+      "scenario": "需要输入关键词筛选集合时使用。放大镜只提示输入用途。若点放大镜才开始搜索，把提交动作交给独立按钮。",
+      "refs": [
+        "search",
+        "dm",
+        "settings"
+      ],
+      "deps": [
+        "Icon"
+      ],
+      "category": "输入与筛选",
+      "controls": {
+        "placeholder": [
+          "输入提示",
+          "搜索"
+        ]
+      },
+      "exportName": "SearchBar",
+      "scope": "输入即查询，放大镜仅提示用途。",
+      "referenceType": "SearchBar",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "placeholder",
+          "label": "占位提示",
+          "type": "string"
+        },
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [
+        "fill"
+      ],
+      "tokenRefs": [
+        "component.SearchBar.fill",
+        "component.Icon.size",
+        "semantic.size.control",
+        "semantic.radius.full"
+      ],
+      "example": "<SearchBar placeholder=\"搜索课程\" onChange={setQuery} />",
+      "visible": {
+        "icons": [
+          "search"
+        ],
+        "media": []
+      },
+      "code": "export function Search({ placeholder = '搜索', onChange }) {\n  const [v, set] = state('')\n  function change(v) {\n    set(v)\n    onChange?.(v)\n  }\n  return (\n    <label className=\"row search\">\n      <Icon name=\"search\" />\n      <input\n        type=\"search\"\n        value={v}\n        aria-label={placeholder}\n        placeholder={placeholder}\n        onChange={(e) => change(e.target.value)}\n      />\n    </label>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/components/SearchBar"
+    },
+    {
+      "id": "Input",
+      "label": "文本输入框",
+      "usage": "需要保留字段含义时，将标签固定在输入区内。",
+      "api": "label, type, onChange",
+      "kind": "components",
+      "scenario": "录入一个需要保留或提交的字段时使用。即时查找现有内容时用搜索框。",
+      "refs": [
+        "join",
+        "login"
+      ],
+      "deps": [],
+      "category": "输入与筛选",
+      "controls": {
+        "label": [
+          "标签",
+          "电子邮箱"
+        ],
+        "type": [
+          "类型",
+          [
+            "text",
+            "email",
+            "password"
+          ]
+        ]
+      },
+      "exportName": "Input",
+      "scope": "文本录入，保留字段标签。",
+      "referenceType": "Input",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "label",
+          "label": "标签",
+          "type": "string"
+        },
+        {
+          "key": "type",
+          "label": "输入类型",
+          "type": "text / email / password 等"
+        },
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [
+        "height",
+        "radius"
+      ],
+      "tokenRefs": [
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary"
+      ],
+      "example": "<Input label={label} onChange={setValue} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Input({ label = '电子邮箱', type = 'text', onChange }) {\n  return (\n    <label className=\"field\">\n      <small>{label}</small>\n      <input type={type} onChange={(e) => onChange?.(e.target.value)} />\n    </label>\n  )\n}",
+      "bindings": [
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary"
+      ],
+      "key": "instagram-h5/components/Input"
+    },
+    {
+      "id": "Code",
+      "label": "验证码输入框",
+      "usage": "短数字串分格显示，保持单一焦点并支持粘贴。",
+      "api": "length, onChange",
+      "kind": "components",
+      "scenario": "输入具有固定长度的数字串时使用。长度不固定时保留连续输入框。",
+      "refs": [
+        "join"
+      ],
+      "deps": [],
+      "category": "输入与筛选",
+      "controls": {
+        "length": [
+          "位数",
+          6,
+          4,
+          8
+        ]
+      },
+      "exportName": "CodeInput",
+      "scope": "固定长度的数字分格，共用一个输入焦点。",
+      "referenceType": null,
+      "classification": "extension",
+      "properties": [
+        {
+          "key": "length",
+          "label": "位数",
+          "type": "number"
+        },
+        {
+          "key": "onChange",
+          "label": "变化回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.size.field",
+        "semantic.radius.medium"
+      ],
+      "example": "<CodeInput length={6} onChange={setValue} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Code({ length = 6, onChange }) {\n  let [v, set] = state('')\n  return (\n    <label className=\"row code\">\n      {Array.from({ length }, (_, i) => (\n        <b key={i}>{v[i]}</b>\n      ))}\n      <input\n        value={v}\n        aria-label=\"验证码\"\n        inputMode=\"numeric\"\n        onChange={(e) => {\n          let s = e.target.value.replace(/\\D/g, '').slice(0, length)\n          set(s)\n          onChange?.(s)\n        }}\n      />\n    </label>\n  )\n}",
+      "bindings": [
+        "semantic.size.field",
+        "semantic.radius.medium"
+      ],
+      "key": "instagram-h5/components/CodeInput"
+    },
+    {
+      "id": "Tabs",
+      "label": "选项卡",
+      "usage": "同区域并列视图，切换内容并明确当前位置。",
+      "api": "items, active, onSelect",
+      "kind": "components",
+      "scenario": "用户在同一区域切换几种并列视图时使用。只改变结果范围时用筛选标签。",
+      "refs": [
+        "profile",
+        "reels",
+        "stats"
+      ],
+      "deps": [],
+      "category": "导航与切换",
+      "controls": {},
+      "exportName": "Tabs",
+      "scope": "常规选项卡，通过下划线标记当前视图。",
+      "referenceType": "Tabs",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "items",
+          "label": "选项",
+          "type": "string[]"
+        },
+        {
+          "key": "active",
+          "label": "选中索引",
+          "type": "number"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.size.control"
+      ],
+      "example": "<Tabs items={views} active={index} onSelect={setIndex} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Tabs({ items = ['作品', '收藏', '提及'], onSelect, chips = false, active }) {\n  let [v, set] = state(0)\n  return (\n    <div className={chips ? 'row chips' : 'row tabs'}>\n      {items.map((t, i) => (\n        <button\n          key={i}\n          aria-pressed={i === (active ?? v)}\n          onClick={() => {\n            set(i)\n            onSelect?.(i)\n          }}\n        >\n          {t}\n        </button>\n      ))}\n    </div>\n  )\n}",
+      "bindings": [
+        "semantic.size.control"
+      ],
+      "key": "instagram-h5/components/Tabs"
+    },
+    {
+      "id": "Topics",
+      "label": "筛选",
+      "usage": "可横向滚动的轻量单选，缩小内容集合。",
+      "api": "items, onSelect",
+      "kind": "components",
+      "scenario": "用户需要快速缩小同一组结果时使用。保留默认或全部选项以便恢复。",
+      "refs": [
+        "search"
+      ],
+      "deps": [
+        "Tabs"
+      ],
+      "category": "输入与筛选",
+      "controls": {},
+      "exportName": "Filter",
+      "scope": "按钮筛选栏，横向单选。",
+      "referenceType": "Filter",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "items",
+          "label": "选项",
+          "type": "string[]"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.color.surface.subtle",
+        "semantic.radius.full"
+      ],
+      "example": "<Filter items={categories} onSelect={setIndex} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Topics({ items = ['为你推荐', '旅行', '美食', '建筑', '自然'], onSelect }) {\n  return <Tabs {...{ items, onSelect }} chips />\n}",
+      "bindings": [
+        "semantic.size.control",
+        "semantic.color.surface.subtle",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/components/Filter"
+    },
+    {
+      "id": "Dots",
+      "label": "分页器",
+      "usage": "提示小型图集的当前位置和总量。",
+      "api": "count, active, onSelect",
+      "kind": "components",
+      "scenario": "用户在少量同类内容中逐项浏览时使用。需要按名称跳转时改用标签。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [],
+      "category": "导航与切换",
+      "controls": {
+        "count": [
+          "总数",
+          3,
+          2,
+          8
+        ]
+      },
+      "exportName": "Indicator",
+      "scope": "点状分页器，随当前页切换。",
+      "referenceType": "Indicator",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "count",
+          "label": "总页数",
+          "type": "number"
+        },
+        {
+          "key": "active",
+          "label": "选中索引",
+          "type": "number"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary"
+      ],
+      "example": "<Indicator count={total} active={index} onSelect={goTo} />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Dots({ active = 0, count = 3, onSelect }) {\n  return (\n    <div className=\"row dots\">\n      {Array.from({ length: count }, (_, i) => (\n        <button\n          aria-label={'第 ' + (i + 1) + ' 张'}\n          key={i}\n          aria-pressed={active === i}\n          onClick={() => onSelect?.(i)}\n        />\n      ))}\n    </div>\n  )\n}",
+      "bindings": [
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary"
+      ],
+      "key": "instagram-h5/components/Indicator"
+    },
+    {
+      "id": "Row",
+      "label": "列表项",
+      "usage": "左侧识别主体，第二行显示补充信息，右端放独立操作。",
+      "api": "name, note, src, action, onClick",
+      "kind": "components",
+      "scenario": "需要在多条对象之间比较或进入详情时使用。整行与末端操作分别响应，点击末端按钮不应打开详情。",
+      "refs": [
+        "dm",
+        "comment",
+        "feed"
+      ],
+      "deps": [
+        "Avatar"
+      ],
+      "category": "信息展示",
+      "controls": {
+        "name": [
+          "名称",
+          "Mira"
+        ],
+        "note": [
+          "说明",
+          "今天 10:42"
+        ]
+      },
+      "exportName": "ListItem",
+      "scope": "基础列表的单行或双行列表项。",
+      "referenceType": "List",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "name",
+          "label": "名称",
+          "type": "string"
+        },
+        {
+          "key": "note",
+          "label": "说明",
+          "type": "string"
+        },
+        {
+          "key": "src",
+          "label": "图片地址",
+          "type": "string"
+        },
+        {
+          "key": "action",
+          "label": "末端操作",
+          "type": "ReactNode"
+        },
+        {
+          "key": "onClick",
+          "label": "点击",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "example": "<ListItem name={title} note={time} action={<Bookmark />} onClick={open} />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "code": "export function Row({ name = 'Mira Rossi', note = '今天 · 10:42', index = 1, src, action, onClick }) {\n  return (\n    <div className=\"row\">\n      <button className=\"row grow\" onClick={onClick}>\n        <Avatar {...{ index, src }} size={38} />\n        <div>\n          <b>{name}</b>\n          {note && <div className=\"caption muted\">{note}</div>}\n        </div>\n      </button>\n      {action}\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Avatar.radius",
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/components/ListItem"
+    },
+    {
+      "id": "Sheet",
+      "label": "半页弹窗",
+      "usage": "短时任务可覆盖局部画面，提供退出入口。",
+      "api": "title, onClose, children",
+      "kind": "components",
+      "scenario": "用户完成一次短操作后还要回到原位置时使用。多步骤任务可单独成页。",
+      "refs": [
+        "comment",
+        "stats"
+      ],
+      "deps": [
+        "IconButton"
+      ],
+      "category": "浮层",
+      "controls": {
+        "title": [
+          "标题",
+          "详情"
+        ]
+      },
+      "exportName": "BottomSheet",
+      "scope": "底部弹出，包含标题、内容和可选关闭操作。",
+      "referenceType": "BottomSheet",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "title",
+          "label": "标题",
+          "type": "string"
+        },
+        {
+          "key": "onClose",
+          "label": "关闭回调",
+          "type": "函数"
+        },
+        {
+          "key": "children",
+          "label": "内容",
+          "type": "ReactNode"
+        }
+      ],
+      "tokens": [
+        "fill"
+      ],
+      "tokenRefs": [
+        "component.BottomSheet.fill"
+      ],
+      "example": "<BottomSheet title={title} onClose={close}>{children}</Sheet>",
+      "visible": {
+        "icons": [
+          "x"
+        ],
+        "media": []
+      },
+      "code": "export function Sheet({ title = '评论', onClose, children }) {\n  return (\n    <section className=\"sheet stack\" role=\"dialog\" aria-label={title}>\n      <div className=\"row\">\n        <b className=\"grow\">{title}</b>\n        {onClose && <IconButton name=\"x\" label=\"关闭\" onClick={onClose} />}\n      </div>\n      {children}\n    </section>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/components/BottomSheet"
+    },
+    {
+      "id": "NavBar",
+      "label": "底部导航栏",
+      "usage": "跨任务切换，当前入口有持续的选中反馈。",
+      "api": "items, active, onSelect",
+      "kind": "components",
+      "scenario": "在需要随时切换的顶层任务之间导航。局部视图切换使用分页标签。",
+      "refs": [
+        "feed",
+        "reels",
+        "search",
+        "profile",
+        "dm"
+      ],
+      "deps": [
+        "IconButton"
+      ],
+      "category": "导航与切换",
+      "controls": {},
+      "exportName": "BottomTab",
+      "scope": "图标导航，标记当前任务。",
+      "referenceType": "BottomTab",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "items",
+          "label": "选项",
+          "type": "[图标名, 标签][]"
+        },
+        {
+          "key": "active",
+          "label": "选中索引",
+          "type": "number"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [],
+      "tokenRefs": [
+        "semantic.radius.full",
+        "component.IconButton.height"
+      ],
+      "example": "<BottomTab items={routes} active={index} onSelect={setIndex} />",
+      "visible": {
+        "icons": [
+          "house",
+          "clapperboard",
+          "send",
+          "search",
+          "circle-user-round"
+        ],
+        "media": []
+      },
+      "code": "export function NavBar({\n  active,\n  onSelect,\n  items = [\n    ['house', '首页'],\n    ['clapperboard', '短视频'],\n    ['send', '消息'],\n    ['search', '搜索'],\n    ['circle-user-round', '个人资料'],\n  ],\n}) {\n  let [v, set] = state(0)\n  return (\n    <nav className=\"row\">\n      {items.map(([name, label], i) => (\n        <IconButton\n          key={name}\n          {...{ name, label }}\n          active={i === (active ?? v)}\n          onClick={() => {\n            set(i)\n            onSelect?.(i)\n          }}\n        />\n      ))}\n    </nav>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/components/BottomTab"
+    },
+    {
+      "id": "Toolbar",
+      "label": "底部功能栏",
+      "usage": "将一组编辑操作放在画布边缘，图标下方显示工具名称，用选中态标明当前工具。",
+      "api": "items, onSelect",
+      "kind": "components",
+      "scenario": "需要在多种工具间反复切换时使用，例如裁剪、添加文字和调整滤镜。单个操作用一个按钮即可。",
+      "refs": [
+        "creator"
+      ],
+      "deps": [
+        "Icon"
+      ],
+      "category": "操作",
+      "controls": {},
+      "exportName": "BottomBar",
+      "scope": "编辑工具型，底部展示一组图标和工具名称。",
+      "referenceType": "BottomBar",
+      "classification": "mapped",
+      "properties": [
+        {
+          "key": "items",
+          "label": "选项",
+          "type": "[图标名, 标签][]"
+        },
+        {
+          "key": "onSelect",
+          "label": "选择回调",
+          "type": "函数"
+        }
+      ],
+      "tokens": [
+        "fill"
+      ],
+      "tokenRefs": [
+        "component.BottomBar.fill",
+        "component.Icon.size",
+        "semantic.color.text.inverse"
+      ],
+      "example": "<BottomBar items={tools} onSelect={setTool} />",
+      "visible": {
+        "icons": [
+          "music",
+          "type",
+          "layers",
+          "sliders-horizontal"
+        ],
+        "media": []
+      },
+      "code": "export function Toolbar({\n  items = [\n    ['music', '音频'],\n    ['type', '文字'],\n    ['layers', '叠加'],\n    ['sliders-horizontal', '滤镜'],\n  ],\n  onSelect,\n}) {\n  let [v, set] = state(0)\n  return (\n    <div className=\"row bar\">\n      {items.map(([name, label], i) => (\n        <button\n          key={i}\n          aria-pressed={i === v}\n          onClick={() => {\n            set(i)\n            onSelect?.(i)\n          }}\n        >\n          <Icon name={name} />\n          {label}\n        </button>\n      ))}\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.BottomBar.fill",
+        "semantic.color.text.inverse"
+      ],
+      "key": "instagram-h5/components/BottomBar"
+    },
+    {
+      "id": "MusicCard",
+      "label": "黑胶音乐卡",
+      "usage": "在阅读和对话中试听短音频，封套控制播放，转发独立响应。转速和声音为 H5 示例。",
+      "api": "audioSrc, cover, title, subtitle, onShare",
+      "kind": "modules",
+      "scenario": "在阅读和对话中试听短音频，封套控制播放，转发独立响应。转速和声音为 H5 示例。",
+      "refs": [
+        "vinyl"
+      ],
+      "deps": [
+        "Photo",
+        "IconButton"
+      ],
+      "category": "内容浏览",
+      "controls": {
+        "title": [
+          "标题",
+          "林间回声"
+        ],
+        "subtitle": [
+          "辅助信息",
+          "午后练习"
+        ]
+      },
+      "exportName": "MusicCard",
+      "tokens": [
+        "radius",
+        "caption",
+        "action"
+      ],
+      "tokenRefs": [
+        "component.MusicCard.radius",
+        "component.MusicCard.caption",
+        "component.MusicCard.action"
+      ],
+      "example": "<MusicCard />",
+      "visible": {
+        "icons": [
+          "send"
+        ],
+        "media": [
+          0
+        ]
+      },
+      "code": "export function MusicCard({ audioSrc, cover, title = '林间回声', subtitle = '午后练习', onShare }) {\n  const media = React.useRef(null)\n  const [playing, set] = state(false),\n    [status, notice] = state('')\n  // A short original melody for the offline specimen. No recording from the reference.\n  const sample = React.useMemo(() => {\n    if (audioSrc) return audioSrc\n    const rate = 16000,\n      notes = [\n        293.66, 440, 493.88, 587.33, 493.88, 440, 369.99, 329.63, 293.66, 440, 493.88, 659.25, 587.33,\n        493.88, 440, 293.66,\n      ]\n    const n = (rate * notes.length) / 2,\n      bytes = new Uint8Array(44 + n * 2),\n      v = new DataView(bytes.buffer)\n    for (const [i, s] of [\n      [0, 'RIFF'],\n      [8, 'WAVEfmt '],\n      [36, 'data'],\n    ])\n      bytes.set(new TextEncoder().encode(s), i)\n    for (const [i, x] of [\n      [4, 36 + 2 * n],\n      [16, 16],\n      [24, rate],\n      [28, rate * 2],\n      [40, n * 2],\n    ])\n      v.setUint32(i, x, true)\n    for (const [i, x] of [\n      [20, 1],\n      [22, 1],\n      [32, 2],\n      [34, 16],\n    ])\n      v.setUint16(i, x, true)\n    for (let i = 0; i < n; i++) {\n      const t = (i / rate) % 0.5,\n        f = notes[Math.floor((i * 2) / rate)],\n        a = 2 * Math.PI * f * t\n      v.setInt16(\n        44 + i * 2,\n        5200 * Math.sin(Math.PI * t * 2) * Math.exp(-4 * t) * (Math.sin(a) + 0.22 * Math.sin(2 * a)),\n        true,\n      )\n    }\n    let raw = ''\n    for (let i = 0; i < bytes.length; i += 8192)\n      raw += String.fromCharCode(...bytes.subarray(i, i + 8192))\n    return 'data:audio/wav;base64,' + btoa(raw)\n  }, [audioSrc])\n  const image = <Photo src={cover} index={0} alt=\"\" />\n  return (\n    <div className=\"music\">\n      <audio\n        ref={media}\n        src={sample}\n        onPlaying={() => set(true)}\n        onPause={() => set(false)}\n        onEnded={() => set(false)}\n      />\n      <button\n        className=\"album\"\n        aria-label={(playing ? '暂停' : '播放') + ' · ' + title}\n        aria-pressed={playing}\n        onClick={() => {\n          notice('')\n          const a = media.current\n          if (!a.paused) a.pause()\n          else a.play().catch(() => notice('无法播放，请检查音频'))\n        }}\n      >\n        <span className=\"disc\">{image}</span>\n        <span className=\"sleeve\">\n          {image}\n          <span className=\"album-text\">\n            <strong>{title}</strong>\n            <span>{subtitle}</span>\n          </span>\n          <svg viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\">\n            <path d={playing ? 'M5 4h5v16H5zm9 0h5v16h-5z' : 'M6 3l15 9-15 9z'} />\n          </svg>\n        </span>\n      </button>\n      <IconButton\n        name=\"send\"\n        label=\"转发音频\"\n        onClick={() =>\n          onShare ? onShare({ title, audioSrc }) : notice('转发预览 · ' + title + '，未发送')\n        }\n      />\n      {status && <small role=\"status\">{status}</small>}\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.MusicCard.radius",
+        "component.MusicCard.caption",
+        "component.MusicCard.action"
+      ],
+      "key": "instagram-h5/modules/MusicCard",
+      "thumb": "preview/MusicCard.webp"
+    },
+    {
+      "id": "EmptyState",
+      "label": "线性图标空状态",
+      "usage": "集合暂无记录或数据尚未就绪时使用，保留上层导航，说明产生内容的条件。",
+      "api": "variant, title, description",
+      "kind": "modules",
+      "scenario": "集合暂无记录或数据尚未就绪时使用，保留上层导航，说明产生内容的条件。",
+      "refs": [
+        "empty-data",
+        "empty-history"
+      ],
+      "deps": [],
+      "category": "反馈与操作",
+      "controls": {
+        "variant": [
+          "线性图形",
+          [
+            "insights",
+            "comments"
+          ]
+        ]
+      },
+      "exportName": "EmptyState",
+      "tokens": [
+        "title",
+        "description",
+        "stroke"
+      ],
+      "tokenRefs": [
+        "component.EmptyState.title",
+        "component.EmptyState.description",
+        "component.EmptyState.stroke"
+      ],
+      "example": "<EmptyState />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function EmptyState({ variant = 'insights', title, description }) {\n  const history = variant === 'comments',\n    id = React.useId()\n  return (\n    <section className=\"emptyline\" role=\"status\">\n      <svg\n        viewBox=\"0 0 96 96\"\n        fill=\"none\"\n        stroke={history ? 'url(#' + id + ')' : 'currentColor'}\n        strokeWidth=\"2\"\n        strokeLinejoin=\"round\"\n        aria-hidden=\"true\"\n      >\n        <defs>\n          <linearGradient id={id} x2=\"100%\" y2=\"70%\">\n            <stop stopColor=\"#f5d557\" />\n            <stop offset=\".55\" stopColor=\"#d94a65\" />\n            <stop offset=\"1\" stopColor=\"#8035d5\" />\n          </linearGradient>\n        </defs>\n        <circle cx=\"48\" cy=\"48\" r=\"46\" />\n        {history ? (\n          <>\n            <path d=\"M43.5 31a4.5 4.5 0 0 1 9 0L51 53q-3 3-6 0Z\" />\n            <circle cx=\"48\" cy=\"66\" r=\"4\" />\n          </>\n        ) : (\n          <path d=\"M27 69V49h14V24h14v12h14v33H27m14 0V49m14-13v33\" />\n        )}\n      </svg>\n      <h2>{title || (history ? '暂无评论' : '数据洞察')}</h2>\n      <p>\n        {description ||\n          (history\n            ? '你在对方作品下发表的评论会显示在这里。'\n            : '有可用的数据后，统计结果会显示在这里。')}\n      </p>\n    </section>\n  )\n}",
+      "bindings": [
+        "component.EmptyState.title",
+        "component.EmptyState.description",
+        "component.EmptyState.stroke"
+      ],
+      "key": "instagram-h5/modules/EmptyState",
+      "thumb": "preview/EmptyState.webp"
+    },
+    {
+      "id": "Post",
+      "label": "图文内容块",
+      "usage": "纵向阅读单条详情，头部标识来源，图片区下方紧邻操作与描述。",
+      "api": "author, text, items, onComment, onOpen",
+      "kind": "modules",
+      "scenario": "纵向阅读单条详情，头部标识来源，图片区下方紧邻操作与描述。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Row",
+        "Carousel",
+        "Actions",
+        "Icon"
+      ],
+      "category": "内容浏览",
+      "controls": {
+        "author": [
+          "作者",
+          "Mira"
+        ],
+        "text": [
+          "正文",
+          "海岸线上的夏日"
+        ]
+      },
+      "exportName": "Post",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Post />",
+      "visible": {
+        "icons": [
+          "ellipsis",
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1,
+          0
+        ]
+      },
+      "code": "export function Post({\n  author = 'mira.rossi',\n  text = 'A little summer in Positano ☀',\n  items,\n  onComment,\n  onOpen,\n}) {\n  return (\n    <article>\n      <div className=\"pad\">\n        <Row name={author} note=\"Positano, Italy\" onClick={onOpen} action={<Icon name=\"ellipsis\" />} />\n      </div>\n      <Carousel items={items} />\n      <div className=\"inset\">\n        <Actions onComment={onComment} />\n        <b>{author}</b> {text}\n      </div>\n    </article>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/modules/Post",
+      "thumb": "preview/Post.webp"
+    },
+    {
+      "id": "Stories",
+      "label": "横向头像栏",
+      "usage": "并排展示可横滑的入口，适合联系人或创作者。",
+      "api": "items, onOpen",
+      "kind": "modules",
+      "scenario": "并排展示可横滑的入口，适合联系人或创作者。",
+      "refs": [
+        "feed",
+        "profile",
+        "dm"
+      ],
+      "deps": [
+        "Avatar"
+      ],
+      "category": "内容浏览",
+      "controls": {},
+      "exportName": "Stories",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Stories />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "code": "export function Stories({\n  items = people.map((name, i) => ({ name, index: [1, 3, 4, 2, 6, 5, 8, 7, 0][i] })),\n  onOpen,\n}) {\n  return (\n    <div className=\"row stories\">\n      {items.map((x, i) => (\n        <button key={i} onClick={() => onOpen?.(x, i)}>\n          <Avatar {...x} size={74} ring />\n          <span className=\"caption\">{x.name}</span>\n        </button>\n      ))}\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Avatar.radius"
+      ],
+      "key": "instagram-h5/modules/Stories",
+      "thumb": "preview/Stories.webp"
+    },
+    {
+      "id": "Carousel",
+      "label": "多图轮播",
+      "usage": "同一对象的多个视角，点击前进或通过圆点定位。",
+      "api": "items, ratio",
+      "kind": "modules",
+      "scenario": "同一对象的多个视角，点击前进或通过圆点定位。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Photo",
+        "Dots"
+      ],
+      "category": "内容浏览",
+      "controls": {
+        "ratio": [
+          "比例",
+          [
+            "4/5",
+            "1",
+            "3/4"
+          ]
+        ]
+      },
+      "exportName": "Carousel",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Carousel items={photos} />",
+      "visible": {
+        "icons": [],
+        "media": [
+          0
+        ]
+      },
+      "code": "export function Carousel({ items = [0, 3, 5], ratio = '4/5' }) {\n  let [v, set] = state(0)\n  return (\n    <div>\n      <button className=\"frame\" aria-label=\"下一张\" onClick={() => set((v + 1) % items.length)}>\n        <Photo ratio={ratio} {...(typeof items[v] === 'number' ? { index: items[v] } : items[v])} />\n      </button>\n      <Dots count={items.length} active={v} onSelect={set} />\n    </div>\n  )\n}",
+      "bindings": [
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary"
+      ],
+      "key": "instagram-h5/modules/Carousel",
+      "thumb": "preview/Carousel.webp"
+    },
+    {
+      "id": "Actions",
+      "label": "内容操作栏",
+      "usage": "公开反馈在主侧，私人收藏移至末端。",
+      "api": "onComment, onShare",
+      "kind": "modules",
+      "scenario": "公开反馈在主侧，私人收藏移至末端。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Reaction",
+        "IconButton",
+        "Bookmark"
+      ],
+      "category": "反馈与操作",
+      "controls": {},
+      "exportName": "Actions",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Actions />",
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": []
+      },
+      "code": "export function Actions({ onComment, onShare }) {\n  const [shared, set] = state(false)\n  return (\n    <div className=\"row\">\n      <Reaction />\n      <IconButton name=\"message-circle\" label=\"评论\" onClick={onComment} />\n      <IconButton name=\"send\" label=\"分享\" onClick={onShare || (() => set(!shared))} />\n      {shared && <small>已选中</small>}\n      <span className=\"end\">\n        <Bookmark />\n      </span>\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "key": "instagram-h5/modules/Actions",
+      "thumb": "preview/Actions.webp"
+    },
+    {
+      "id": "Grid",
+      "label": "三列媒体网格",
+      "usage": "浏览相互独立的视觉对象，点击进入单项。",
+      "api": "items, onOpen",
+      "kind": "modules",
+      "scenario": "浏览相互独立的视觉对象，点击进入单项。",
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "deps": [
+        "Photo"
+      ],
+      "category": "内容浏览",
+      "controls": {},
+      "exportName": "Grid",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Grid items={photos} onOpen={open} />",
+      "visible": {
+        "icons": [],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "code": "export function Grid({ items = Array.from({ length: 18 }, (_, i) => ({ index: i % 9 })), onOpen }) {\n  return (\n    <div className=\"grid\">\n      {items.map((x, i) => (\n        <button key={i} aria-label={x.alt || '查看作品 ' + (i + 1)} onClick={() => onOpen?.(x, i)}>\n          <Photo ratio=\"3/4\" {...x} />\n        </button>\n      ))}\n    </div>\n  )\n}",
+      "bindings": [],
+      "key": "instagram-h5/modules/Grid",
+      "thumb": "preview/Grid.webp"
+    },
+    {
+      "id": "ProfileHeader",
+      "label": "身份与统计",
+      "usage": "先识别主体和影响力，再决定是否建立联系。",
+      "api": "name, bio, stats, onMessage",
+      "kind": "modules",
+      "scenario": "先识别主体和影响力，再决定是否建立联系。",
+      "refs": [
+        "profile"
+      ],
+      "deps": [
+        "Avatar",
+        "Stat",
+        "Button"
+      ],
+      "category": "身份与联系",
+      "controls": {
+        "name": [
+          "名称",
+          "Mira Rossi"
+        ],
+        "bio": [
+          "介绍",
+          "Visual diary · Italy"
+        ]
+      },
+      "exportName": "ProfileHeader",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<ProfileHeader />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "code": "export function ProfileHeader({\n  name = 'Mira Rossi',\n  bio = 'Visual diary · Italy',\n  stats = [\n    [126, '作品'],\n    ['18.4K', '粉丝'],\n    [312, '关注'],\n  ],\n  onMessage,\n}) {\n  let [v, set] = state(false)\n  return (\n    <div className=\"pad stack\">\n      <div className=\"row stats\">\n        <Avatar size={84} ring />\n        {stats.map(([value, label]) => (\n          <Stat key={label} {...{ value, label }} />\n        ))}\n      </div>\n      <div>\n        <b>{name}</b>\n        <div>{bio}</div>\n      </div>\n      <div className=\"row\">\n        <Button variant={v ? 'secondary' : 'accent'} onClick={() => set(!v)}>\n          {v ? '已关注' : '关注'}\n        </Button>\n        <Button variant=\"secondary\" onClick={onMessage}>\n          发消息\n        </Button>\n      </div>\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Avatar.radius",
+        "semantic.font.subtitle",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/modules/ProfileHeader",
+      "thumb": "preview/ProfileHeader.webp"
+    },
+    {
+      "id": "Composer",
+      "label": "行内发送区",
+      "usage": "在当前上下文补充短文本，内容非空才显示发送。",
+      "api": "placeholder, onSend",
+      "kind": "modules",
+      "scenario": "在当前上下文补充短文本，内容非空才显示发送。",
+      "refs": [
+        "comment",
+        "live"
+      ],
+      "deps": [
+        "Avatar",
+        "Icon"
+      ],
+      "category": "反馈与操作",
+      "controls": {
+        "placeholder": [
+          "提示",
+          "添加评论…"
+        ]
+      },
+      "exportName": "Composer",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Composer />",
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "code": "export function Composer({ placeholder = '添加评论…', onSend }) {\n  const [v, set] = state('')\n  return (\n    <form\n      className=\"row\"\n      onSubmit={(e) => {\n        e.preventDefault()\n        if (v.trim()) {\n          onSend?.(v)\n          set('')\n        }\n      }}\n    >\n      <Avatar size={34} />\n      <input\n        aria-label={placeholder}\n        placeholder={placeholder}\n        value={v}\n        onChange={(e) => set(e.target.value)}\n      />\n      {v.trim() && (\n        <button aria-label=\"发送\">\n          <Icon name=\"arrow-up\" />\n        </button>\n      )}\n    </form>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.Avatar.radius"
+      ],
+      "key": "instagram-h5/modules/Composer",
+      "thumb": "preview/Composer.webp"
+    },
+    {
+      "id": "Comments",
+      "label": "讨论面板",
+      "usage": "保留原内容，读取回复、输入、发送后原位更新。",
+      "api": "title, initial, onClose",
+      "kind": "modules",
+      "scenario": "保留原内容，读取回复、输入、发送后原位更新。",
+      "refs": [
+        "comment"
+      ],
+      "deps": [
+        "Sheet",
+        "Row",
+        "Reaction",
+        "Composer"
+      ],
+      "category": "反馈与操作",
+      "controls": {},
+      "exportName": "Comments",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Comments />",
+      "visible": {
+        "icons": [
+          "heart"
+        ],
+        "media": [
+          0,
+          1
+        ]
+      },
+      "code": "export function Comments({ onClose, title = '评论', initial = ['See you in Italy!', '好美的海岸线'] }) {\n  const [list, set] = state(initial)\n  return (\n    <Sheet title={title} onClose={onClose}>\n      {list.map((note, i) => (\n        <Row\n          key={i}\n          name={people[i % 9]}\n          index={i % 9}\n          note={note}\n          action={<Reaction initial={i + 1} />}\n        />\n      ))}\n      <Composer onSend={(v) => set([...list, v])} />\n    </Sheet>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/modules/Comments",
+      "thumb": "preview/Comments.webp"
+    },
+    {
+      "id": "MessageList",
+      "label": "会话列表",
+      "usage": "按对象组织多条摘要，点击整行进入详情。",
+      "api": "items, onOpen",
+      "kind": "modules",
+      "scenario": "按对象组织多条摘要，点击整行进入详情。",
+      "refs": [
+        "dm"
+      ],
+      "deps": [
+        "Row",
+        "Icon"
+      ],
+      "category": "身份与联系",
+      "controls": {},
+      "exportName": "MessageList",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<MessageList />",
+      "visible": {
+        "icons": [
+          "video"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "code": "export function MessageList({\n  items = people.map((name, index) => ({\n    name,\n    index,\n    note: '发来一条消息 · ' + (index + 1) + ' 小时前',\n  })),\n  onOpen,\n}) {\n  return (\n    <div className=\"stack\">\n      {items.map((x, i) => (\n        <Row key={i} {...x} onClick={() => onOpen?.(x, i)} action={<Icon name=\"video\" />} />\n      ))}\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.Avatar.radius",
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "key": "instagram-h5/modules/MessageList",
+      "thumb": "preview/MessageList.webp"
+    },
+    {
+      "id": "Rail",
+      "label": "悬浮操作列",
+      "usage": "沉浸阅读时把常用操作收在画面一侧。",
+      "api": "onComment",
+      "kind": "modules",
+      "scenario": "沉浸阅读时把常用操作收在画面一侧。",
+      "refs": [
+        "reels"
+      ],
+      "deps": [
+        "Reaction",
+        "IconButton",
+        "Bookmark"
+      ],
+      "category": "反馈与操作",
+      "controls": {},
+      "exportName": "Rail",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Rail />",
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "bookmark"
+        ],
+        "media": []
+      },
+      "code": "export function Rail({ onComment }) {\n  return (\n    <div className=\"stack rail\">\n      <Reaction />\n      <IconButton name=\"message-circle\" label=\"评论\" onClick={onComment} />\n      <Bookmark />\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "key": "instagram-h5/modules/Rail",
+      "thumb": "preview/Rail.webp"
+    },
+    {
+      "id": "Form",
+      "label": "单任务表单",
+      "usage": "一次聚焦一个字段，填写后通过主操作推进。",
+      "api": "title, label, action, onSubmit",
+      "kind": "modules",
+      "scenario": "一次聚焦一个字段，填写后通过主操作推进。",
+      "refs": [
+        "join",
+        "login"
+      ],
+      "deps": [
+        "Input",
+        "Button"
+      ],
+      "category": "任务流程",
+      "controls": {
+        "title": [
+          "标题",
+          "加入活动"
+        ],
+        "label": [
+          "字段",
+          "姓名"
+        ],
+        "action": [
+          "按钮",
+          "确定"
+        ]
+      },
+      "exportName": "Form",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Form />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Form({ title = '输入电子邮箱', label = '电子邮箱', action = '下一步', onSubmit }) {\n  const [v, set] = state(''),\n    [ok, done] = state(false)\n  return (\n    <div className=\"stack pad\">\n      <h1>{title}</h1>\n      <Input\n        label={label}\n        onChange={(s) => {\n          set(s)\n          done(false)\n        }}\n      />\n      <Button\n        disabled={!v.trim()}\n        onClick={() => {\n          done(true)\n          onSubmit?.(v)\n        }}\n      >\n        {ok ? '已提交' : action}\n      </Button>\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary"
+      ],
+      "key": "instagram-h5/modules/Form",
+      "thumb": "preview/Form.webp"
+    },
+    {
+      "id": "MusicMessage",
+      "label": "私信音乐分享",
+      "usage": "在对话中试听和转发音频，示例不发送真实消息。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "在对话中试听和转发音频，示例不发送真实消息。",
+      "refs": [
+        "vinyl",
+        "dm"
+      ],
+      "deps": [
+        "MusicCard",
+        "Avatar"
+      ],
+      "category": "私信",
+      "controls": {},
+      "exportName": "MusicMessage",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<MusicMessage />",
+      "visible": {
+        "icons": [
+          "send"
+        ],
+        "media": [
+          1,
+          0
+        ]
+      },
+      "code": "export function MusicMessage() {\n  return (\n    <section className=\"pad stack\">\n      <div className=\"row\">\n        <Avatar size={36} />\n        <b>Mira</b>\n      </div>\n      <p className=\"message-line\">想和你分享一小段旋律。</p>\n      <MusicCard />\n      <p className=\"message-line\">听起来像夏天的海边。</p>\n    </section>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.MusicCard.radius",
+        "component.MusicCard.caption",
+        "component.MusicCard.action"
+      ],
+      "key": "instagram-h5/templates/MusicMessage",
+      "thumb": "preview/MusicMessage.webp"
+    },
+    {
+      "id": "CommentHistory",
+      "label": "评论记录",
+      "usage": "通过标签切换评论方向，在空内容区说明记录来源。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "通过标签切换评论方向，在空内容区说明记录来源。",
+      "refs": [
+        "empty-history"
+      ],
+      "deps": [
+        "EmptyState",
+        "Tabs"
+      ],
+      "category": "个人主页",
+      "controls": {},
+      "exportName": "CommentHistory",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<CommentHistory />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function CommentHistory() {\n  const [active, select] = state(0)\n  return (\n    <div>\n      <h1 className=\"pad\">评论记录</h1>\n      <Tabs items={['我的评论', '对方的评论']} active={active} onSelect={select} />\n      <EmptyState\n        variant=\"comments\"\n        description={active ? '对方在你作品下的评论会显示在这里。' : undefined}\n      />\n    </div>\n  )\n}",
+      "bindings": [
+        "semantic.size.control",
+        "component.EmptyState.title",
+        "component.EmptyState.description",
+        "component.EmptyState.stroke"
+      ],
+      "key": "instagram-h5/templates/CommentHistory",
+      "thumb": "preview/CommentHistory.webp"
+    },
+    {
+      "id": "Feed",
+      "label": "动态首页",
+      "usage": "连续浏览内容，试试切图、喜欢与评论。",
+      "api": "title, open",
+      "kind": "templates",
+      "scenario": "连续浏览内容，试试切图、喜欢与评论。",
+      "refs": [
+        "feed"
+      ],
+      "deps": [
+        "Stories",
+        "Post",
+        "Comments",
+        "Story",
+        "NavBar"
+      ],
+      "category": "首页",
+      "controls": {},
+      "exportName": "Feed",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Feed />",
+      "visible": {
+        "icons": [
+          "plus",
+          "heart",
+          "ellipsis",
+          "message-circle",
+          "send",
+          "bookmark",
+          "house",
+          "clapperboard",
+          "search",
+          "circle-user-round"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "code": "export function Feed({ open, comment = false, title = 'Instagram' }) {\n  let [show, set] = state(comment),\n    [story, view] = state(null)\n  return (\n    <>\n      <div className=\"pad row\">\n        <Icon name=\"plus\" />\n        <strong className=\"word\">{title}</strong>\n        <Icon name=\"heart\" />\n      </div>\n      <Stories onOpen={view} />\n      <Post onOpen={() => open?.(4)} onComment={() => set(true)} />\n      <Post author=\"leo.sun\" items={[3, 6]} text=\"Sailing south\" onComment={() => set(true)} />\n      {show && (\n        <Cover onClose={() => set(false)}>\n          <Comments onClose={() => set(false)} />\n        </Cover>\n      )}\n      {story && <Story index={story.index} name={story.name} onClose={() => view(null)} />}\n    </>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/templates/Feed",
+      "thumb": "preview/Feed.webp"
+    },
+    {
+      "id": "Profile",
+      "label": "个人主页",
+      "usage": "查看主体、切换内容分类，再打开单个作品。",
+      "api": "title, open",
+      "kind": "templates",
+      "scenario": "查看主体、切换内容分类，再打开单个作品。",
+      "refs": [
+        "profile"
+      ],
+      "deps": [
+        "ProfileHeader",
+        "Stories",
+        "Tabs",
+        "Grid",
+        "Story",
+        "NavBar"
+      ],
+      "category": "个人主页",
+      "controls": {},
+      "exportName": "Profile",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Profile />",
+      "visible": {
+        "icons": [
+          "plus",
+          "menu",
+          "house",
+          "clapperboard",
+          "send",
+          "search",
+          "circle-user-round"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "code": "export function Profile({ open, title = 'mira.rossi' }) {\n  const [v, set] = state(0)\n  return (\n    <>\n      <div className=\"row pad\">\n        <b className=\"grow\">{title}</b>\n        <Icon name=\"plus\" />\n        <Icon name=\"menu\" />\n      </div>\n      <ProfileHeader onMessage={() => open?.(2)} />\n      <Stories />\n      <Tabs items={['作品', '短视频', '提及']} onSelect={set} />\n      <Gallery start={v * 3} />\n    </>\n  )\n}",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "component.Reaction.active",
+        "semantic.size.control",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/templates/Profile",
+      "thumb": "preview/Profile.webp"
+    },
+    {
+      "id": "Explore",
+      "label": "搜索与发现",
+      "usage": "探索内容池，输入旅行或美食可缩小集合。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "探索内容池，输入旅行或美食可缩小集合。",
+      "refs": [
+        "search"
+      ],
+      "deps": [
+        "Search",
+        "Topics",
+        "Grid",
+        "Story",
+        "NavBar"
+      ],
+      "category": "搜索",
+      "controls": {},
+      "exportName": "Explore",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Explore />",
+      "visible": {
+        "icons": [
+          "search",
+          "house",
+          "clapperboard",
+          "send",
+          "circle-user-round"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "code": "export function Explore() {\n  const [q, find] = state(''),\n    [v, set] = state(0),\n    names = [\n      '海岸 旅行',\n      '摄影 人像',\n      '美食 咖啡',\n      '航海 自然',\n      '宠物',\n      '建筑',\n      '自然 灯塔',\n      '汽车',\n      '美食 水果',\n    ]\n  let items = names.map((alt, index) => ({ alt, index })).filter((x) => x.alt.includes(q.trim()))\n  return (\n    <>\n      <div className=\"pad stack\">\n        <Search placeholder=\"搜索美食、旅行、建筑\" onChange={find} />\n        <Topics onSelect={set} />\n      </div>\n      {q ? (\n        items.length ? (\n          <Gallery items={items} />\n        ) : (\n          <div className=\"pad\">没有匹配结果</div>\n        )\n      ) : (\n        <Gallery start={[0, 3, 2, 5, 6][v]} />\n      )}\n    </>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.color.surface.subtle"
+      ],
+      "key": "instagram-h5/templates/Explore",
+      "thumb": "preview/Explore.webp"
+    },
+    {
+      "id": "Reels",
+      "label": "沉浸浏览",
+      "usage": "单项占满视野，点击图片切换，右侧操作。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "单项占满视野，点击图片切换，右侧操作。",
+      "refs": [
+        "reels"
+      ],
+      "deps": [
+        "Photo",
+        "Tabs",
+        "Rail",
+        "Row",
+        "Comments",
+        "NavBar"
+      ],
+      "category": "短视频",
+      "controls": {},
+      "exportName": "Reels",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Reels />",
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "bookmark",
+          "house",
+          "clapperboard",
+          "send",
+          "search",
+          "circle-user-round"
+        ],
+        "media": [
+          3,
+          1
+        ]
+      },
+      "code": "export function Reels() {\n  const [show, set] = state(false),\n    [i, next] = state(0)\n  return (\n    <div className=\"story\">\n      <button className=\"frame\" aria-label=\"下一条\" onClick={() => next((i + 1) % 9)}>\n        <Photo index={[3, 1, 6, 7, 5, 0, 2, 4, 8][i]} ratio=\"9/19\" />\n      </button>\n      <div className=\"float pad\">\n        <Tabs items={['Reels', '好友']} onSelect={(v) => next(v)} />\n      </div>\n      <div className=\"bottom pad\">\n        <Rail onComment={() => set(true)} />\n        <Row name=\"mira.rossi\" note=\"♫  Original audio\" />\n      </div>\n      {show && (\n        <Cover onClose={() => set(false)}>\n          <Comments onClose={() => set(false)} />\n        </Cover>\n      )}\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.size.control",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/templates/Reels",
+      "thumb": "preview/Reels.webp"
+    },
+    {
+      "id": "Inbox",
+      "label": "消息收件箱",
+      "usage": "检索联系人并进入会话。",
+      "api": "title",
+      "kind": "templates",
+      "scenario": "检索联系人并进入会话。",
+      "refs": [
+        "dm"
+      ],
+      "deps": [
+        "Stories",
+        "Search",
+        "MessageList",
+        "Comments",
+        "NavBar"
+      ],
+      "category": "私信",
+      "controls": {},
+      "exportName": "Inbox",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Inbox />",
+      "visible": {
+        "icons": [
+          "square-pen",
+          "search",
+          "video",
+          "house",
+          "clapperboard",
+          "send",
+          "circle-user-round"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "code": "export function Inbox({ title = 'mira.rossi' }) {\n  let [q, find] = state(''),\n    [v, set] = state(null)\n  return (\n    <>\n      <div className=\"pad stack\">\n        <div className=\"row\">\n          <h1 className=\"grow\">{title}</h1>\n          <Icon name=\"square-pen\" />\n        </div>\n        <Search onChange={find} />\n      </div>\n      <Stories onOpen={set} />\n      <div className=\"pad stack\">\n        <b>消息</b>\n        <MessageList\n          items={people\n            .map((name, index) => ({\n              name,\n              index,\n              note: '分享了照片 · ' + (index + 1) + ' 小时前',\n            }))\n            .filter((x) => x.name.toLowerCase().includes(q.toLowerCase()))}\n          onOpen={set}\n        />\n      </div>\n      {v && (\n        <Cover onClose={() => set(null)}>\n          <Comments title={v.name} initial={[]} onClose={() => set(null)} />\n        </Cover>\n      )}\n    </>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/templates/Inbox",
+      "thumb": "preview/Inbox.webp"
+    },
+    {
+      "id": "Discussion",
+      "label": "内容评论",
+      "usage": "在详情之上查看讨论，输入文字发送。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "在详情之上查看讨论，输入文字发送。",
+      "refs": [
+        "comment",
+        "feed"
+      ],
+      "deps": [
+        "Feed"
+      ],
+      "category": "首页",
+      "controls": {},
+      "exportName": "Discussion",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Discussion />",
+      "visible": {
+        "icons": [
+          "plus",
+          "heart",
+          "ellipsis",
+          "message-circle",
+          "send",
+          "bookmark",
+          "x"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "code": "export function Discussion(props) {\n  return <Feed {...props} comment />\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill",
+        "semantic.radius.full"
+      ],
+      "key": "instagram-h5/templates/Discussion",
+      "thumb": "preview/Discussion.webp"
+    },
+    {
+      "id": "Story",
+      "label": "全屏故事",
+      "usage": "连续切换单项，图像上叠加身份与操作。",
+      "api": "index, name, onClose",
+      "kind": "templates",
+      "scenario": "连续切换单项，图像上叠加身份与操作。",
+      "refs": [
+        "story"
+      ],
+      "deps": [
+        "Photo",
+        "Actions"
+      ],
+      "category": "首页",
+      "controls": {},
+      "exportName": "Story",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Story />",
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1
+        ]
+      },
+      "code": "export function Story({ index = 1, name = 'Mira', onClose }) {\n  let [i, set] = state(index)\n  return (\n    <div className=\"story\">\n      <button className=\"frame\" aria-label=\"下一条\" onClick={() => set((i + 1) % 9)}>\n        <Photo index={i} ratio=\"9/19\" />\n      </button>\n      <div className=\"float row pad\">\n        <b className=\"grow\">{name}</b>\n        {onClose && <IconButton label=\"关闭\" name=\"x\" onClick={onClose} />}\n      </div>\n      <div className=\"bottom pad\">\n        <Actions />\n      </div>\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "key": "instagram-h5/templates/Story",
+      "thumb": "preview/Story.webp"
+    },
+    {
+      "id": "Editor",
+      "label": "媒体编辑",
+      "usage": "画布下方选择工具，照片变化仅示意选择反馈。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "画布下方选择工具，照片变化仅示意选择反馈。",
+      "refs": [
+        "creator"
+      ],
+      "deps": [
+        "Photo",
+        "Toolbar"
+      ],
+      "category": "创作与分析",
+      "controls": {},
+      "exportName": "Editor",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Editor />",
+      "visible": {
+        "icons": [
+          "music",
+          "type",
+          "layers",
+          "sliders-horizontal"
+        ],
+        "media": [
+          0
+        ]
+      },
+      "code": "export function Editor() {\n  let [v, set] = state(0)\n  return (\n    <div className=\"story\">\n      <Photo index={v} ratio=\"9/19\" />\n      <div className=\"bottom pad\">\n        <Toolbar onSelect={set} />\n      </div>\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.BottomBar.fill",
+        "semantic.color.text.inverse"
+      ],
+      "key": "instagram-h5/templates/Editor",
+      "thumb": "preview/Editor.webp"
+    },
+    {
+      "id": "Signup",
+      "label": "分步输入",
+      "usage": "先收集一项信息，再输入六位数字，演示无真实提交。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "先收集一项信息，再输入六位数字，演示无真实提交。",
+      "refs": [
+        "join"
+      ],
+      "deps": [
+        "Form",
+        "Code",
+        "Button"
+      ],
+      "category": "新手引导",
+      "controls": {},
+      "exportName": "Signup",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Signup />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Signup() {\n  const [v, set] = state(false),\n    [s, code] = state(''),\n    [done, finish] = state(false)\n  return v ? (\n    <div className=\"pad stack\">\n      <h1>输入验证码</h1>\n      <Code onChange={code} />\n      <Button disabled={s.length !== 6} onClick={() => finish(true)}>\n        {done ? '已完成' : '下一步'}\n      </Button>\n    </div>\n  ) : (\n    <Form onSubmit={() => set(true)} />\n  )\n}",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary",
+        "semantic.size.field",
+        "semantic.radius.medium"
+      ],
+      "key": "instagram-h5/templates/Signup",
+      "thumb": "preview/Signup.webp"
+    },
+    {
+      "id": "Insights",
+      "label": "数据概览",
+      "usage": "先看汇总数据，再切换维度查看占比。",
+      "api": "",
+      "kind": "templates",
+      "scenario": "先看汇总数据，再切换维度查看占比。",
+      "refs": [
+        "stats"
+      ],
+      "deps": [
+        "Stat",
+        "Tabs",
+        "Chart"
+      ],
+      "category": "创作与分析",
+      "controls": {},
+      "exportName": "Insights",
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<Insights />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function Insights() {\n  let [v, set] = state(0)\n  return (\n    <div className=\"stack pad\">\n      <h1>帖子洞察</h1>\n      <div className=\"row stats\">\n        <Stat value=\"3,465\" label=\"浏览\" />\n        <Stat value=\"451\" label=\"互动\" />\n        <Stat value=\"62\" label=\"分享\" />\n      </div>\n      <Tabs items={['浏览', '互动']} onSelect={set} />\n      <Chart label=\"关注者\" value={v ? 42 : 63} />\n      <Chart label=\"非关注者\" value={v ? 58 : 37} />\n    </div>\n  )\n}",
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "semantic.space.tight",
+        "semantic.radius.full",
+        "semantic.size.control"
+      ],
+      "key": "instagram-h5/templates/Insights",
+      "thumb": "preview/Insights.webp"
+    },
+    {
+      "id": "StreamLayout",
+      "exportName": "StreamLayout",
+      "label": "图文信息流",
+      "category": "连续阅读",
+      "usage": "在内容流中浏览来源、切换多图并打开评论。",
+      "scenario": "在内容流中浏览来源、切换多图并打开评论。",
+      "api": "title, author, caption, items",
+      "deps": [
+        "Stories",
+        "Post",
+        "Comments",
+        "Story"
+      ],
+      "refs": [
+        "feed",
+        "comment"
+      ],
+      "kind": "patterns",
+      "controls": {
+        "title": [
+          "标题",
+          "旅行日记"
+        ],
+        "author": [
+          "作者",
+          "Mira"
+        ],
+        "caption": [
+          "正文",
+          "海岸线上的夏日"
+        ]
+      },
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<StreamLayout />",
+      "visible": {
+        "icons": [
+          "ellipsis",
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "code": "export function StreamLayout({\n  title = '旅行日记',\n  author = 'Mira',\n  caption = '海岸线上的夏日',\n  items = [0, 3, 6],\n}) {\n  const [show, set] = state(false),\n    [story, open] = state(null)\n  return (\n    <>\n      <h1 className=\"pad\">{title}</h1>\n      <Stories onOpen={open} />\n      <Post author={author} text={caption} items={items} onComment={() => set(true)} />\n      {show && (\n        <Cover onClose={() => set(false)}>\n          <Comments onClose={() => set(false)} />\n        </Cover>\n      )}\n      {story && <Story index={story.index} name={story.name} onClose={() => open(null)} />}\n    </>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/patterns/StreamLayout",
+      "thumb": "preview/StreamLayout.webp"
+    },
+    {
+      "id": "GalleryLayout",
+      "exportName": "GalleryLayout",
+      "label": "可筛选图库",
+      "category": "探索与查找",
+      "usage": "通过搜索和单选标签缩小集合，点击封面查看单项。",
+      "scenario": "通过搜索和单选标签缩小集合，点击封面查看单项。",
+      "api": "title, placeholder, items",
+      "deps": [
+        "Search",
+        "Topics",
+        "Grid",
+        "Sheet",
+        "Photo"
+      ],
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "kind": "patterns",
+      "controls": {
+        "title": [
+          "标题",
+          "发现灵感"
+        ],
+        "placeholder": [
+          "提示",
+          "搜索图片"
+        ]
+      },
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<GalleryLayout />",
+      "visible": {
+        "icons": [
+          "search"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "code": "export function GalleryLayout({\n  title = '发现灵感',\n  placeholder = '搜索图片',\n  items = ['海岸', '人像', '咖啡', '帆船', '宠物', '建筑', '灯塔', '汽车', '水果'].map((alt, index) => ({\n    alt,\n    index,\n  })),\n}) {\n  const [q, filter] = state(''),\n    [v, set] = state(0),\n    [selected, open] = state(null)\n  const rows = items.filter((x, i) => (!v || i % 2 === v - 1) && x.alt.includes(q.trim()))\n  return (\n    <>\n      <div className=\"pad stack\">\n        <h1>{title}</h1>\n        <Search placeholder={placeholder} onChange={filter} />\n        <Topics items={['全部', '精选', '更多']} onSelect={set} />\n      </div>\n      {rows.length ? <Grid items={rows} onOpen={open} /> : <p className=\"pad\">没有匹配的图片</p>}\n      {selected && (\n        <Cover onClose={() => open(null)}>\n          <Sheet title={selected.alt} onClose={() => open(null)}>\n            <Photo {...selected} />\n          </Sheet>\n        </Cover>\n      )}\n    </>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.color.surface.subtle",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/patterns/GalleryLayout",
+      "thumb": "preview/GalleryLayout.webp"
+    },
+    {
+      "id": "DirectoryLayout",
+      "exportName": "DirectoryLayout",
+      "label": "可收藏列表",
+      "category": "探索与查找",
+      "usage": "按名称查找对象，独立收藏，选择一行展开详情。",
+      "scenario": "按名称查找对象，独立收藏，选择一行展开详情。",
+      "api": "title, placeholder, items",
+      "deps": [
+        "Search",
+        "Row",
+        "Bookmark",
+        "Sheet",
+        "Photo"
+      ],
+      "refs": [
+        "dm",
+        "feed"
+      ],
+      "kind": "patterns",
+      "controls": {
+        "title": [
+          "标题",
+          "创作者"
+        ],
+        "placeholder": [
+          "提示",
+          "搜索名称"
+        ]
+      },
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<DirectoryLayout />",
+      "visible": {
+        "icons": [
+          "search",
+          "bookmark"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "code": "export function DirectoryLayout({\n  title = '创作者',\n  placeholder = '搜索名称',\n  items = people.map((name, index) => ({ name, index, note: '创作者' })),\n}) {\n  const [q, filter] = state(''),\n    [picked, open] = state(null)\n  return (\n    <div className=\"stack pad\">\n      <h1>{title}</h1>\n      <Search placeholder={placeholder} onChange={filter} />\n      {items\n        .filter((x) => x.name.toLowerCase().includes(q.trim().toLowerCase()))\n        .map((x) => (\n          <Row key={x.name} {...x} action={<Bookmark />} onClick={() => open(x)} />\n        ))}\n      {picked && (\n        <Sheet title={picked.name} onClose={() => open(null)}>\n          <Photo index={picked.index} src={picked.src} alt={picked.name} />\n        </Sheet>\n      )}\n    </div>\n  )\n}",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "key": "instagram-h5/patterns/DirectoryLayout",
+      "thumb": "preview/DirectoryLayout.webp"
+    },
+    {
+      "id": "SummaryLayout",
+      "exportName": "SummaryLayout",
+      "label": "数据总览",
+      "category": "数据分析",
+      "usage": "先读关键数据，再从占比切到明细。",
+      "scenario": "先读关键数据，再从占比切到明细。",
+      "api": "title, label, value, metrics",
+      "deps": [
+        "Stat",
+        "Tabs",
+        "Chart"
+      ],
+      "refs": [
+        "stats"
+      ],
+      "kind": "patterns",
+      "controls": {
+        "title": [
+          "标题",
+          "内容表现"
+        ],
+        "label": [
+          "标签",
+          "新访客"
+        ],
+        "value": [
+          "占比",
+          68,
+          0,
+          100
+        ]
+      },
+      "tokens": [],
+      "tokenRefs": [],
+      "example": "<SummaryLayout />",
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "code": "export function SummaryLayout({\n  title = '内容表现',\n  label = '新访客',\n  value = 68,\n  metrics = [\n    ['8,192', '浏览'],\n    ['623', '喜欢'],\n    ['42', '收藏'],\n  ],\n}) {\n  const [mode, select] = state(0)\n  return (\n    <div className=\"stack pad\">\n      <h1>{title}</h1>\n      <div className=\"stats row\">\n        {metrics.map(([value, label]) => (\n          <Stat key={label} {...{ value, label }} />\n        ))}\n      </div>\n      <Tabs items={['占比', '明细']} onSelect={select} />\n      {mode ? <Stat label={label} value={value + '%'} /> : <Chart label={label} value={value} />}\n    </div>\n  )\n}",
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "semantic.space.tight",
+        "semantic.radius.full",
+        "semantic.size.control"
+      ],
+      "key": "instagram-h5/patterns/SummaryLayout",
+      "thumb": "preview/SummaryLayout.webp"
+    }
+  ],
+  "paths": {
+    "devices": "devices.json",
+    "evidence": "evidence.json",
+    "usage": "GUIDE.md",
+    "design": "design.md",
+    "tokens": "tokens.json",
+    "motion": "motion.json",
+    "interaction": "motion.json",
+    "knowledge": "knowledge.json",
+    "icons": "icons.json",
+    "Button": "docs/Button.json",
+    "Icon": "docs/Icon.json",
+    "IconButton": "docs/IconButton.json",
+    "Photo": "docs/Photo.json",
+    "Image": "docs/Photo.json",
+    "Avatar": "docs/Avatar.json",
+    "Badge": "docs/Badge.json",
+    "Stat": "docs/Stat.json",
+    "Statistic": "docs/Stat.json",
+    "Chart": "docs/Chart.json",
+    "ProportionBar": "docs/Chart.json",
+    "Reaction": "docs/Reaction.json",
+    "Bookmark": "docs/Bookmark.json",
+    "Search": "docs/Search.json",
+    "SearchBar": "docs/Search.json",
+    "Input": "docs/Input.json",
+    "Code": "docs/Code.json",
+    "CodeInput": "docs/Code.json",
+    "Tabs": "docs/Tabs.json",
+    "Topics": "docs/Topics.json",
+    "Filter": "docs/Topics.json",
+    "Dots": "docs/Dots.json",
+    "Indicator": "docs/Dots.json",
+    "Row": "docs/Row.json",
+    "ListItem": "docs/Row.json",
+    "Sheet": "docs/Sheet.json",
+    "BottomSheet": "docs/Sheet.json",
+    "NavBar": "docs/NavBar.json",
+    "BottomTab": "docs/NavBar.json",
+    "Toolbar": "docs/Toolbar.json",
+    "BottomBar": "docs/Toolbar.json",
+    "MusicCard": "docs/MusicCard.json",
+    "EmptyState": "docs/EmptyState.json",
+    "Post": "docs/Post.json",
+    "Stories": "docs/Stories.json",
+    "Carousel": "docs/Carousel.json",
+    "Actions": "docs/Actions.json",
+    "Grid": "docs/Grid.json",
+    "ProfileHeader": "docs/ProfileHeader.json",
+    "Composer": "docs/Composer.json",
+    "Comments": "docs/Comments.json",
+    "MessageList": "docs/MessageList.json",
+    "Rail": "docs/Rail.json",
+    "Form": "docs/Form.json",
+    "MusicMessage": "docs/MusicMessage.json",
+    "CommentHistory": "docs/CommentHistory.json",
+    "Feed": "docs/Feed.json",
+    "Profile": "docs/Profile.json",
+    "Explore": "docs/Explore.json",
+    "Reels": "docs/Reels.json",
+    "Inbox": "docs/Inbox.json",
+    "Discussion": "docs/Discussion.json",
+    "Story": "docs/Story.json",
+    "Editor": "docs/Editor.json",
+    "Signup": "docs/Signup.json",
+    "Insights": "docs/Insights.json",
+    "StreamLayout": "docs/StreamLayout.json",
+    "GalleryLayout": "docs/GalleryLayout.json",
+    "DirectoryLayout": "docs/DirectoryLayout.json",
+    "SummaryLayout": "docs/SummaryLayout.json",
+    "types": "types.json",
+    "product": "product.json",
+    "knowledgeIndex": "rules/index.json",
+    "quality": "rules/quality.json",
+    "rule.vinyl-preview": "rules/vinyl-preview.json",
+    "rule.empty-region": "rules/empty-region.json",
+    "rule.media-first": "rules/media-first.json",
+    "rule.action-level": "rules/action-level.json",
+    "rule.find-content": "rules/find-content.json",
+    "rule.task-depth": "rules/task-depth.json",
+    "rule.metric-context": "rules/metric-context.json",
+    "rule.immersive-tools": "rules/immersive-tools.json",
+    "rule.text-tone": "rules/text-tone.json",
+    "rule.motion-feedback": "rules/motion-feedback.json",
+    "rule.access-name": "rules/access-name.json",
+    "rule.icon-target": "rules/icon-target.json",
+    "rule.identity-state": "rules/identity-state.json",
+    "rule.icon-intent": "rules/icon-intent.json",
+    "rule.toggle-count": "rules/toggle-count.json",
+    "rule.switch-scope": "rules/switch-scope.json",
+    "rule.media-collection": "rules/media-collection.json",
+    "rule.template-choice": "rules/template-choice.json",
+    "rule.reply-flow": "rules/reply-flow.json",
+    "library": "library.json",
+    "media": "media.json",
+    "patterns": "patterns.json"
+  },
+  "values": {
+    "color.action.primary": "#0259dd",
+    "color.action.accent": "#495cf5",
+    "color.text.primary": "#0f1014",
+    "color.text.secondary": "#64666b",
+    "color.text.inverse": "#ffffff",
+    "color.surface.canvas": "#ffffff",
+    "color.surface.subtle": "#f1f2f6",
+    "color.surface.inverse": "#0f1014",
+    "color.surface.raised": "#1e1e20",
+    "color.state.selected": "#fe0129",
+    "color.state.active": "#04cb57",
+    "color.data.highlight": "#d32dc5",
+    "font.title": 23,
+    "font.subtitle": 15,
+    "font.body": 15,
+    "font.caption": 12,
+    "weight.regular": 400,
+    "weight.strong": 600,
+    "space.tight": 8,
+    "space.group": 12,
+    "space.page": 16,
+    "size.control": 44,
+    "size.field": 60,
+    "size.icon": 24,
+    "radius.medium": 12,
+    "radius.full": 999
+  },
+  "facts": {
+    "color.action.primary": {
+      "ids": [
+        "join",
+        "login"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.action.accent": {
+      "ids": [
+        "profile",
+        "dm",
+        "stats"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.text.primary": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "标题、正文、名称的深色笔画约 #080808 至 #1b1d1e，合并为一档"
+    },
+    "color.text.secondary": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "提示、说明和时间约 #505052 至 #6c6d6d，合并为一档"
+    },
+    "color.text.inverse": {
+      "ids": [
+        "join",
+        "creator"
+      ],
+      "note": "深底文字与主按钮文字，按白色实现"
+    },
+    "color.surface.canvas": {
+      "ids": [
+        "feed",
+        "stats"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.surface.subtle": {
+      "ids": [
+        "profile",
+        "dm",
+        "join"
+      ],
+      "note": "搜索与次操作同色，近似值 #f1f3f4 并入此档"
+    },
+    "color.surface.inverse": {
+      "ids": [
+        "creator"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.surface.raised": {
+      "ids": [
+        "creator"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.state.selected": {
+      "ids": [
+        "feed"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.state.active": {
+      "ids": [
+        "live"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "color.data.highlight": {
+      "ids": [
+        "stats"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响"
+    },
+    "font.title": {
+      "ids": [
+        "join"
+      ],
+      "note": "按 393 宽折算，标题宽约 209，系统字体反推约 23"
+    },
+    "font.subtitle": {
+      "ids": [
+        "feed",
+        "join"
+      ],
+      "note": "名称约 14，加粗短标题与正文共用 15，以字重区分"
+    },
+    "font.body": {
+      "ids": [
+        "join"
+      ],
+      "note": "说明行约 339 宽，反推 15，输入约 14 并入正文"
+    },
+    "font.caption": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "说明约 12.5、来源标记约 12，取 12"
+    },
+    "weight.regular": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "正文常规笔画，H5 近似映射"
+    },
+    "weight.strong": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "标题与名称较重，H5 近似映射"
+    },
+    "space.tight": {
+      "ids": [
+        "feed",
+        "profile"
+      ],
+      "note": "相邻图文小于操作组间距，H5 取 8"
+    },
+    "space.group": {
+      "ids": [
+        "join"
+      ],
+      "note": "操作间距按 393 宽折算"
+    },
+    "space.page": {
+      "ids": [
+        "join"
+      ],
+      "note": "输入区外缘按 393 宽折算"
+    },
+    "size.control": {
+      "ids": [
+        "join"
+      ],
+      "note": "44 与约 45 合并至 44"
+    },
+    "size.field": {
+      "ids": [
+        "join"
+      ],
+      "note": "输入框高度按 393 宽折算"
+    },
+    "size.icon": {
+      "ids": [
+        "feed"
+      ],
+      "note": "喜欢图形约 23 × 21，统一 24 画布"
+    },
+    "radius.medium": {
+      "ids": [
+        "join",
+        "profile"
+      ],
+      "note": "矩形输入、短按钮略圆，H5 取 12"
+    },
+    "radius.full": {
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "胶囊与圆形按短边一半渲染，999 为 CSS 实现值"
+    }
+  },
+  "index": [
+    {
+      "name": "color.action.primary",
+      "label": "主操作",
+      "css": "#0259dd",
+      "atom": "primitive.color.blue",
+      "atomLabel": "蓝色",
+      "oldPath": "primitive.color.c0259dd",
+      "ids": [
+        "join",
+        "login"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响",
+      "consumers": [
+        "Button.primary.fill"
+      ]
+    },
+    {
+      "name": "color.action.accent",
+      "label": "强调操作",
+      "css": "#495cf5",
+      "atom": "primitive.color.indigo",
+      "atomLabel": "靛蓝",
+      "oldPath": "primitive.color.c495cf5",
+      "ids": [
+        "profile",
+        "dm",
+        "stats"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响",
+      "consumers": [
+        "Button.accent.fill"
+      ]
+    },
+    {
+      "name": "color.text.primary",
+      "label": "一级文字",
+      "css": "#0f1014",
+      "atom": "primitive.color.neutral.ink",
+      "atomLabel": "墨黑",
+      "oldPath": "primitive.color.c0f1014",
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "标题、正文、名称的深色笔画约 #080808 至 #1b1d1e，合并为一档",
+      "consumers": [
+        "EmptyState.stroke"
+      ]
+    },
+    {
+      "name": "color.text.secondary",
+      "label": "二级文字",
+      "css": "#64666b",
+      "atom": "primitive.color.neutral.slate",
+      "atomLabel": "中灰",
+      "oldPath": "primitive.color.c64666b",
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "提示、说明和时间约 #505052 至 #6c6d6d，合并为一档",
+      "consumers": [
+        "EmptyState.description"
+      ]
+    },
+    {
+      "name": "color.text.inverse",
+      "label": "反白文字",
+      "css": "#ffffff",
+      "atom": "primitive.color.neutral.white",
+      "atomLabel": "白色",
+      "oldPath": "primitive.color.cffffff",
+      "ids": [
+        "join",
+        "creator"
+      ],
+      "note": "深底文字与主按钮文字，按白色实现",
+      "consumers": [
+        "MusicCard.caption"
+      ]
+    },
+    {
+      "name": "color.surface.canvas",
+      "label": "基础背景",
+      "css": "#ffffff",
+      "atom": "primitive.color.neutral.white",
+      "atomLabel": "白色",
+      "oldPath": "primitive.color.cffffff",
+      "ids": [
+        "feed",
+        "stats"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响",
+      "consumers": [
+        "BottomSheet.fill"
+      ]
+    },
+    {
+      "name": "color.surface.subtle",
+      "label": "弱背景",
+      "css": "#f1f2f6",
+      "atom": "primitive.color.neutral.mist",
+      "atomLabel": "雾灰",
+      "oldPath": "primitive.color.cf1f2f6",
+      "ids": [
+        "profile",
+        "dm",
+        "join"
+      ],
+      "note": "搜索与次操作同色，近似值 #f1f3f4 并入此档",
+      "consumers": [
+        "MusicCard.action",
+        "Button.secondary.fill",
+        "SearchBar.fill"
+      ]
+    },
+    {
+      "name": "color.surface.inverse",
+      "label": "沉浸背景",
+      "css": "#0f1014",
+      "atom": "primitive.color.neutral.ink",
+      "atomLabel": "墨黑",
+      "oldPath": "primitive.color.c0f1014",
+      "ids": [
+        "creator"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响",
+      "consumers": []
+    },
+    {
+      "name": "color.surface.raised",
+      "label": "深底浮层",
+      "css": "#1e1e20",
+      "atom": "primitive.color.neutral.charcoal",
+      "atomLabel": "炭灰",
+      "oldPath": "primitive.color.c1e1e20",
+      "ids": [
+        "creator"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响",
+      "consumers": [
+        "BottomBar.fill"
+      ]
+    },
+    {
+      "name": "color.state.selected",
+      "label": "喜爱选中",
+      "css": "#fe0129",
+      "atom": "primitive.color.red",
+      "atomLabel": "红色",
+      "oldPath": "primitive.color.cfe0129",
+      "ids": [
+        "feed"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响",
+      "consumers": [
+        "Reaction.active"
+      ]
+    },
+    {
+      "name": "color.state.active",
+      "label": "进行中",
+      "css": "#04cb57",
+      "atom": "primitive.color.green",
+      "atomLabel": "绿色",
+      "oldPath": "primitive.color.c04cb57",
+      "ids": [
+        "live"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响",
+      "consumers": [
+        "Badge.active"
+      ]
+    },
+    {
+      "name": "color.data.highlight",
+      "label": "数据强调",
+      "css": "#d32dc5",
+      "atom": "primitive.color.magenta",
+      "atomLabel": "品红",
+      "oldPath": "primitive.color.cd32dc5",
+      "ids": [
+        "stats"
+      ],
+      "note": "界面填色采样，受预览缩放与色彩空间影响",
+      "consumers": [
+        "Chart.highlight"
+      ]
+    },
+    {
+      "name": "font.title",
+      "label": "一级标题",
+      "css": "23px",
+      "atom": "primitive.dimension.n23",
+      "ids": [
+        "join"
+      ],
+      "note": "按 393 宽折算，标题宽约 209，系统字体反推约 23",
+      "consumers": [
+        "EmptyState.title"
+      ]
+    },
+    {
+      "name": "font.subtitle",
+      "label": "二级标题",
+      "css": "15px",
+      "atom": "primitive.dimension.n15",
+      "ids": [
+        "feed",
+        "join"
+      ],
+      "note": "名称约 14，加粗短标题与正文共用 15，以字重区分",
+      "consumers": []
+    },
+    {
+      "name": "font.body",
+      "label": "正文",
+      "css": "15px",
+      "atom": "primitive.dimension.n15",
+      "ids": [
+        "join"
+      ],
+      "note": "说明行约 339 宽，反推 15，输入约 14 并入正文",
+      "consumers": []
+    },
+    {
+      "name": "font.caption",
+      "label": "辅助文",
+      "css": "12px",
+      "atom": "primitive.dimension.n12",
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "说明约 12.5、来源标记约 12，取 12",
+      "consumers": []
+    },
+    {
+      "name": "weight.regular",
+      "label": "常规字重",
+      "css": "400",
+      "atom": "primitive.number.n400",
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "正文常规笔画，H5 近似映射",
+      "consumers": []
+    },
+    {
+      "name": "weight.strong",
+      "label": "强调字重",
+      "css": "600",
+      "atom": "primitive.number.n600",
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "标题与名称较重，H5 近似映射",
+      "consumers": []
+    },
+    {
+      "name": "space.tight",
+      "label": "紧凑间距",
+      "css": "8px",
+      "atom": "primitive.dimension.n8",
+      "ids": [
+        "feed",
+        "profile"
+      ],
+      "note": "相邻图文小于操作组间距，H5 取 8",
+      "consumers": []
+    },
+    {
+      "name": "space.group",
+      "label": "组内间距",
+      "css": "12px",
+      "atom": "primitive.dimension.n12",
+      "ids": [
+        "join"
+      ],
+      "note": "操作间距按 393 宽折算",
+      "consumers": []
+    },
+    {
+      "name": "space.page",
+      "label": "页面边距",
+      "css": "16px",
+      "atom": "primitive.dimension.n16",
+      "ids": [
+        "join"
+      ],
+      "note": "输入区外缘按 393 宽折算",
+      "consumers": []
+    },
+    {
+      "name": "size.control",
+      "label": "常规控件",
+      "css": "44px",
+      "atom": "primitive.dimension.n44",
+      "ids": [
+        "join"
+      ],
+      "note": "44 与约 45 合并至 44",
+      "consumers": [
+        "Button.height",
+        "IconButton.height"
+      ]
+    },
+    {
+      "name": "size.field",
+      "label": "大号输入",
+      "css": "60px",
+      "atom": "primitive.dimension.n60",
+      "ids": [
+        "join"
+      ],
+      "note": "输入框高度按 393 宽折算",
+      "consumers": [
+        "Input.height"
+      ]
+    },
+    {
+      "name": "size.icon",
+      "label": "标准图标",
+      "css": "24px",
+      "atom": "primitive.dimension.n24",
+      "ids": [
+        "feed"
+      ],
+      "note": "喜欢图形约 23 × 21，统一 24 画布",
+      "consumers": [
+        "Icon.size"
+      ]
+    },
+    {
+      "name": "radius.medium",
+      "label": "圆角矩形",
+      "css": "12px",
+      "atom": "primitive.dimension.n12",
+      "ids": [
+        "join",
+        "profile"
+      ],
+      "note": "矩形输入、短按钮略圆，H5 取 12",
+      "consumers": [
+        "MusicCard.radius",
+        "Button.compactRadius",
+        "Input.radius"
+      ]
+    },
+    {
+      "name": "radius.full",
+      "label": "全圆角",
+      "css": "999px",
+      "atom": "primitive.dimension.n999",
+      "ids": [
+        "join",
+        "feed"
+      ],
+      "note": "胶囊与圆形按短边一半渲染，999 为 CSS 实现值",
+      "consumers": [
+        "Button.radius",
+        "Avatar.radius"
+      ]
+    }
+  ],
+  "counts": [
+    21,
+    26,
+    23
+  ],
+  "components": [
+    "Button",
+    "IconButton",
+    "Toolbar",
+    "Input",
+    "Code",
+    "Search",
+    "Topics",
+    "NavBar",
+    "Tabs",
+    "Dots",
+    "Row",
+    "Photo",
+    "Avatar",
+    "Badge",
+    "Stat",
+    "Chart",
+    "Sheet"
+  ],
+  "groups": {
+    "操作": [
+      "Button",
+      "IconButton",
+      "Toolbar"
+    ],
+    "输入与筛选": [
+      "Input",
+      "Code",
+      "Search",
+      "Topics"
+    ],
+    "导航与切换": [
+      "NavBar",
+      "Tabs",
+      "Dots"
+    ],
+    "信息展示": [
+      "Row",
+      "Photo",
+      "Avatar",
+      "Badge",
+      "Stat",
+      "Chart"
+    ],
+    "浮层": [
+      "Sheet"
+    ]
+  },
+  "templates": [
+    "MusicMessage",
+    "CommentHistory",
+    "Feed",
+    "Profile",
+    "Explore",
+    "Reels",
+    "Inbox",
+    "Discussion",
+    "Story",
+    "Editor",
+    "Signup",
+    "Insights"
+  ],
+  "modules": [
+    "MusicCard",
+    "EmptyState",
+    "Post",
+    "Stories",
+    "Carousel",
+    "Actions",
+    "Grid",
+    "ProfileHeader",
+    "Composer",
+    "Comments",
+    "MessageList",
+    "Rail",
+    "Form"
+  ],
+  "patterns": [
+    "StreamLayout",
+    "GalleryLayout",
+    "DirectoryLayout",
+    "SummaryLayout"
+  ],
+  "rules": [
+    "在上下文中试听音频 · 把播放入口置于封面，分享入口独立，保留曲目说明。",
+    "让空状态说明内容从何而来 · 以相关的线性图形定位对象，标题说明状态，短说明解释内容何时出现。",
+    "让影像成为浏览主体 · 同组封面保持一致的裁切方式。把作者、说明和操作放在对应媒体附近。",
+    "区分内容操作与全局导航 · 固定顶层导航位置，把对单项的操作留在内容区。",
+    "按查找目标组织浏览入口 · 明确目标时提供文本搜索。探索时可组合主题筛选与可浏览的结果。",
+    "按任务长度决定是否离开原页 · 短回复在原内容上打开面板。需要分步校验时按步骤展开，每步保留明确的推进动作。",
+    "数字与统计口径一起展示 · 数值紧邻指标名。占比补充比较对象和单位。",
+    "将工具留在媒体边缘 · 为工具预留稳定边缘，集中编辑工具可排在底部，少量即时反馈可沿侧边排列。",
+    "用文字角色控制强调程度 · 主信息用 semantic.color.text.primary，说明与时间用 semantic.color.text.secondary。用字重区分同字号层级。",
+    "让反馈在减少动态效果时仍然可辨 · 保留选中图形、计数或最终面板位置，动画只补充变化过程。",
+    "为纯图标操作提供可读名称 · 用动作名称标注按钮。切换型按钮同步选中状态。",
+    "分别控制图形尺寸和按钮热区 · 用按钮承载点击范围，图形在内部居中。",
+    "分开表达身份与临时状态 · 用头像和名称识别对象。在线、未读或进行中等短期状态单独展示。",
+    "先判断是否可操作，再选择图形 · 仅展示用 Icon。执行动作选 IconButton，再按含义选择图形。",
+    "区分计数反馈和个人标记 · 反馈与总数联动时选 Reaction，个人标记用 Bookmark。",
+    "按切换范围选择控件 · 同一集合过滤用筛选标签，当前区域切换视图用分页标签，跨顶层任务用底部导航。",
+    "区分多个对象和一组多图 · 多个独立对象用网格。同一对象的多图用轮播并同步当前位置。",
+    "按阅读方式选择布局 · 视觉并览选 GalleryLayout，逐项阅读选 StreamLayout，按名称定位选 DirectoryLayout。",
+    "从详情进入讨论并完成回复 · 保持讨论对象可识别，在面板内排列回复列表和输入区。"
+  ],
+  "knowledge": [
+    {
+      "id": "vinyl-preview",
+      "group": "Patterns",
+      "topic": "页面流程",
+      "title": "在上下文中试听音频",
+      "scope": "scene",
+      "method": "implementation",
+      "keywords": [
+        "音乐",
+        "音频",
+        "黑胶",
+        "试听"
+      ],
+      "links": [
+        "MusicCard",
+        "MusicMessage"
+      ],
+      "refs": [
+        "vinyl"
+      ],
+      "force": "local",
+      "basis": "用户图 2 与独立 H5 实现。私信卡片的方形封面叠在唱片前，暂停和转发分开。",
+      "when": "用户要试听一段内容且需要保留阅读上下文",
+      "rule": "把播放入口置于封面，分享入口独立，保留曲目说明。",
+      "except": "完整播放队列需要独立播放器，原生转速与时序未知。",
+      "verify": "分别触发播放、暂停与转发，确认操作相互独立。"
+    },
+    {
+      "id": "empty-region",
+      "group": "Foundations",
+      "topic": "内容",
+      "title": "让空状态说明内容从何而来",
+      "scope": "scene",
+      "method": "implementation",
+      "keywords": [
+        "空态",
+        "无记录",
+        "线性图标",
+        "空状态"
+      ],
+      "links": [
+        "EmptyState",
+        "CommentHistory"
+      ],
+      "refs": [
+        "empty-data",
+        "empty-history"
+      ],
+      "force": "local",
+      "basis": "用户图 3、4 与独立 H5 实现。统计与评论记录均保留上层工具，内容区以线性图形、标题、说明居中呈现。",
+      "when": "当前区域没有记录或需要等待数据",
+      "rule": "以相关的线性图形定位对象，标题说明状态，短说明解释内容何时出现。",
+      "except": "有明确创建动作时可另设功能引导，不将首次引导一律视为空态。",
+      "verify": "检查切换标签仍可用，图标对应当前对象，辅助文案解释来源。"
+    },
+    {
+      "id": "media-first",
+      "group": "主题风格",
+      "topic": "主题风格",
+      "title": "让影像成为浏览主体",
+      "scope": "product",
+      "method": "cross-page",
+      "keywords": [
+        "图片",
+        "图片墙",
+        "封面",
+        "媒体",
+        "影像"
+      ],
+      "links": [
+        "Post",
+        "Grid",
+        "Photo"
+      ],
+      "refs": [
+        "feed",
+        "search",
+        "profile"
+      ],
+      "force": "recommended",
+      "basis": "动态流以帖子为单元，发现页使用媒体网格，个人页将作品放在身份信息下方。",
+      "when": "主要任务是浏览图片或作品",
+      "rule": "同组封面保持一致的裁切方式。把作者、说明和操作放在对应媒体附近。",
+      "except": "需要逐项比较参数时，优先展示差异字段。",
+      "verify": "替换为竖图和横图，主体仍可识别，说明与图片一一对应。"
+    },
+    {
+      "id": "action-level",
+      "group": "设计原则",
+      "topic": "设计原则",
+      "title": "区分内容操作与全局导航",
+      "scope": "product",
+      "method": "cross-page",
+      "keywords": [
+        "操作层级",
+        "底栏",
+        "顶层",
+        "反馈"
+      ],
+      "links": [
+        "Actions",
+        "NavBar",
+        "Rail"
+      ],
+      "refs": [
+        "feed",
+        "reels"
+      ],
+      "force": "recommended",
+      "basis": "动态页和短视频都有底部导航，单项反馈靠近帖子或呈现在媒体右侧。",
+      "when": "同屏存在跨页面入口和单项动作",
+      "rule": "固定顶层导航位置，把对单项的操作留在内容区。",
+      "except": "仅更改当前列表排序时使用局部控件。",
+      "verify": "对第二条内容反馈，第一条状态和底部选中项保持不变。"
+    },
+    {
+      "id": "find-content",
+      "group": "UX",
+      "topic": "UX",
+      "title": "按查找目标组织浏览入口",
+      "scope": "pattern",
+      "method": "cross-page",
+      "keywords": [
+        "搜索",
+        "检索",
+        "查找",
+        "筛选",
+        "发现"
+      ],
+      "links": [
+        "Search",
+        "Topics",
+        "Grid",
+        "MessageList",
+        "Explore",
+        "Inbox"
+      ],
+      "refs": [
+        "search",
+        "dm",
+        "settings"
+      ],
+      "force": "recommended",
+      "basis": "发现、消息和设置中都能查找，承载结果的网格、会话和分组各不相同。",
+      "when": "需要在一组对象中查找或缩小范围",
+      "rule": "明确目标时提供文本搜索。探索时可组合主题筛选与可浏览的结果。",
+      "except": "结果以文字为主时用列表，保留可辨认的主标题。",
+      "verify": "清空查询后可恢复列表，无匹配时能修改条件。"
+    },
+    {
+      "id": "task-depth",
+      "group": "UX",
+      "topic": "UX",
+      "title": "按任务长度决定是否离开原页",
+      "scope": "pattern",
+      "method": "cross-page",
+      "keywords": [
+        "弹层",
+        "评论",
+        "回复",
+        "表单",
+        "分步"
+      ],
+      "links": [
+        "Sheet",
+        "Comments",
+        "Signup",
+        "Form",
+        "Input",
+        "Code",
+        "Discussion"
+      ],
+      "refs": [
+        "comment",
+        "join"
+      ],
+      "force": "recommended",
+      "basis": "评论在底部面板内展开和发送，注册按多个页面推进。",
+      "when": "从详情进入补充输入任务",
+      "rule": "短回复在原内容上打开面板。需要分步校验时按步骤展开，每步保留明确的推进动作。",
+      "except": "复杂表单不要塞入半高面板。",
+      "verify": "取消短任务能回到原内容，长任务能辨认当前输入和下一步。"
+    },
+    {
+      "id": "metric-context",
+      "group": "Foundations",
+      "topic": "内容",
+      "title": "数字与统计口径一起展示",
+      "scope": "pattern",
+      "method": "cross-page",
+      "keywords": [
+        "统计",
+        "数据",
+        "数字",
+        "占比"
+      ],
+      "links": [
+        "Stat",
+        "Chart",
+        "SummaryLayout",
+        "Insights"
+      ],
+      "refs": [
+        "profile",
+        "stats"
+      ],
+      "force": "recommended",
+      "basis": "个人资料有身份统计，洞察页展示互动统计和受众占比。",
+      "when": "同时阅读多个指标",
+      "rule": "数值紧邻指标名。占比补充比较对象和单位。",
+      "except": "分母不明确时先展示原数，不推算百分比。",
+      "verify": "逐个检查数值、名称和单位，确认不会被读成相邻指标。"
+    },
+    {
+      "id": "immersive-tools",
+      "group": "Foundations",
+      "topic": "布局",
+      "title": "将工具留在媒体边缘",
+      "scope": "pattern",
+      "method": "cross-page",
+      "keywords": [
+        "全屏",
+        "沉浸",
+        "工具栏",
+        "侧栏"
+      ],
+      "links": [
+        "Toolbar",
+        "Rail",
+        "Reels",
+        "Editor",
+        "Story"
+      ],
+      "refs": [
+        "creator",
+        "reels",
+        "story"
+      ],
+      "force": "recommended",
+      "basis": "编辑工具位于画布下方，短视频动作在右侧，故事操作靠下。",
+      "when": "媒体占据主要视口且需要随时操作",
+      "rule": "为工具预留稳定边缘，集中编辑工具可排在底部，少量即时反馈可沿侧边排列。",
+      "except": "与字幕、系统手势区或折痕冲突时调整位置。",
+      "verify": "切换媒体和设备后主体可见，所有工具均可点到。"
+    },
+    {
+      "id": "text-tone",
+      "group": "Foundations",
+      "topic": "视觉",
+      "title": "用文字角色控制强调程度",
+      "scope": "pattern",
+      "method": "cross-page",
+      "keywords": [
+        "字号",
+        "字重",
+        "文字",
+        "颜色",
+        "标题",
+        "对比"
+      ],
+      "links": [
+        "Row",
+        "Form",
+        "Button"
+      ],
+      "refs": [
+        "join",
+        "feed"
+      ],
+      "force": "recommended",
+      "basis": "roles.js 记录加入和动态样本的标题、正文与说明笔画。字号及色值为 H5 近似映射。",
+      "when": "浅色背景下需要区分主体与辅助信息",
+      "rule": "主信息用 semantic.color.text.primary，说明与时间用 semantic.color.text.secondary。用字重区分同字号层级。",
+      "except": "反白容器另查 semantic.color.text.inverse，重要状态不可仅靠弱色表达。",
+      "verify": "替换长标题与时间后，能读清主体和辅助信息，变量均解析到当前主题。"
+    },
+    {
+      "id": "motion-feedback",
+      "group": "Foundations",
+      "topic": "动效",
+      "title": "让反馈在减少动态效果时仍然可辨",
+      "scope": "component",
+      "method": "implementation",
+      "keywords": [
+        "动画",
+        "动效",
+        "过渡",
+        "减少动态"
+      ],
+      "links": [
+        "Reaction",
+        "Sheet"
+      ],
+      "refs": [
+        "feed",
+        "comment"
+      ],
+      "force": "recommended",
+      "basis": "style.css 中 dsc-heart 和 dsc-slide 仅在 no-preference 生效。样本只能支持操作与面板场景。",
+      "when": "喜欢状态改变或在遮罩内打开面板",
+      "rule": "保留选中图形、计数或最终面板位置，动画只补充变化过程。",
+      "except": "未取得原生曲线，不能把演示时长当成实测值。",
+      "verify": "开启减少动态效果后，图形和计数仍切换，面板可直接操作。"
+    },
+    {
+      "id": "access-name",
+      "group": "Foundations",
+      "topic": "可访问性",
+      "title": "为纯图标操作提供可读名称",
+      "scope": "component",
+      "method": "implementation",
+      "keywords": [
+        "无障碍",
+        "键盘",
+        "可访问",
+        "读屏"
+      ],
+      "links": [
+        "IconButton",
+        "Reaction",
+        "Bookmark"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "force": "recommended",
+      "basis": "view.jsx 的 IconButton 使用 button、aria-label 和可选 aria-pressed。",
+      "when": "操作没有可见文字",
+      "rule": "用动作名称标注按钮。切换型按钮同步选中状态。",
+      "except": "一次性操作省略 active，装饰图形不创建独立焦点。",
+      "verify": "用键盘聚焦并触发，检查可访问名称和切换状态。"
+    },
+    {
+      "id": "icon-target",
+      "group": "Foundations",
+      "topic": "热区",
+      "title": "分别控制图形尺寸和按钮热区",
+      "scope": "component",
+      "method": "implementation",
+      "keywords": [
+        "热区",
+        "点击范围",
+        "误触",
+        "尺寸"
+      ],
+      "links": [
+        "IconButton"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "force": "recommended",
+      "basis": "style.css 分别使用 component.Icon.size 与 component.IconButton.height，按钮另有最小宽度。",
+      "when": "紧凑区域需放置纯图标按钮",
+      "rule": "用按钮承载点击范围，图形在内部居中。",
+      "except": "带计数时允许宽度增长，不直接套用纯图形宽度。",
+      "verify": "点击图形外、按钮内的区域仍触发该动作，邻近按钮没有重叠。"
+    },
+    {
+      "id": "identity-state",
+      "group": "Identity",
+      "topic": "识别",
+      "title": "分开表达身份与临时状态",
+      "scope": "pattern",
+      "method": "cross-page",
+      "keywords": [
+        "身份",
+        "头像",
+        "在线",
+        "标记",
+        "状态"
+      ],
+      "links": [
+        "Avatar",
+        "Badge",
+        "ProfileHeader",
+        "Profile",
+        "MessageList"
+      ],
+      "refs": [
+        "profile",
+        "dm",
+        "live"
+      ],
+      "force": "recommended",
+      "basis": "个人页有头像和认证标记，消息列表有在线与未读标记，直播展示进行状态。",
+      "when": "对象身份和当前状态同时出现",
+      "rule": "用头像和名称识别对象。在线、未读或进行中等短期状态单独展示。",
+      "except": "认证含义和授予条件需要业务依据，不从图形推断身份。",
+      "verify": "状态消失后对象仍可识别，身份和状态不会相互覆盖。"
+    },
+    {
+      "id": "icon-intent",
+      "group": "Components",
+      "topic": "组件选型",
+      "title": "先判断是否可操作，再选择图形",
+      "scope": "component",
+      "method": "implementation",
+      "keywords": [
+        "图标",
+        "心形",
+        "爱心",
+        "仅展示",
+        "按钮"
+      ],
+      "links": [
+        "Icon",
+        "IconButton",
+        "Reaction",
+        "Bookmark"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "force": "recommended",
+      "basis": "动态样本包含点赞、计数和收藏。view.jsx 将 Icon 标记为 aria-hidden，两个切换变体复用 IconButton。",
+      "when": "需要用图形提示信息或触发动作",
+      "rule": "仅展示用 Icon。执行动作选 IconButton，再按含义选择图形。",
+      "except": "图形所在容器不能决定行为。需要说明后果时用文字按钮。",
+      "verify": "装饰图形不可聚焦，可操作图形只对应一个按钮。"
+    },
+    {
+      "id": "toggle-count",
+      "group": "Components",
+      "topic": "组件选型",
+      "title": "区分计数反馈和个人标记",
+      "scope": "component",
+      "method": "implementation",
+      "keywords": [
+        "喜欢",
+        "点赞",
+        "计数",
+        "收藏",
+        "书签"
+      ],
+      "links": [
+        "Reaction",
+        "Bookmark"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "force": "recommended",
+      "basis": "view.jsx 的 Reaction 更新选中态与数量，Bookmark 只切换标记。",
+      "when": "动作可撤销，界面需要反映当前状态",
+      "rule": "反馈与总数联动时选 Reaction，个人标记用 Bookmark。",
+      "except": "持久化和失败回滚需接入业务逻辑。",
+      "verify": "连续切换两次恢复初始状态，个人标记不改变公开计数。"
+    },
+    {
+      "id": "switch-scope",
+      "group": "Components",
+      "topic": "组件选型",
+      "title": "按切换范围选择控件",
+      "scope": "component",
+      "method": "cross-page",
+      "keywords": [
+        "标签",
+        "筛选",
+        "选项卡",
+        "导航"
+      ],
+      "links": [
+        "Topics",
+        "Tabs",
+        "NavBar"
+      ],
+      "refs": [
+        "search",
+        "reels",
+        "dm"
+      ],
+      "force": "recommended",
+      "basis": "发现页有筛选标签，短视频有顶部切换，两者与消息页均保留顶层导航。",
+      "when": "需要在多个选项间切换",
+      "rule": "同一集合过滤用筛选标签，当前区域切换视图用分页标签，跨顶层任务用底部导航。",
+      "except": "一次性命令使用按钮。",
+      "verify": "切换当前区域时底部导航选中项不变。"
+    },
+    {
+      "id": "media-collection",
+      "group": "Patterns",
+      "topic": "模块组合",
+      "title": "区分多个对象和一组多图",
+      "scope": "pattern",
+      "method": "implementation",
+      "keywords": [
+        "多图",
+        "相册",
+        "网格",
+        "轮播",
+        "分页",
+        "横滑"
+      ],
+      "links": [
+        "Grid",
+        "Carousel",
+        "Dots"
+      ],
+      "refs": [
+        "search",
+        "feed"
+      ],
+      "force": "recommended",
+      "basis": "发现页展示三列媒体，动态页有页码圆点。view.jsx 的 Carousel 支持点图和圆点切换。",
+      "when": "多张媒体需要组织为浏览单元",
+      "rule": "多个独立对象用网格。同一对象的多图用轮播并同步当前位置。",
+      "except": "横滑手势需额外实现。单图不展示分页指示。",
+      "verify": "切换图片后选中圆点同步，切换对象时分页状态不串用。"
+    },
+    {
+      "id": "template-choice",
+      "group": "Patterns",
+      "topic": "模板",
+      "title": "按阅读方式选择布局",
+      "scope": "pattern",
+      "method": "implementation",
+      "keywords": [
+        "画廊",
+        "图库",
+        "信息流",
+        "模板",
+        "目录",
+        "清单"
+      ],
+      "links": [
+        "GalleryLayout",
+        "StreamLayout",
+        "DirectoryLayout",
+        "Stories",
+        "Post"
+      ],
+      "refs": [
+        "search",
+        "feed",
+        "dm"
+      ],
+      "force": "recommended",
+      "basis": "view.jsx 提供网格、纵向内容和列表三种独立布局，示例过滤逻辑仅用于演示。",
+      "when": "需要用自己的数据生成集合页",
+      "rule": "视觉并览选 GalleryLayout，逐项阅读选 StreamLayout，按名称定位选 DirectoryLayout。",
+      "except": "正文前置、折叠或横滑要按需求重组。",
+      "verify": "替换示例数据后逐项检查标题、检索和打开对象是否一致。"
+    },
+    {
+      "id": "reply-flow",
+      "group": "Patterns",
+      "topic": "页面流程",
+      "title": "从详情进入讨论并完成回复",
+      "scope": "scene",
+      "method": "observed",
+      "keywords": [
+        "评论",
+        "回复",
+        "发送",
+        "讨论"
+      ],
+      "links": [
+        "Feed",
+        "Comments",
+        "Composer",
+        "Discussion"
+      ],
+      "refs": [
+        "comment"
+      ],
+      "force": "local",
+      "basis": "评论入口进入带遮罩的半高面板，可展开并输入发送。",
+      "when": "当前任务是在内容详情中补充回复",
+      "rule": "保持讨论对象可识别，在面板内排列回复列表和输入区。",
+      "except": "原生拖动阈值与键盘避让参数未测得。",
+      "verify": "检查进入、输入、发送和退出，确认回复归到当前对象。"
+    }
+  ],
+  "pulse": {
+    "onsets": [
+      682,
+      2731,
+      4578,
+      6588
+    ],
+    "periods": [
+      2049,
+      1847,
+      2010
+    ],
+    "ms": 2000,
+    "step": [
+      445,
+      560
+    ],
+    "threshold": 147
+  },
+  "routes": {
+    "create": [
+      "product",
+      "usage",
+      "design",
+      "tokens",
+      "devices"
+    ],
+    "edit": [
+      "product",
+      "usage",
+      "design",
+      "devices"
+    ],
+    "review": [
+      "product",
+      "design",
+      "knowledge",
+      "devices"
+    ],
+    "lookup": [
+      "product",
+      "knowledge"
+    ]
+  },
+  "media": [
+    {
+      "id": "demo-coast",
+      "index": 0,
+      "label": "海岸村落",
+      "group": "旅行风景",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-coast.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-portrait",
+      "index": 1,
+      "label": "旅行人像",
+      "group": "人物头像",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-portrait.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-breakfast",
+      "index": 2,
+      "label": "咖啡早餐",
+      "group": "生活记录",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-breakfast.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-sailboat",
+      "index": 3,
+      "label": "海上帆船",
+      "group": "旅行风景",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-sailboat.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-dog",
+      "index": 4,
+      "label": "金毛犬",
+      "group": "生活记录",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-dog.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-arches",
+      "index": 5,
+      "label": "庭院拱廊",
+      "group": "城市建筑",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-arches.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-lighthouse",
+      "index": 6,
+      "label": "日落灯塔",
+      "group": "旅行风景",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-lighthouse.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-car",
+      "index": 7,
+      "label": "街边汽车",
+      "group": "城市建筑",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-car.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-cherries",
+      "index": 8,
+      "label": "新鲜樱桃",
+      "group": "生活记录",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-cherries.webp",
+      "width": 400,
+      "height": 400
+    }
+  ],
+  "iconList": [
+    {
+      "name": "send",
+      "label": "发送",
+      "group": "互动与关系"
+    },
+    {
+      "name": "x",
+      "label": "关闭",
+      "group": "通用操作"
+    },
+    {
+      "name": "plus",
+      "label": "新增",
+      "group": "通用操作"
+    },
+    {
+      "name": "ellipsis",
+      "label": "更多",
+      "group": "通用操作"
+    },
+    {
+      "name": "heart",
+      "label": "喜欢",
+      "group": "互动与关系"
+    },
+    {
+      "name": "search",
+      "label": "搜索",
+      "group": "通用操作"
+    },
+    {
+      "name": "arrow-left",
+      "label": "返回",
+      "group": "导航与方向"
+    },
+    {
+      "name": "clapperboard",
+      "label": "短视频",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "repeat-2",
+      "label": "转发",
+      "group": "互动与关系"
+    },
+    {
+      "name": "house",
+      "label": "首页",
+      "group": "导航与方向"
+    },
+    {
+      "name": "eye-off",
+      "label": "隐藏密码",
+      "group": "通用操作"
+    },
+    {
+      "name": "message-circle",
+      "label": "评论",
+      "group": "互动与关系"
+    },
+    {
+      "name": "bookmark",
+      "label": "收藏",
+      "group": "互动与关系"
+    },
+    {
+      "name": "sliders-horizontal",
+      "label": "筛选",
+      "group": "通用操作"
+    },
+    {
+      "name": "chevron-down",
+      "label": "展开",
+      "group": "导航与方向"
+    },
+    {
+      "name": "chevron-right",
+      "label": "进入",
+      "group": "导航与方向"
+    },
+    {
+      "name": "check",
+      "label": "勾选",
+      "group": "通用操作"
+    },
+    {
+      "name": "plus-circle",
+      "label": "添加",
+      "group": "通用操作"
+    },
+    {
+      "name": "volume-x",
+      "label": "静音",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "circle-user-round",
+      "label": "账户",
+      "group": "互动与关系"
+    },
+    {
+      "name": "at-sign",
+      "label": "提及",
+      "group": "互动与关系"
+    },
+    {
+      "name": "music",
+      "label": "音频",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "type",
+      "label": "文字",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "layers",
+      "label": "叠加",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "arrow-right",
+      "label": "下一步",
+      "group": "导航与方向"
+    },
+    {
+      "name": "mic",
+      "label": "麦克风",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "video",
+      "label": "摄像",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "refresh-cw",
+      "label": "翻转",
+      "group": "通用操作"
+    },
+    {
+      "name": "smile",
+      "label": "表情",
+      "group": "互动与关系"
+    },
+    {
+      "name": "users",
+      "label": "观众",
+      "group": "互动与关系"
+    },
+    {
+      "name": "arrow-up",
+      "label": "提交",
+      "group": "导航与方向"
+    },
+    {
+      "name": "square-pen",
+      "label": "写消息",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "phone",
+      "label": "通话",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "thumbs-up",
+      "label": "赞同",
+      "group": "互动与关系"
+    },
+    {
+      "name": "thumbs-down",
+      "label": "不赞同",
+      "group": "互动与关系"
+    },
+    {
+      "name": "menu",
+      "label": "菜单",
+      "group": "导航与方向"
+    },
+    {
+      "name": "grid-3x3",
+      "label": "网格",
+      "group": "导航与方向"
+    },
+    {
+      "name": "user-round-plus",
+      "label": "添加用户",
+      "group": "互动与关系"
+    },
+    {
+      "name": "trending-up",
+      "label": "洞察",
+      "group": "数据与活动"
+    },
+    {
+      "name": "info",
+      "label": "信息",
+      "group": "通用操作"
+    },
+    {
+      "name": "archive",
+      "label": "归档",
+      "group": "通用操作"
+    },
+    {
+      "name": "activity",
+      "label": "活动",
+      "group": "数据与活动"
+    },
+    {
+      "name": "bell",
+      "label": "通知",
+      "group": "互动与关系"
+    },
+    {
+      "name": "clock",
+      "label": "时间",
+      "group": "通用操作"
+    },
+    {
+      "name": "lock",
+      "label": "隐私",
+      "group": "通用操作"
+    },
+    {
+      "name": "user-round-x",
+      "label": "屏蔽",
+      "group": "互动与关系"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "MusicMessage",
+  "label": "私信音乐分享",
+  "usage": "在对话中试听和转发音频，示例不发送真实消息。",
+  "api": "",
+  "kind": "templates",
+  "scenario": "在对话中试听和转发音频，示例不发送真实消息。",
+  "refs": [
+    "vinyl",
+    "dm"
+  ],
+  "deps": [
+    "MusicCard",
+    "Avatar"
+  ],
+  "category": "私信",
+  "controls": {},
+  "exportName": "MusicMessage",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<MusicMessage />",
+  "visible": {
+    "icons": [
+      "send"
+    ],
+    "media": [
+      1,
+      0
+    ]
+  },
+  "code": "export function MusicMessage() {\n  return (\n    <section className=\"pad stack\">\n      <div className=\"row\">\n        <Avatar size={36} />\n        <b>Mira</b>\n      </div>\n      <p className=\"message-line\">想和你分享一小段旋律。</p>\n      <MusicCard />\n      <p className=\"message-line\">听起来像夏天的海边。</p>\n    </section>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Avatar.radius",
+    "component.MusicCard.radius",
+    "component.MusicCard.caption",
+    "component.MusicCard.action"
+  ],
+  "key": "instagram-h5/templates/MusicMessage",
+  "thumb": "preview/MusicMessage.webp"
+}

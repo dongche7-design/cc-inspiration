@@ -1,0 +1,42 @@
+{
+  "id": "Stories",
+  "label": "横向头像栏",
+  "usage": "并排展示可横滑的入口，适合联系人或创作者。",
+  "api": "items, onOpen",
+  "kind": "modules",
+  "scenario": "并排展示可横滑的入口，适合联系人或创作者。",
+  "refs": [
+    "feed",
+    "profile",
+    "dm"
+  ],
+  "deps": [
+    "Avatar"
+  ],
+  "category": "内容浏览",
+  "controls": {},
+  "exportName": "Stories",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Stories />",
+  "visible": {
+    "icons": [],
+    "media": [
+      1,
+      3,
+      4,
+      2,
+      6,
+      5,
+      8,
+      7,
+      0
+    ]
+  },
+  "code": "export function Stories({\n  items = people.map((name, i) => ({ name, index: [1, 3, 4, 2, 6, 5, 8, 7, 0][i] })),\n  onOpen,\n}) {\n  return (\n    <div className=\"row stories\">\n      {items.map((x, i) => (\n        <button key={i} onClick={() => onOpen?.(x, i)}>\n          <Avatar {...x} size={74} ring />\n          <span className=\"caption\">{x.name}</span>\n        </button>\n      ))}\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Avatar.radius"
+  ],
+  "key": "instagram-h5/modules/Stories",
+  "thumb": "preview/Stories.webp"
+}

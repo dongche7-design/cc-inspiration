@@ -1,0 +1,58 @@
+{
+  "id": "action-level",
+  "group": "设计原则",
+  "topic": "设计原则",
+  "title": "区分内容操作与全局导航",
+  "scope": "product",
+  "method": "cross-page",
+  "keywords": [
+    "操作层级",
+    "底栏",
+    "顶层",
+    "反馈"
+  ],
+  "links": [
+    "Actions",
+    "NavBar",
+    "Rail"
+  ],
+  "refs": [
+    "feed",
+    "reels"
+  ],
+  "force": "recommended",
+  "basis": "动态页和短视频都有底部导航，单项反馈靠近帖子或呈现在媒体右侧。",
+  "when": "同屏存在跨页面入口和单项动作",
+  "rule": "固定顶层导航位置，把对单项的操作留在内容区。",
+  "except": "仅更改当前列表排序时使用局部控件。",
+  "verify": "对第二条内容反馈，第一条状态和底部选中项保持不变。",
+  "evidence": [
+    {
+      "id": "feed",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "feed",
+      "locator": "reviews/instagram-ios/scenes.json#feed",
+      "observation": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。 顶部导航、头像、故事环、添加角标、未读圆点、关注按钮、更多操作、帖子容器、页码圆点、点赞按钮、操作计数、收藏按钮、音量按钮、底部导航",
+      "sources": [
+        "S",
+        "C",
+        "L"
+      ]
+    },
+    {
+      "id": "reels",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "reels",
+      "locator": "reviews/instagram-ios/scenes.json#reels",
+      "observation": "首页进入全屏短视频，顶部切换 Reels 与好友，右侧动作带计数，下方署名、音频和底栏。 分段标题、头像堆叠、点赞按钮、操作计数、更多操作、关注按钮、文案折叠、音频封面、底部导航、底部面板",
+      "sources": [
+        "S",
+        "F"
+      ]
+    }
+  ]
+}

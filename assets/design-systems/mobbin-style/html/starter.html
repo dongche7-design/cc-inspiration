@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Your site</title><link rel="stylesheet" href="./mobbin.css"><script src="./mobbin.js" defer></script></head>
+<body class="mb-theme" style="margin:0"><header class="mb-header" data-mb-header>
+  <a class="mb-header__brand" href="#overview">Your site</a>
+  <button class="mb-button mb-button--ghost mb-icon-button mb-header__toggle" type="button" data-mb-menu-toggle aria-expanded="false" aria-controls="sample-nav" aria-label="打开导航"><span data-mb-icon="menu"></span></button>
+  <div class="mb-header__menu" data-mb-menu data-expanded="false" id="sample-nav">
+    <nav class="mb-header__nav" aria-label="主导航">
+      <a href="#components" aria-current="page">组件</a><a href="#tokens">Tokens</a><a href="#usage">用法</a>
+    </nav>
+    <div class="mb-header__actions"><a class="mb-button mb-button--primary" href="#usage">开始使用</a></div>
+  </div>
+</header>
+
+<main class="mb-container"><section id="overview" class="mb-section"><h1 class="mb-display">保留你的内容，<br>换上一套清晰的风格。</h1><p class="mb-body mb-muted">替换这里的标题和说明，再按需要组合已有组件。</p><div class="mb-row">
+  <button class="mb-button mb-button--primary" type="button"><span class="mb-button__content">开始使用</span></button>
+  <button class="mb-button mb-button--secondary" type="button"><span class="mb-button__content">查看方案</span></button>
+  <button class="mb-button mb-button--ghost" type="button"><span class="mb-button__content">了解更多</span></button>
+  <button class="mb-button mb-button--primary" type="button" disabled>暂不可用</button>
+  <button class="mb-button mb-button--primary" type="button" disabled aria-busy="true" aria-label="正在保存">
+    <span class="mb-button__content mb-button__content--hidden" aria-hidden="true">保存更改</span>
+    <span class="mb-button__loading" aria-hidden="true"><span class="mb-spin" data-mb-icon="loader"></span></span>
+  </button>
+</div>
+</section>
+<section class="mb-section" id="components"><h2 class="mb-heading">内容与组件</h2><div class="mb-stack"><div class="mb-search" data-mb-search data-mb-submit="event" id="sample-search">
+  <label class="mb-search__label" for="sample-query">搜索资源</label>
+  <div class="mb-search__control">
+    <span class="mb-search__prefix" data-mb-icon="search"></span>
+    <input class="mb-search__input" type="search" id="sample-query" placeholder="输入关键词…" aria-describedby="sample-search-message">
+    <span class="mb-search__suffix">
+      <button class="mb-button mb-button--ghost mb-button--sm mb-icon-button" type="button" data-mb-clear aria-label="清空搜索" hidden><span data-mb-icon="x" data-mb-size="16"></span></button>
+      <span data-mb-search-loading role="status" hidden><span data-mb-icon="loader" class="mb-spin"></span><span class="mb-sr-only">正在搜索</span></span>
+    </span>
+  </div>
+  <p class="mb-search__message" data-mb-search-message id="sample-search-message">按 Enter 提交，或点击清空。</p>
+</div>
+<div class="mb-tabs" data-mb-tabs data-mb-value="all" id="sample-tabs">
+  <div class="mb-tabs__list" role="tablist" aria-label="资源分类" aria-orientation="horizontal">
+    <button class="mb-tabs__trigger" type="button" data-mb-tab="all" role="tab" id="sample-tab-all" aria-controls="sample-panel-all" aria-selected="true">全部</button>
+    <button class="mb-tabs__trigger" type="button" data-mb-tab="saved" role="tab" id="sample-tab-saved" aria-controls="sample-panel-saved" aria-selected="false" tabindex="-1">已收藏</button>
+    <button class="mb-tabs__trigger" type="button" data-mb-tab="disabled" role="tab" id="sample-tab-disabled" aria-controls="sample-panel-disabled" aria-selected="false" tabindex="-1" disabled>暂不可用</button>
+  </div>
+  <div class="mb-tabs__panel" data-mb-panel="all" id="sample-panel-all" role="tabpanel" aria-labelledby="sample-tab-all" tabindex="0">这里展示全部资源。支持方向键、Home、End。</div>
+  <div class="mb-tabs__panel" data-mb-panel="saved" id="sample-panel-saved" role="tabpanel" aria-labelledby="sample-tab-saved" tabindex="0" hidden>这里展示收藏的资源。</div>
+  <div class="mb-tabs__panel" data-mb-panel="disabled" id="sample-panel-disabled" role="tabpanel" aria-labelledby="sample-tab-disabled" tabindex="0" hidden>此分类暂不可用。</div>
+</div>
+<article class="mb-card mb-card--outline">
+  <div class="mb-card__header">
+    <span class="mb-badge mb-badge--neutral">Collection</span>
+    <h3 class="mb-card__title">A place for ideas</h3>
+    <p class="mb-card__description">收集值得保留的细节，让好设计有迹可循。</p>
+  </div>
+  <div class="mb-card__content"><p class="mb-body">在这里放原页面的业务内容、图片或说明。</p></div>
+  <div class="mb-card__footer"><a class="mb-button mb-button--primary" href="#usage">查看用法</a></div>
+</article>
+</div></section>
+<section class="mb-section" id="tokens"><h2 class="mb-heading">统一的基础规范</h2><p class="mb-body mb-muted">白底 · 黑色主操作 · 24px 卡片 · 44px 按钮</p><div class="mb-row">
+  <span class="mb-badge mb-badge--neutral">Collection</span>
+  <span class="mb-badge mb-badge--brand">New</span>
+  <span class="mb-badge mb-badge--success"><span data-mb-icon="check" data-mb-size="12"></span>已就绪</span>
+  <span class="mb-badge mb-badge--warning">待确认</span>
+  <span class="mb-badge mb-badge--danger">失败</span>
+  <span class="mb-badge mb-badge--neutral">React<button class="mb-badge__dismiss" type="button" data-mb-dismiss aria-label="移除 React 标签"><span data-mb-icon="x" data-mb-size="12"></span></button></span>
+  <button class="mb-button mb-button--ghost mb-button--sm" type="button">下一个操作</button>
+</div>
+</section>
+<section class="mb-section" id="usage"><h2 class="mb-heading">开始复用</h2><p class="mb-body mb-muted">先读 START_HERE.md，再按 APPLY_PROMPT.md 修改目标 HTML。</p><a class="mb-link" href="./START_HERE.md">查看接入说明</a></section></main></body></html>

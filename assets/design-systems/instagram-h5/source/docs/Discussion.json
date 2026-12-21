@@ -1,0 +1,58 @@
+{
+  "id": "Discussion",
+  "label": "内容评论",
+  "usage": "在详情之上查看讨论，输入文字发送。",
+  "api": "",
+  "kind": "templates",
+  "scenario": "在详情之上查看讨论，输入文字发送。",
+  "refs": [
+    "comment",
+    "feed"
+  ],
+  "deps": [
+    "Feed"
+  ],
+  "category": "首页",
+  "controls": {},
+  "exportName": "Discussion",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Discussion />",
+  "visible": {
+    "icons": [
+      "plus",
+      "heart",
+      "ellipsis",
+      "message-circle",
+      "send",
+      "bookmark",
+      "x"
+    ],
+    "media": [
+      1,
+      3,
+      4,
+      2,
+      6,
+      5,
+      8,
+      7,
+      0
+    ]
+  },
+  "code": "export function Discussion(props) {\n  return <Feed {...props} comment />\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Avatar.radius",
+    "component.Reaction.active",
+    "semantic.color.action.primary",
+    "semantic.color.text.secondary",
+    "semantic.space.tight",
+    "semantic.font.caption",
+    "component.BottomSheet.fill",
+    "semantic.radius.full"
+  ],
+  "key": "instagram-h5/templates/Discussion",
+  "thumb": "preview/Discussion.webp"
+}

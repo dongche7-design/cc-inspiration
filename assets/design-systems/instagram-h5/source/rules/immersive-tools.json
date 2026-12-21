@@ -1,0 +1,72 @@
+{
+  "id": "immersive-tools",
+  "group": "Foundations",
+  "topic": "布局",
+  "title": "将工具留在媒体边缘",
+  "scope": "pattern",
+  "method": "cross-page",
+  "keywords": [
+    "全屏",
+    "沉浸",
+    "工具栏",
+    "侧栏"
+  ],
+  "links": [
+    "Toolbar",
+    "Rail",
+    "Reels",
+    "Editor",
+    "Story"
+  ],
+  "refs": [
+    "creator",
+    "reels",
+    "story"
+  ],
+  "force": "recommended",
+  "basis": "编辑工具位于画布下方，短视频动作在右侧，故事操作靠下。",
+  "when": "媒体占据主要视口且需要随时操作",
+  "rule": "为工具预留稳定边缘，集中编辑工具可排在底部，少量即时反馈可沿侧边排列。",
+  "except": "与字幕、系统手势区或折痕冲突时调整位置。",
+  "verify": "切换媒体和设备后主体可见，所有工具均可点到。",
+  "evidence": [
+    {
+      "id": "creator",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "creator",
+      "locator": "reviews/instagram-ios/scenes.json#creator",
+      "observation": "深色画布下方排列音频、文字、叠加、滤镜、编辑工具。 关闭按钮、音频标签、媒体容器、图标工具、项目缩略图、下一步按钮",
+      "sources": [
+        "S"
+      ]
+    },
+    {
+      "id": "reels",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "reels",
+      "locator": "reviews/instagram-ios/scenes.json#reels",
+      "observation": "首页进入全屏短视频，顶部切换 Reels 与好友，右侧动作带计数，下方署名、音频和底栏。 分段标题、头像堆叠、点赞按钮、操作计数、更多操作、关注按钮、文案折叠、音频封面、底部导航、底部面板",
+      "sources": [
+        "S",
+        "F"
+      ]
+    },
+    {
+      "id": "story",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "story",
+      "locator": "reviews/instagram-ios/scenes.json#story",
+      "observation": "故事媒体上叠问题贴纸，底部有查看、精选、提及、发送等操作。 进度条、头像、关闭按钮、问题贴纸、文本框、故事回复气泡、底部工具栏、贴纸预览",
+      "sources": [
+        "S",
+        "B"
+      ]
+    }
+  ]
+}

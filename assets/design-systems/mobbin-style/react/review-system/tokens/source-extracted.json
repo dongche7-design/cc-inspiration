@@ -1,0 +1,4753 @@
+{
+  "sourceUrl": "https://mobbin.com/",
+  "capturedDate": "2026-12-03",
+  "scope": "public marketing homepage only; excludes /sites wrapper and /discover UI",
+  "evidenceMethod": "Public server-rendered HTML + linked CSS; native incognito screenshot; independent browser confirmed final URL. Exact values are CSS declarations and class bindings, not live computed-style measurements.",
+  "screenshot": {
+    "width": 3346,
+    "height": 2158,
+    "format": "JPEG"
+  },
+  "colorRoles": {
+    "--background-primary": {
+      "raw": "var(--neutral-0)",
+      "resolvedHsl": "0 0% 100%",
+      "hex": "#FFFFFF",
+      "source": ".light / :root --background-primary",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--background-secondary": {
+      "raw": "var(--opacity-black-6)",
+      "resolvedHsl": "0 0% 25% / 6%",
+      "hex": "#4040400F",
+      "source": ".light / :root --background-secondary",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--background-tertiary": {
+      "raw": "var(--opacity-black-8)",
+      "resolvedHsl": "0 0% 25% / 8%",
+      "hex": "#40404014",
+      "source": ".light / :root --background-tertiary",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--background-inverse": {
+      "raw": "var(--neutral-100)",
+      "resolvedHsl": "0 0% 8%",
+      "hex": "#141414",
+      "source": ".light / :root --background-inverse",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--background-inverse-hover": {
+      "raw": "var(--neutral-90)",
+      "resolvedHsl": "0 0% 15%",
+      "hex": "#262626",
+      "source": ".light / :root --background-inverse-hover",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--text-primary": {
+      "raw": "var(--neutral-100)",
+      "resolvedHsl": "0 0% 8%",
+      "hex": "#141414",
+      "source": ".light / :root --text-primary",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--text-secondary": {
+      "raw": "var(--neutral-60)",
+      "resolvedHsl": "0 0% 44%",
+      "hex": "#707070",
+      "source": ".light / :root --text-secondary",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--text-tertiary": {
+      "raw": "var(--neutral-50)",
+      "resolvedHsl": "0 0% 53%",
+      "hex": "#878787",
+      "source": ".light / :root --text-tertiary",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--text-inverse": {
+      "raw": "var(--neutral-0)",
+      "resolvedHsl": "0 0% 100%",
+      "hex": "#FFFFFF",
+      "source": ".light / :root --text-inverse",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--border-secondary": {
+      "raw": "var(--opacity-black-8)",
+      "resolvedHsl": "0 0% 25% / 8%",
+      "hex": "#40404014",
+      "source": ".light / :root --border-secondary",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--background-brand": {
+      "raw": "var(--blue-70)",
+      "resolvedHsl": "216 100% 50%",
+      "hex": "#0066FF",
+      "source": ".light / :root --background-brand",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--text-link-primary": {
+      "raw": "var(--blue-70)",
+      "resolvedHsl": "216 100% 50%",
+      "hex": "#0066FF",
+      "source": ".light / :root --text-link-primary",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    },
+    "--border-focus": {
+      "raw": "var(--neutral-100)",
+      "resolvedHsl": "0 0% 8%",
+      "hex": "#141414",
+      "source": ".light / :root --border-focus",
+      "status": "CSS declaration; HTML class bindings are recorded separately, not a computed DOM measurement"
+    }
+  },
+  "marketingTokensBase": {
+    "--mk-hero-title-size-sm": "44px",
+    "--mk-hero-title-leading-sm": "48px",
+    "--mk-hero-title-weight-sm": "652",
+    "--mk-hero-title-tracking-sm": "-.4px",
+    "--mk-hero-title-size-md": "60px",
+    "--mk-hero-title-leading-md": "60px",
+    "--mk-hero-title-weight-md": "652",
+    "--mk-hero-title-tracking-md": "-.6px",
+    "--mk-hero-title-size-lg": "80px",
+    "--mk-hero-title-leading-lg": "80px",
+    "--mk-hero-title-weight-lg": "652",
+    "--mk-hero-title-tracking-lg": "-.6px",
+    "--mk-section-title-size-sm": "32px",
+    "--mk-section-title-leading-sm": "36px",
+    "--mk-section-title-weight-sm": "652",
+    "--mk-section-title-tracking-sm": "0px",
+    "--mk-section-title-size-md": "44px",
+    "--mk-section-title-leading-md": "48px",
+    "--mk-section-title-weight-md": "652",
+    "--mk-section-title-tracking-md": "-.4px",
+    "--mk-section-title-size-lg": "44px",
+    "--mk-section-title-leading-lg": "48px",
+    "--mk-section-title-weight-lg": "652",
+    "--mk-section-title-tracking-lg": "-.4px",
+    "--mk-cta-title-size-sm": "32px",
+    "--mk-cta-title-leading-sm": "36px",
+    "--mk-cta-title-weight-sm": "652",
+    "--mk-cta-title-tracking-sm": "0px",
+    "--mk-cta-title-size-md": "44px",
+    "--mk-cta-title-leading-md": "48px",
+    "--mk-cta-title-weight-md": "652",
+    "--mk-cta-title-tracking-md": "-.4px",
+    "--mk-cta-title-size-lg": "60px",
+    "--mk-cta-title-leading-lg": "60px",
+    "--mk-cta-title-weight-lg": "652",
+    "--mk-cta-title-tracking-lg": "-.6px",
+    "--mk-card-title-size-sm": "20px",
+    "--mk-card-title-leading-sm": "26px",
+    "--mk-card-title-weight-sm": "600",
+    "--mk-card-title-tracking-sm": "0px",
+    "--mk-card-title-size-md": "24px",
+    "--mk-card-title-leading-md": "30px",
+    "--mk-card-title-weight-md": "652",
+    "--mk-card-title-tracking-md": "0px",
+    "--mk-card-title-size-lg": "24px",
+    "--mk-card-title-leading-lg": "30px",
+    "--mk-card-title-weight-lg": "652",
+    "--mk-card-title-tracking-lg": "0px",
+    "--mk-hero-subtitle-size-sm": "20px",
+    "--mk-hero-subtitle-leading-sm": "26px",
+    "--mk-hero-subtitle-weight-sm": "440",
+    "--mk-hero-subtitle-tracking-sm": "0px",
+    "--mk-hero-subtitle-size-md": "20px",
+    "--mk-hero-subtitle-leading-md": "26px",
+    "--mk-hero-subtitle-weight-md": "440",
+    "--mk-hero-subtitle-tracking-md": "0px",
+    "--mk-hero-subtitle-size-lg": "20px",
+    "--mk-hero-subtitle-leading-lg": "26px",
+    "--mk-hero-subtitle-weight-lg": "440",
+    "--mk-hero-subtitle-tracking-lg": "0px",
+    "--mk-section-subtitle-size-sm": "16px",
+    "--mk-section-subtitle-leading-sm": "22px",
+    "--mk-section-subtitle-weight-sm": "456",
+    "--mk-section-subtitle-tracking-sm": ".2px",
+    "--mk-section-subtitle-size-md": "16px",
+    "--mk-section-subtitle-leading-md": "22px",
+    "--mk-section-subtitle-weight-md": "456",
+    "--mk-section-subtitle-tracking-md": ".2px",
+    "--mk-section-subtitle-size-lg": "16px",
+    "--mk-section-subtitle-leading-lg": "22px",
+    "--mk-section-subtitle-weight-lg": "456",
+    "--mk-section-subtitle-tracking-lg": ".2px",
+    "--mk-hero-top-sm": "128px",
+    "--mk-hero-top-md": "160px",
+    "--mk-hero-top-lg": "200px",
+    "--mk-hero-bottom-sm": "40px",
+    "--mk-hero-bottom-md": "64px",
+    "--mk-hero-bottom-lg": "80px",
+    "--mk-hero-heading-sm": "24px",
+    "--mk-hero-heading-md": "32px",
+    "--mk-hero-heading-lg": "40px",
+    "--mk-cta-row-sm": "40px",
+    "--mk-cta-row-md": "64px",
+    "--mk-cta-row-lg": "64px",
+    "--mk-cta-heading-sm": "20px",
+    "--mk-cta-heading-md": "32px",
+    "--mk-cta-heading-lg": "32px",
+    "--mk-section-sm": "80px",
+    "--mk-section-md": "120px",
+    "--mk-section-lg": "160px",
+    "--mk-section-content-sm": "40px",
+    "--mk-section-content-md": "64px",
+    "--mk-section-content-lg": "80px",
+    "--mk-heading-sm": "20px",
+    "--mk-heading-md": "20px",
+    "--mk-heading-lg": "20px",
+    "--mk-final-cta-sm": "128px",
+    "--mk-final-cta-md": "160px",
+    "--mk-final-cta-lg": "200px",
+    "--mk-card-radius": "24px",
+    "--mk-hero-title-size": "var(--mk-hero-title-size-sm)",
+    "--mk-hero-title-leading": "var(--mk-hero-title-leading-sm)",
+    "--mk-hero-title-weight": "var(--mk-hero-title-weight-sm)",
+    "--mk-hero-title-tracking": "var(--mk-hero-title-tracking-sm)",
+    "--mk-section-title-size": "var(--mk-section-title-size-sm)",
+    "--mk-section-title-leading": "var(--mk-section-title-leading-sm)",
+    "--mk-section-title-weight": "var(--mk-section-title-weight-sm)",
+    "--mk-section-title-tracking": "var(--mk-section-title-tracking-sm)",
+    "--mk-cta-title-size": "var(--mk-cta-title-size-sm)",
+    "--mk-cta-title-leading": "var(--mk-cta-title-leading-sm)",
+    "--mk-cta-title-weight": "var(--mk-cta-title-weight-sm)",
+    "--mk-cta-title-tracking": "var(--mk-cta-title-tracking-sm)",
+    "--mk-card-title-size": "var(--mk-card-title-size-sm)",
+    "--mk-card-title-leading": "var(--mk-card-title-leading-sm)",
+    "--mk-card-title-weight": "var(--mk-card-title-weight-sm)",
+    "--mk-card-title-tracking": "var(--mk-card-title-tracking-sm)",
+    "--mk-hero-subtitle-size": "var(--mk-hero-subtitle-size-sm)",
+    "--mk-hero-subtitle-leading": "var(--mk-hero-subtitle-leading-sm)",
+    "--mk-hero-subtitle-weight": "var(--mk-hero-subtitle-weight-sm)",
+    "--mk-hero-subtitle-tracking": "var(--mk-hero-subtitle-tracking-sm)",
+    "--mk-section-subtitle-size": "var(--mk-section-subtitle-size-sm)",
+    "--mk-section-subtitle-leading": "var(--mk-section-subtitle-leading-sm)",
+    "--mk-section-subtitle-weight": "var(--mk-section-subtitle-weight-sm)",
+    "--mk-section-subtitle-tracking": "var(--mk-section-subtitle-tracking-sm)",
+    "--mk-hero-top": "var(--mk-hero-top-sm)",
+    "--mk-hero-bottom": "var(--mk-hero-bottom-sm)",
+    "--mk-hero-heading": "var(--mk-hero-heading-sm)",
+    "--mk-cta-row": "var(--mk-cta-row-sm)",
+    "--mk-cta-heading": "var(--mk-cta-heading-sm)",
+    "--mk-section": "var(--mk-section-sm)",
+    "--mk-section-content": "var(--mk-section-content-sm)",
+    "--mk-heading": "var(--mk-heading-sm)",
+    "--mk-final-cta": "var(--mk-final-cta-sm)"
+  },
+  "responsiveMarketingOverrides": [
+    {
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "body": "--mk-hero-title-size:var(--mk-hero-title-size-md);--mk-hero-title-leading:var(--mk-hero-title-leading-md);--mk-hero-title-weight:var(--mk-hero-title-weight-md);--mk-hero-title-tracking:var(--mk-hero-title-tracking-md);--mk-section-title-size:var(--mk-section-title-size-md);--mk-section-title-leading:var(--mk-section-title-leading-md);--mk-section-title-weight:var(--mk-section-title-weight-md);--mk-section-title-tracking:var(--mk-section-title-tracking-md);--mk-cta-title-size:var(--mk-cta-title-size-md);--mk-cta-title-leading:var(--mk-cta-title-leading-md);--mk-cta-title-weight:var(--mk-cta-title-weight-md);--mk-cta-title-tracking:var(--mk-cta-title-tracking-md);--mk-card-title-size:var(--mk-card-title-size-md);--mk-card-title-leading:var(--mk-card-title-leading-md);--mk-card-title-weight:var(--mk-card-title-weight-md);--mk-card-title-tracking:var(--mk-card-title-tracking-md);--mk-hero-subtitle-size:var(--mk-hero-subtitle-size-md);--mk-hero-subtitle-leading:var(--mk-hero-subtitle-leading-md);--mk-hero-subtitle-weight:var(--mk-hero-subtitle-weight-md);--mk-hero-subtitle-tracking:var(--mk-hero-subtitle-tracking-md);--mk-section-subtitle-size:var(--mk-section-subtitle-size-md);--mk-section-subtitle-leading:var(--mk-section-subtitle-leading-md);--mk-section-subtitle-weight:var(--mk-section-subtitle-weight-md);--mk-section-subtitle-tracking:var(--mk-section-subtitle-tracking-md);--mk-hero-top:var(--mk-hero-top-md);--mk-hero-bottom:var(--mk-hero-bottom-md);--mk-hero-heading:var(--mk-hero-heading-md);--mk-cta-row:var(--mk-cta-row-md);--mk-cta-heading:var(--mk-cta-heading-md);--mk-section:var(--mk-section-md);--mk-section-content:var(--mk-section-content-md);--mk-heading:var(--mk-heading-md);--mk-final-cta:var(--mk-final-cta-md)",
+      "file": "style-1.css"
+    },
+    {
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "body": "--mk-hero-title-size:var(--mk-hero-title-size-lg);--mk-hero-title-leading:var(--mk-hero-title-leading-lg);--mk-hero-title-weight:var(--mk-hero-title-weight-lg);--mk-hero-title-tracking:var(--mk-hero-title-tracking-lg);--mk-section-title-size:var(--mk-section-title-size-lg);--mk-section-title-leading:var(--mk-section-title-leading-lg);--mk-section-title-weight:var(--mk-section-title-weight-lg);--mk-section-title-tracking:var(--mk-section-title-tracking-lg);--mk-cta-title-size:var(--mk-cta-title-size-lg);--mk-cta-title-leading:var(--mk-cta-title-leading-lg);--mk-cta-title-weight:var(--mk-cta-title-weight-lg);--mk-cta-title-tracking:var(--mk-cta-title-tracking-lg);--mk-card-title-size:var(--mk-card-title-size-lg);--mk-card-title-leading:var(--mk-card-title-leading-lg);--mk-card-title-weight:var(--mk-card-title-weight-lg);--mk-card-title-tracking:var(--mk-card-title-tracking-lg);--mk-hero-subtitle-size:var(--mk-hero-subtitle-size-lg);--mk-hero-subtitle-leading:var(--mk-hero-subtitle-leading-lg);--mk-hero-subtitle-weight:var(--mk-hero-subtitle-weight-lg);--mk-hero-subtitle-tracking:var(--mk-hero-subtitle-tracking-lg);--mk-section-subtitle-size:var(--mk-section-subtitle-size-lg);--mk-section-subtitle-leading:var(--mk-section-subtitle-leading-lg);--mk-section-subtitle-weight:var(--mk-section-subtitle-weight-lg);--mk-section-subtitle-tracking:var(--mk-section-subtitle-tracking-lg);--mk-hero-top:var(--mk-hero-top-lg);--mk-hero-bottom:var(--mk-hero-bottom-lg);--mk-hero-heading:var(--mk-hero-heading-lg);--mk-cta-row:var(--mk-cta-row-lg);--mk-cta-heading:var(--mk-cta-heading-lg);--mk-section:var(--mk-section-lg);--mk-section-content:var(--mk-section-content-lg);--mk-heading:var(--mk-heading-lg);--mk-final-cta:var(--mk-final-cta-lg)",
+      "file": "style-1.css"
+    }
+  ],
+  "typographyClasses": {
+    ".text-body": {
+      "css": "letter-spacing:.2px;font-size:16px;font-weight:456;line-height:22px",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".text-body-bold": {
+      "css": "letter-spacing:.2px;font-size:16px;font-weight:600;line-height:22px",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".text-caption": {
+      "css": "letter-spacing:.2px;font-size:12px;font-weight:456;line-height:16px",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".text-caption-bold": {
+      "css": "letter-spacing:.2px;font-size:12px;font-weight:600;line-height:16px",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".text-compact": {
+      "css": "letter-spacing:.2px;font-size:14px;font-weight:456;line-height:20px",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".text-compact-bold": {
+      "css": "letter-spacing:.2px;font-size:14px;font-weight:600;line-height:20px",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".text-feature": {
+      "css": "letter-spacing:0;font-size:20px;font-weight:440;line-height:26px",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".text-feature-bold": {
+      "css": "letter-spacing:0;font-size:20px;font-weight:600;line-height:26px",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".type-card-title": {
+      "css": "font-size:var(--mk-card-title-size);line-height:var(--mk-card-title-leading);font-weight:var(--mk-card-title-weight);letter-spacing:var(--mk-card-title-tracking)",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".type-cta-title": {
+      "css": "font-size:var(--mk-cta-title-size);line-height:var(--mk-cta-title-leading);font-weight:var(--mk-cta-title-weight);letter-spacing:var(--mk-cta-title-tracking)",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".type-hero-subtitle": {
+      "css": "font-size:var(--mk-hero-subtitle-size);line-height:var(--mk-hero-subtitle-leading);font-weight:var(--mk-hero-subtitle-weight);letter-spacing:var(--mk-hero-subtitle-tracking)",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".type-hero-title": {
+      "css": "font-size:var(--mk-hero-title-size);line-height:var(--mk-hero-title-leading);font-weight:var(--mk-hero-title-weight);letter-spacing:var(--mk-hero-title-tracking)",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".type-section-subtitle": {
+      "css": "font-size:var(--mk-section-subtitle-size);line-height:var(--mk-section-subtitle-leading);font-weight:var(--mk-section-subtitle-weight);letter-spacing:var(--mk-section-subtitle-tracking)",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    },
+    ".type-section-title": {
+      "css": "font-size:var(--mk-section-title-size);line-height:var(--mk-section-title-leading);font-weight:var(--mk-section-title-weight);letter-spacing:var(--mk-section-title-tracking)",
+      "source": "style-1.css",
+      "context": [
+        "@layer utilities"
+      ]
+    }
+  },
+  "allNonFrameworkDeclarations": [
+    {
+      "name": "--font-saans",
+      "value": "\"saans\", \"saans Fallback\"",
+      "selector": ".E1w5sW_variable",
+      "context": [],
+      "source": "style-0.css"
+    },
+    {
+      "name": "--spinner-animation-duration",
+      "value": ".8s",
+      "selector": ".F0aUUW_spinner",
+      "context": [],
+      "source": "style-0.css"
+    },
+    {
+      "name": "--mobile-header-height",
+      "value": "92px",
+      "selector": ".KHjLKa_header",
+      "context": [],
+      "source": "style-0.css"
+    },
+    {
+      "name": "--mobile-header-height",
+      "value": "68px",
+      "selector": ".KHjLKa_header[data-scrolled=true]",
+      "context": [],
+      "source": "style-0.css"
+    },
+    {
+      "name": "--logo-gap",
+      "value": "20px",
+      "selector": ".YCexTG_logos",
+      "context": [],
+      "source": "style-0.css"
+    },
+    {
+      "name": "--logo-gap",
+      "value": "28.8px",
+      "selector": ".YCexTG_logos",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-0.css"
+    },
+    {
+      "name": "--ease-out",
+      "value": "cubic-bezier(0, 0, .2, 1)",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--ease-in-out",
+      "value": "cubic-bezier(.4, 0, .2, 1)",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--aspect-video",
+      "value": "16 / 9",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--default-transition-duration",
+      "value": ".15s",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--default-transition-timing-function",
+      "value": "cubic-bezier(.4, 0, .2, 1)",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--default-font-family",
+      "value": "var(--font-saans,ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif)",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--default-font-feature-settings",
+      "value": "\"dlig\" on, \"ss07\" on, \"calt\" off",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--breakpoint-min-768",
+      "value": "768px",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--breakpoint-min-1728",
+      "value": "1728px",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--breakpoint-min-1920",
+      "value": "1920px",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--font-sans",
+      "value": "var(--font-saans,ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif)",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--font-serif",
+      "value": "\"Recital\", ui-serif, \"Iowan Old Style\", Georgia, \"Times New Roman\", serif",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--color-text-secondary",
+      "value": "hsl(var(--text-secondary))",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--color-background-primary",
+      "value": "hsl(var(--background-primary))",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--color-background-inverse",
+      "value": "hsl(var(--background-inverse))",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--color-border-secondary",
+      "value": "hsl(var(--border-secondary))",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--spacing-12",
+      "value": "12px",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--spacing-16",
+      "value": "16px",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-logo-inset",
+      "value": "var(--shadow-logo-inset-value)",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-dropdown",
+      "value": "var(--shadow-dropdown-value)",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--spacing-section",
+      "value": "var(--mk-section)",
+      "selector": ":root,:host",
+      "context": [
+        "@layer theme"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-0",
+      "value": "0 0% 100%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-5",
+      "value": "0 0% 96%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-10",
+      "value": "0 0% 93%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-20",
+      "value": "0 0% 86%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-30",
+      "value": "0 0% 76%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-40",
+      "value": "0 0% 68%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-50",
+      "value": "0 0% 53%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-60",
+      "value": "0 0% 44%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-70",
+      "value": "0 0% 36%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-80",
+      "value": "0 0% 25%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-90",
+      "value": "0 0% 15%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-95",
+      "value": "0 0% 12%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--neutral-100",
+      "value": "0 0% 8%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-100",
+      "value": "0 0% 15% / 100%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-96",
+      "value": "0 0% 15% / 96%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-88",
+      "value": "0 0% 15% / 88%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-64",
+      "value": "0 0% 15% / 64%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-48",
+      "value": "0 0% 15% / 48%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-32",
+      "value": "0 0% 15% / 32%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-24",
+      "value": "0 0% 25% / 24%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-16",
+      "value": "0 0% 25% / 16%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-12",
+      "value": "0 0% 25% / 12%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-10",
+      "value": "0 0% 25% / 10%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-8",
+      "value": "0 0% 25% / 8%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-6",
+      "value": "0 0% 25% / 6%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-black-4",
+      "value": "0 0% 25% / 4%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-100",
+      "value": "0 0% 93% / 100%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-96",
+      "value": "0 0% 93% / 96%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-88",
+      "value": "0 0% 93% / 88%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-64",
+      "value": "0 0% 93% / 64%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-48",
+      "value": "0 0% 93% / 48%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-32",
+      "value": "0 0% 93% / 32%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-24",
+      "value": "0 0% 93% / 24%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-16",
+      "value": "0 0% 93% / 16%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-12",
+      "value": "0 0% 93% / 12%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-10",
+      "value": "0 0% 93% / 10%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-8",
+      "value": "0 0% 93% / 8%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-6",
+      "value": "0 0% 93% / 6%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-gray-4",
+      "value": "0 0% 93% / 4%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-100",
+      "value": "0 0% 100% / 100%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-96",
+      "value": "0 0% 100% / 96%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-88",
+      "value": "0 0% 100% / 88%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-64",
+      "value": "0 0% 100% / 64%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-48",
+      "value": "0 0% 100% / 48%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-32",
+      "value": "0 0% 100% / 32%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-24",
+      "value": "0 0% 100% / 24%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-16",
+      "value": "0 0% 100% / 16%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-12",
+      "value": "0 0% 100% / 12%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-10",
+      "value": "0 0% 100% / 10%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-8",
+      "value": "0 0% 100% / 8%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-6",
+      "value": "0 0% 100% / 6%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--opacity-white-4",
+      "value": "0 0% 100% / 4%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-5",
+      "value": "16 100% 96%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-10",
+      "value": "17 100% 92%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-20",
+      "value": "18 100% 85%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-30",
+      "value": "18 100% 74%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-40",
+      "value": "18 100% 65%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-50",
+      "value": "18 100% 52%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-60",
+      "value": "18 100% 44%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-70",
+      "value": "12 96% 41%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-80",
+      "value": "9 100% 34%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-90",
+      "value": "8 100% 21%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--red-95",
+      "value": "8 100% 17%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-5",
+      "value": "53 100% 88%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-10",
+      "value": "47 100% 83%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-20",
+      "value": "49 100% 66%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-30",
+      "value": "48 100% 50%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-40",
+      "value": "46 100% 46%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-50",
+      "value": "42 100% 39%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-60",
+      "value": "36 100% 33%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-70",
+      "value": "34 100% 27%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-80",
+      "value": "30 100% 20%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-90",
+      "value": "24 100% 12%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--yellow-95",
+      "value": "21 100% 10%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-5",
+      "value": "97 100% 94%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-10",
+      "value": "94 89% 82%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-20",
+      "value": "94 92% 72%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-30",
+      "value": "94 78% 61%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-40",
+      "value": "95 68% 52%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-50",
+      "value": "96 83% 41%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-60",
+      "value": "103 79% 35%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-70",
+      "value": "107 88% 26%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-80",
+      "value": "113 100% 18%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-90",
+      "value": "120 100% 13%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--green-95",
+      "value": "120 100% 9%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-5",
+      "value": "205 100% 96%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-10",
+      "value": "206 100% 92%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-20",
+      "value": "206 100% 84%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-30",
+      "value": "206 100% 74%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-40",
+      "value": "206 100% 65%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-50",
+      "value": "208 100% 53%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-60",
+      "value": "212 100% 50%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-70",
+      "value": "216 100% 50%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-80",
+      "value": "222 100% 47%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-90",
+      "value": "226 100% 35%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blue-95",
+      "value": "227 100% 29%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-5",
+      "value": "279 100% 97%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-10",
+      "value": "279 100% 94%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-20",
+      "value": "280 100% 87%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-30",
+      "value": "280 100% 79%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-40",
+      "value": "280 97% 72%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-50",
+      "value": "280 62% 56%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-60",
+      "value": "280 56% 49%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-70",
+      "value": "275 69% 49%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-80",
+      "value": "275 81% 41%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-90",
+      "value": "275 100% 30%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--purple-95",
+      "value": "275 100% 24%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-primary",
+      "value": "var(--neutral-0)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-secondary",
+      "value": "var(--neutral-40)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-tertiary",
+      "value": "var(--neutral-50)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-inverse",
+      "value": "var(--neutral-100)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-disabled",
+      "value": "var(--opacity-gray-48)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-on-disabled",
+      "value": "var(--opacity-gray-64)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-negative",
+      "value": "var(--red-50)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-disabled",
+      "value": "var(--opacity-gray-8)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-primary",
+      "value": "var(--opacity-black-88)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-primary-hover",
+      "value": "var(--opacity-gray-8)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-secondary",
+      "value": "var(--opacity-gray-8)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-secondary-hover",
+      "value": "var(--opacity-gray-16)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-tertiary",
+      "value": "var(--opacity-gray-16)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-tertiary-hover",
+      "value": "var(--opacity-gray-24)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-quaternary",
+      "value": "var(--opacity-gray-24)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-inverse",
+      "value": "var(--opacity-white-96)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-inverse-hover",
+      "value": "var(--opacity-white-88)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-primary-inverse",
+      "value": "var(--opacity-black-48)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-primary-inverse-hover",
+      "value": "var(--opacity-black-64)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-badge",
+      "value": "0 0% 45% / 56%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-cell-button",
+      "value": "0 0% 46% / 48%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-cell-button-hover",
+      "value": "0 0% 46% / 56%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-marketing-menu",
+      "value": "0 0% 93% / 72%",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-divider",
+      "value": "var(--opacity-gray-8)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-border-disabled",
+      "value": "var(--opacity-gray-8)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-border-primary",
+      "value": "var(--opacity-gray-88)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-border-primary-hover",
+      "value": "var(--opacity-gray-100)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-border-secondary",
+      "value": "var(--opacity-gray-8)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-border-secondary-hover",
+      "value": "var(--opacity-gray-16)",
+      "selector": ":root",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-value",
+      "value": "0 12px 80px #00000029",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-image-inset-value",
+      "value": "inset 0 0 0 .5px #0000001a",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-logo-inset-value",
+      "value": "inset 0 0 0 .5px #0000001a",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-dropdown-value",
+      "value": "0 8px 24px #0000001f",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-primary",
+      "value": "var(--neutral-100)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-secondary",
+      "value": "var(--neutral-60)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-tertiary",
+      "value": "var(--neutral-50)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-inverse",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-brand",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-disabled",
+      "value": "var(--neutral-40)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-faded-tertiary",
+      "value": "0 0% 0% / 47%",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-disabled",
+      "value": "var(--neutral-40)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-link-primary",
+      "value": "var(--blue-70)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-link-primary-hover",
+      "value": "var(--blue-60)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-link-secondary",
+      "value": "var(--neutral-100)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-link-secondary-hover",
+      "value": "var(--neutral-90)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-positive",
+      "value": "var(--green-70)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-positive",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-warning",
+      "value": "var(--yellow-70)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-warning",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-negative",
+      "value": "var(--red-70)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-negative-primary",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-negative-secondary",
+      "value": "var(--red-70)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-disabled",
+      "value": "var(--opacity-black-8)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-modal",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-overlay",
+      "value": "0 0% 0% / 60%",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-cell-overlay",
+      "value": "0 0% 0% / 10%",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-primary",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-primary-hover",
+      "value": "var(--opacity-black-6)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-secondary",
+      "value": "var(--opacity-black-6)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-secondary-hover",
+      "value": "var(--opacity-black-10)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-tertiary",
+      "value": "var(--opacity-black-8)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-tertiary-hover",
+      "value": "var(--opacity-black-12)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-quaternary",
+      "value": "var(--opacity-black-16)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-inverse",
+      "value": "var(--neutral-100)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-inverse-hover",
+      "value": "var(--neutral-90)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-brand",
+      "value": "var(--blue-70)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-brand-hover",
+      "value": "var(--blue-80)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-positive",
+      "value": "var(--green-60)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-warning",
+      "value": "var(--yellow-60)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-primary",
+      "value": "var(--red-60)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-primary-hover",
+      "value": "var(--red-70)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-secondary",
+      "value": "var(--red-10)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-secondary-hover",
+      "value": "var(--red-20)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-ghost",
+      "value": "0 0% 100% / 0%",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-ghost-hover",
+      "value": "var(--red-10)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--divider",
+      "value": "var(--opacity-black-6)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-inverse",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-brand",
+      "value": "var(--blue-70)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-disabled",
+      "value": "var(--opacity-black-8)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-focus",
+      "value": "var(--neutral-100)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-primary",
+      "value": "var(--neutral-100)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-primary-hover",
+      "value": "var(--neutral-90)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-secondary",
+      "value": "var(--opacity-black-8)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-secondary-hover",
+      "value": "var(--opacity-black-16)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-tertiary",
+      "value": "var(--opacity-black-16)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-tertiary-hover",
+      "value": "var(--opacity-black-24)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-positive",
+      "value": "var(--green-60)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-warning",
+      "value": "var(--yellow-60)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-negative",
+      "value": "var(--red-60)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-unique-on-coachmark",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-unique-on-tooltip",
+      "value": "var(--neutral-0)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-coachmark",
+      "value": "var(--opacity-black-88)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-tooltip",
+      "value": "var(--opacity-black-88)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-tooltip-shortcut",
+      "value": "var(--opacity-white-10)",
+      "selector": ".light",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-value",
+      "value": "0 12px 80px #00000029",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-image-inset-value",
+      "value": "inset 0 0 0 .5px #ffffff29",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-logo-inset-value",
+      "value": "inset 0 0 0 .5px #ffffff29",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--shadow-dropdown-value",
+      "value": "0 8px 24px #0000007a",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-primary",
+      "value": "var(--neutral-0)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-secondary",
+      "value": "var(--neutral-40)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-tertiary",
+      "value": "var(--neutral-50)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-inverse",
+      "value": "var(--neutral-100)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-brand",
+      "value": "var(--neutral-0)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-disabled",
+      "value": "var(--neutral-60)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-faded-tertiary",
+      "value": "0 0% 100% / 53%",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-disabled",
+      "value": "var(--neutral-60)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-link-primary",
+      "value": "var(--blue-50)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-link-primary-hover",
+      "value": "var(--blue-60)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-link-secondary",
+      "value": "var(--neutral-0)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-link-secondary-hover",
+      "value": "var(--neutral-10)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-positive",
+      "value": "var(--green-40)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-positive",
+      "value": "var(--neutral-100)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-warning",
+      "value": "var(--yellow-40)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-warning",
+      "value": "var(--neutral-100)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-negative",
+      "value": "var(--red-40)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-negative-primary",
+      "value": "var(--neutral-100)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--text-on-negative-secondary",
+      "value": "var(--red-70)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-disabled",
+      "value": "var(--opacity-white-8)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-modal",
+      "value": "var(--neutral-95)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-overlay",
+      "value": "0 0% 0% / 80%",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-cell-overlay",
+      "value": "0 0% 0% / 10%",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-primary",
+      "value": "var(--neutral-100)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-primary-hover",
+      "value": "var(--opacity-white-6)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-secondary",
+      "value": "var(--opacity-white-6)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-secondary-hover",
+      "value": "var(--opacity-white-10)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-tertiary",
+      "value": "var(--opacity-white-8)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-tertiary-hover",
+      "value": "var(--opacity-white-12)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-quaternary",
+      "value": "var(--opacity-white-16)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-inverse",
+      "value": "var(--neutral-0)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-inverse-hover",
+      "value": "var(--neutral-10)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-brand",
+      "value": "var(--blue-70)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-brand-hover",
+      "value": "var(--blue-60)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-positive",
+      "value": "var(--green-40)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-warning",
+      "value": "var(--yellow-30)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-primary",
+      "value": "var(--red-50)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-primary-hover",
+      "value": "var(--red-60)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-secondary",
+      "value": "var(--red-10)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-secondary-hover",
+      "value": "var(--red-20)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-ghost",
+      "value": "0 0% 100% / 0%",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--background-negative-ghost-hover",
+      "value": "var(--red-95)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--divider",
+      "value": "var(--opacity-white-6)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-inverse",
+      "value": "var(--neutral-100)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-brand",
+      "value": "var(--blue-70)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-disabled",
+      "value": "var(--opacity-white-8)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-focus",
+      "value": "var(--neutral-0)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-primary",
+      "value": "var(--neutral-0)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-primary-hover",
+      "value": "var(--neutral-10)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-secondary",
+      "value": "var(--opacity-white-8)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-secondary-hover",
+      "value": "var(--opacity-white-16)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-tertiary",
+      "value": "var(--opacity-white-16)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-tertiary-hover",
+      "value": "var(--opacity-white-24)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-positive",
+      "value": "var(--green-40)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-warning",
+      "value": "var(--yellow-40)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-negative",
+      "value": "var(--red-40)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-unique-on-coachmark",
+      "value": "var(--neutral-100)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-text-unique-on-tooltip",
+      "value": "var(--neutral-100)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-coachmark",
+      "value": "var(--opacity-white-96)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-tooltip",
+      "value": "var(--opacity-white-96)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--glass-background-unique-tooltip-shortcut",
+      "value": "var(--opacity-black-10)",
+      "selector": ".dark",
+      "context": [
+        "@layer base"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-radius",
+      "value": "12.22% / 5.65%",
+      "selector": ".mobile-screen-border-radius",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--border-radius",
+      "value": "8px",
+      "selector": ".web-screen-border-radius",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blog-nav-height",
+      "value": "62px",
+      "selector": ".\\[--blog-nav-height\\:62px\\]",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--container-x-padding",
+      "value": "20px",
+      "selector": ".\\[--container-x-padding\\:20px\\]",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "32px",
+      "selector": ".\\[--grid-row-gap\\:32px\\]",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "40px",
+      "selector": ".\\[--grid-row-gap\\:40px\\]",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "64px",
+      "selector": ".\\[--grid-row-gap\\:64px\\]",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "80px",
+      "selector": ".\\[--grid-row-gap\\:80px\\]",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "var(--mk-hero-heading)",
+      "selector": ".\\[--grid-row-gap\\:var\\(--mk-hero-heading\\)\\]",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--label-w",
+      "value": "190px",
+      "selector": ".\\[--label-w\\:190px\\]",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "var(--mk-section-content)",
+      "selector": ".section-content-gap",
+      "context": [
+        "@layer utilities"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--container-x-padding",
+      "value": "24px",
+      "selector": ".min-720\\:\\[--container-x-padding\\:24px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:720px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "40px",
+      "selector": ".min-768\\:\\[--grid-row-gap\\:40px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "64px",
+      "selector": ".min-768\\:\\[--grid-row-gap\\:64px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "120px",
+      "selector": ".min-768\\:\\[--grid-row-gap\\:120px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "40px",
+      "selector": ".min-1200\\:\\[--grid-row-gap\\:40px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "80px",
+      "selector": ".min-1200\\:\\[--grid-row-gap\\:80px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "120px",
+      "selector": ".min-1200\\:\\[--grid-row-gap\\:120px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--grid-row-gap",
+      "value": "160px",
+      "selector": ".min-1200\\:\\[--grid-row-gap\\:160px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--container-x-padding",
+      "value": "32px",
+      "selector": ".min-1280\\:\\[--container-x-padding\\:32px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:1280px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--container-x-padding",
+      "value": "80px",
+      "selector": ".min-1536\\:\\[--container-x-padding\\:80px\\]",
+      "context": [
+        "@layer utilities",
+        "@media (min-width:1536px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--label-w",
+      "value": "0px",
+      "selector": ".\\@max-\\[600px\\]\\:\\[--label-w\\:0px\\]",
+      "context": [
+        "@layer utilities",
+        "@container not (min-width:600px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--blog-page-background",
+      "value": "var(--blog-page-color,var(--color-background-primary))",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-size-sm",
+      "value": "44px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-leading-sm",
+      "value": "48px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-weight-sm",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-tracking-sm",
+      "value": "-.4px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-size-md",
+      "value": "60px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-leading-md",
+      "value": "60px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-weight-md",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-tracking-md",
+      "value": "-.6px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-size-lg",
+      "value": "80px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-leading-lg",
+      "value": "80px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-weight-lg",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-tracking-lg",
+      "value": "-.6px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-size-sm",
+      "value": "32px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-leading-sm",
+      "value": "36px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-weight-sm",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-tracking-sm",
+      "value": "0px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-size-md",
+      "value": "44px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-leading-md",
+      "value": "48px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-weight-md",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-tracking-md",
+      "value": "-.4px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-size-lg",
+      "value": "44px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-leading-lg",
+      "value": "48px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-weight-lg",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-tracking-lg",
+      "value": "-.4px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-size-sm",
+      "value": "32px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-leading-sm",
+      "value": "36px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-weight-sm",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-tracking-sm",
+      "value": "0px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-size-md",
+      "value": "44px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-leading-md",
+      "value": "48px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-weight-md",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-tracking-md",
+      "value": "-.4px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-size-lg",
+      "value": "60px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-leading-lg",
+      "value": "60px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-weight-lg",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-tracking-lg",
+      "value": "-.6px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-size-sm",
+      "value": "20px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-leading-sm",
+      "value": "26px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-weight-sm",
+      "value": "600",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-tracking-sm",
+      "value": "0px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-size-md",
+      "value": "24px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-leading-md",
+      "value": "30px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-weight-md",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-tracking-md",
+      "value": "0px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-size-lg",
+      "value": "24px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-leading-lg",
+      "value": "30px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-weight-lg",
+      "value": "652",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-tracking-lg",
+      "value": "0px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-size-sm",
+      "value": "20px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-leading-sm",
+      "value": "26px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-weight-sm",
+      "value": "440",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-tracking-sm",
+      "value": "0px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-size-md",
+      "value": "20px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-leading-md",
+      "value": "26px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-weight-md",
+      "value": "440",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-tracking-md",
+      "value": "0px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-size-lg",
+      "value": "20px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-leading-lg",
+      "value": "26px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-weight-lg",
+      "value": "440",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-tracking-lg",
+      "value": "0px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-size-sm",
+      "value": "16px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-leading-sm",
+      "value": "22px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-weight-sm",
+      "value": "456",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-tracking-sm",
+      "value": ".2px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-size-md",
+      "value": "16px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-leading-md",
+      "value": "22px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-weight-md",
+      "value": "456",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-tracking-md",
+      "value": ".2px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-size-lg",
+      "value": "16px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-leading-lg",
+      "value": "22px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-weight-lg",
+      "value": "456",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-tracking-lg",
+      "value": ".2px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-top-sm",
+      "value": "128px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-top-md",
+      "value": "160px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-top-lg",
+      "value": "200px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-bottom-sm",
+      "value": "40px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-bottom-md",
+      "value": "64px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-bottom-lg",
+      "value": "80px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-heading-sm",
+      "value": "24px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-heading-md",
+      "value": "32px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-heading-lg",
+      "value": "40px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-row-sm",
+      "value": "40px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-row-md",
+      "value": "64px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-row-lg",
+      "value": "64px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-heading-sm",
+      "value": "20px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-heading-md",
+      "value": "32px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-heading-lg",
+      "value": "32px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-sm",
+      "value": "80px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-md",
+      "value": "120px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-lg",
+      "value": "160px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-content-sm",
+      "value": "40px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-content-md",
+      "value": "64px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-content-lg",
+      "value": "80px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-heading-sm",
+      "value": "20px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-heading-md",
+      "value": "20px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-heading-lg",
+      "value": "20px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-final-cta-sm",
+      "value": "128px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-final-cta-md",
+      "value": "160px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-final-cta-lg",
+      "value": "200px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-radius",
+      "value": "24px",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-size",
+      "value": "var(--mk-hero-title-size-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-leading",
+      "value": "var(--mk-hero-title-leading-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-weight",
+      "value": "var(--mk-hero-title-weight-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-tracking",
+      "value": "var(--mk-hero-title-tracking-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-size",
+      "value": "var(--mk-section-title-size-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-leading",
+      "value": "var(--mk-section-title-leading-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-weight",
+      "value": "var(--mk-section-title-weight-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-tracking",
+      "value": "var(--mk-section-title-tracking-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-size",
+      "value": "var(--mk-cta-title-size-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-leading",
+      "value": "var(--mk-cta-title-leading-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-weight",
+      "value": "var(--mk-cta-title-weight-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-tracking",
+      "value": "var(--mk-cta-title-tracking-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-size",
+      "value": "var(--mk-card-title-size-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-leading",
+      "value": "var(--mk-card-title-leading-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-weight",
+      "value": "var(--mk-card-title-weight-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-tracking",
+      "value": "var(--mk-card-title-tracking-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-size",
+      "value": "var(--mk-hero-subtitle-size-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-leading",
+      "value": "var(--mk-hero-subtitle-leading-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-weight",
+      "value": "var(--mk-hero-subtitle-weight-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-tracking",
+      "value": "var(--mk-hero-subtitle-tracking-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-size",
+      "value": "var(--mk-section-subtitle-size-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-leading",
+      "value": "var(--mk-section-subtitle-leading-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-weight",
+      "value": "var(--mk-section-subtitle-weight-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-tracking",
+      "value": "var(--mk-section-subtitle-tracking-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-top",
+      "value": "var(--mk-hero-top-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-bottom",
+      "value": "var(--mk-hero-bottom-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-heading",
+      "value": "var(--mk-hero-heading-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-row",
+      "value": "var(--mk-cta-row-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-heading",
+      "value": "var(--mk-cta-heading-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section",
+      "value": "var(--mk-section-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-content",
+      "value": "var(--mk-section-content-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-heading",
+      "value": "var(--mk-heading-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-final-cta",
+      "value": "var(--mk-final-cta-sm)",
+      "selector": ":root",
+      "context": [],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-size",
+      "value": "var(--mk-hero-title-size-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-leading",
+      "value": "var(--mk-hero-title-leading-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-weight",
+      "value": "var(--mk-hero-title-weight-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-tracking",
+      "value": "var(--mk-hero-title-tracking-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-size",
+      "value": "var(--mk-section-title-size-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-leading",
+      "value": "var(--mk-section-title-leading-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-weight",
+      "value": "var(--mk-section-title-weight-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-tracking",
+      "value": "var(--mk-section-title-tracking-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-size",
+      "value": "var(--mk-cta-title-size-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-leading",
+      "value": "var(--mk-cta-title-leading-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-weight",
+      "value": "var(--mk-cta-title-weight-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-tracking",
+      "value": "var(--mk-cta-title-tracking-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-size",
+      "value": "var(--mk-card-title-size-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-leading",
+      "value": "var(--mk-card-title-leading-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-weight",
+      "value": "var(--mk-card-title-weight-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-tracking",
+      "value": "var(--mk-card-title-tracking-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-size",
+      "value": "var(--mk-hero-subtitle-size-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-leading",
+      "value": "var(--mk-hero-subtitle-leading-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-weight",
+      "value": "var(--mk-hero-subtitle-weight-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-tracking",
+      "value": "var(--mk-hero-subtitle-tracking-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-size",
+      "value": "var(--mk-section-subtitle-size-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-leading",
+      "value": "var(--mk-section-subtitle-leading-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-weight",
+      "value": "var(--mk-section-subtitle-weight-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-tracking",
+      "value": "var(--mk-section-subtitle-tracking-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-top",
+      "value": "var(--mk-hero-top-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-bottom",
+      "value": "var(--mk-hero-bottom-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-heading",
+      "value": "var(--mk-hero-heading-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-row",
+      "value": "var(--mk-cta-row-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-heading",
+      "value": "var(--mk-cta-heading-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section",
+      "value": "var(--mk-section-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-content",
+      "value": "var(--mk-section-content-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-heading",
+      "value": "var(--mk-heading-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-final-cta",
+      "value": "var(--mk-final-cta-md)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:768px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-size",
+      "value": "var(--mk-hero-title-size-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-leading",
+      "value": "var(--mk-hero-title-leading-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-weight",
+      "value": "var(--mk-hero-title-weight-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-title-tracking",
+      "value": "var(--mk-hero-title-tracking-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-size",
+      "value": "var(--mk-section-title-size-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-leading",
+      "value": "var(--mk-section-title-leading-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-weight",
+      "value": "var(--mk-section-title-weight-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-title-tracking",
+      "value": "var(--mk-section-title-tracking-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-size",
+      "value": "var(--mk-cta-title-size-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-leading",
+      "value": "var(--mk-cta-title-leading-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-weight",
+      "value": "var(--mk-cta-title-weight-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-title-tracking",
+      "value": "var(--mk-cta-title-tracking-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-size",
+      "value": "var(--mk-card-title-size-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-leading",
+      "value": "var(--mk-card-title-leading-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-weight",
+      "value": "var(--mk-card-title-weight-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-card-title-tracking",
+      "value": "var(--mk-card-title-tracking-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-size",
+      "value": "var(--mk-hero-subtitle-size-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-leading",
+      "value": "var(--mk-hero-subtitle-leading-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-weight",
+      "value": "var(--mk-hero-subtitle-weight-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-subtitle-tracking",
+      "value": "var(--mk-hero-subtitle-tracking-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-size",
+      "value": "var(--mk-section-subtitle-size-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-leading",
+      "value": "var(--mk-section-subtitle-leading-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-weight",
+      "value": "var(--mk-section-subtitle-weight-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-subtitle-tracking",
+      "value": "var(--mk-section-subtitle-tracking-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-top",
+      "value": "var(--mk-hero-top-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-bottom",
+      "value": "var(--mk-hero-bottom-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-hero-heading",
+      "value": "var(--mk-hero-heading-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-row",
+      "value": "var(--mk-cta-row-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-cta-heading",
+      "value": "var(--mk-cta-heading-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section",
+      "value": "var(--mk-section-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-section-content",
+      "value": "var(--mk-section-content-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-heading",
+      "value": "var(--mk-heading-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    },
+    {
+      "name": "--mk-final-cta",
+      "value": "var(--mk-final-cta-lg)",
+      "selector": ":root",
+      "context": [
+        "@media (min-width:1200px)"
+      ],
+      "source": "style-1.css"
+    }
+  ],
+  "heroActualRule": {
+    "fontSize": "min(var(--mk-hero-title-size), calc((100vw - 40px) / 9.5))",
+    "lineHeight": "1 !important",
+    "fontWeight": "var(--mk-hero-title-weight)",
+    "source": "h1 class bindings in page.html + matching utility in style-1.css",
+    "examplesDerivedFromCss": {
+      "375px": {
+        "fontSizePx": 35.2632,
+        "lineHeightPx": 35.2632
+      },
+      "768px": {
+        "fontSizePx": 60,
+        "lineHeightPx": 60
+      },
+      "1440px": {
+        "fontSizePx": 80,
+        "lineHeightPx": 80
+      }
+    }
+  },
+  "verificationLimits": [
+    "Native screenshot includes browser chrome; not a verified 1440x900 content viewport.",
+    "No controlled mobile screenshot or live computed styles obtained.",
+    "No user-visible homepage theme toggle observed; dark CSS also serves footer.",
+    "Hover/focus rules extracted from CSS; not a full interaction audit."
+  ]
+}

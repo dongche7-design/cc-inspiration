@@ -1,0 +1,34 @@
+{
+  "id": "CommentHistory",
+  "label": "评论记录",
+  "usage": "通过标签切换评论方向，在空内容区说明记录来源。",
+  "api": "",
+  "kind": "templates",
+  "scenario": "通过标签切换评论方向，在空内容区说明记录来源。",
+  "refs": [
+    "empty-history"
+  ],
+  "deps": [
+    "EmptyState",
+    "Tabs"
+  ],
+  "category": "个人主页",
+  "controls": {},
+  "exportName": "CommentHistory",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<CommentHistory />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function CommentHistory() {\n  const [active, select] = state(0)\n  return (\n    <div>\n      <h1 className=\"pad\">评论记录</h1>\n      <Tabs items={['我的评论', '对方的评论']} active={active} onSelect={select} />\n      <EmptyState\n        variant=\"comments\"\n        description={active ? '对方在你作品下的评论会显示在这里。' : undefined}\n      />\n    </div>\n  )\n}",
+  "bindings": [
+    "semantic.size.control",
+    "component.EmptyState.title",
+    "component.EmptyState.description",
+    "component.EmptyState.stroke"
+  ],
+  "key": "instagram-h5/templates/CommentHistory",
+  "thumb": "preview/CommentHistory.webp"
+}

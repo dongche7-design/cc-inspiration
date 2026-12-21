@@ -1,0 +1,44 @@
+{
+  "id": "toggle-count",
+  "group": "Components",
+  "topic": "组件选型",
+  "title": "区分计数反馈和个人标记",
+  "scope": "component",
+  "method": "implementation",
+  "keywords": [
+    "喜欢",
+    "点赞",
+    "计数",
+    "收藏",
+    "书签"
+  ],
+  "links": [
+    "Reaction",
+    "Bookmark"
+  ],
+  "refs": [
+    "feed"
+  ],
+  "force": "recommended",
+  "basis": "view.jsx 的 Reaction 更新选中态与数量，Bookmark 只切换标记。",
+  "when": "动作可撤销，界面需要反映当前状态",
+  "rule": "反馈与总数联动时选 Reaction，个人标记用 Bookmark。",
+  "except": "持久化和失败回滚需接入业务逻辑。",
+  "verify": "连续切换两次恢复初始状态，个人标记不改变公开计数。",
+  "evidence": [
+    {
+      "id": "feed",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "feed",
+      "locator": "reviews/instagram-ios/scenes.json#feed",
+      "observation": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。 顶部导航、头像、故事环、添加角标、未读圆点、关注按钮、更多操作、帖子容器、页码圆点、点赞按钮、操作计数、收藏按钮、音量按钮、底部导航",
+      "sources": [
+        "S",
+        "C",
+        "L"
+      ]
+    }
+  ]
+}

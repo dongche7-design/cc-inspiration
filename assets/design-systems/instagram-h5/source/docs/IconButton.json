@@ -1,0 +1,95 @@
+{
+  "id": "IconButton",
+  "label": "图标按钮",
+  "usage": "图形能明确表达一个操作时，用按钮接收点击和键盘输入。",
+  "api": "name, label, onClick, active, count, disabled",
+  "kind": "components",
+  "scenario": "关闭、返回、分享等单次操作只绑定点击。需要保留状态时传入 active，给按钮设置能读出动作的名称。",
+  "previewGroup": "icons",
+  "family": "IconButton",
+  "mode": "单次操作",
+  "role": "action",
+  "refs": [
+    "feed"
+  ],
+  "deps": [
+    "Icon"
+  ],
+  "category": "操作",
+  "controls": {
+    "name": [
+      "图形",
+      [
+        "x",
+        "bell",
+        "send",
+        "search",
+        "heart"
+      ]
+    ],
+    "label": [
+      "操作名",
+      "关闭"
+    ],
+    "disabled": [
+      "禁用",
+      false
+    ]
+  },
+  "exportName": "IconButton",
+  "scope": "独立的图标操作，可选中或附带计数。",
+  "referenceType": null,
+  "classification": "extension",
+  "properties": [
+    {
+      "key": "name",
+      "label": "图标名",
+      "type": "string"
+    },
+    {
+      "key": "label",
+      "label": "操作名称",
+      "type": "string"
+    },
+    {
+      "key": "onClick",
+      "label": "点击",
+      "type": "函数"
+    },
+    {
+      "key": "active",
+      "label": "选中",
+      "type": "boolean"
+    },
+    {
+      "key": "count",
+      "label": "计数",
+      "type": "number"
+    },
+    {
+      "key": "disabled",
+      "label": "禁用",
+      "type": "boolean"
+    }
+  ],
+  "tokens": [
+    "height"
+  ],
+  "tokenRefs": [
+    "component.IconButton.height",
+    "component.Icon.size"
+  ],
+  "example": "<IconButton name=\"x\" label=\"关闭\" onClick={close} />",
+  "visible": {
+    "icons": [
+      "x"
+    ],
+    "media": []
+  },
+  "code": "export function IconButton({ name = 'bell', label = '通知', onClick, active, count, disabled = false }) {\n  const counted = count != null\n  return (\n    <button\n      type=\"button\"\n      data-action={name}\n      className={counted ? 'ib row react' + (active ? ' on' : '') : 'ib'}\n      aria-label={counted ? label + ' ' + count.toLocaleString('en-US') : label}\n      aria-pressed={active}\n      disabled={disabled}\n      onClick={onClick}\n    >\n      <Icon name={name} filled={active === true} />\n      {counted && <b>{count.toLocaleString('en-US')}</b>}\n    </button>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height"
+  ],
+  "key": "instagram-h5/components/IconButton"
+}

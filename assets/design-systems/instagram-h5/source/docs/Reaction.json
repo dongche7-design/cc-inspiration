@@ -1,0 +1,63 @@
+{
+  "id": "Reaction",
+  "label": "喜欢计数",
+  "usage": "公开表态与计数同步切换，可撤销。",
+  "api": "initial, onChange",
+  "kind": "components",
+  "scenario": "用户能表达喜欢并看到总数时使用。再点一次撤销，图形与数字同步恢复。只展示数量时用静态图标和文字。",
+  "previewGroup": "icons",
+  "family": "IconButton",
+  "mode": "喜欢计数",
+  "role": "counter",
+  "refs": [
+    "feed"
+  ],
+  "deps": [
+    "IconButton"
+  ],
+  "category": "操作",
+  "controls": {
+    "initial": [
+      "初始计数",
+      124,
+      0,
+      99999
+    ]
+  },
+  "exportName": "Reaction",
+  "classification": "variant",
+  "properties": [
+    {
+      "key": "initial",
+      "label": "初始数量",
+      "type": "number"
+    },
+    {
+      "key": "onChange",
+      "label": "变化回调",
+      "type": "函数"
+    }
+  ],
+  "tokens": [
+    "active"
+  ],
+  "tokenRefs": [
+    "component.Reaction.active",
+    "component.IconButton.height",
+    "component.Icon.size"
+  ],
+  "example": "<Reaction initial={count} onChange={onChange} />",
+  "visible": {
+    "icons": [
+      "heart"
+    ],
+    "media": []
+  },
+  "code": "export function Reaction({ initial = 2748, onChange }) {\n  const [yes, set] = state(false)\n  return (\n    <IconButton\n      name=\"heart\"\n      label=\"喜欢\"\n      active={yes}\n      count={initial + Number(yes)}\n      onClick={() => {\n        set(!yes)\n        onChange?.(!yes)\n      }}\n    />\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Reaction.active"
+  ],
+  "key": "instagram-h5/components/Reaction"
+}

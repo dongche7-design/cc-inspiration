@@ -1,0 +1,77 @@
+{
+  "id": "Row",
+  "label": "列表项",
+  "usage": "左侧识别主体，第二行显示补充信息，右端放独立操作。",
+  "api": "name, note, src, action, onClick",
+  "kind": "components",
+  "scenario": "需要在多条对象之间比较或进入详情时使用。整行与末端操作分别响应，点击末端按钮不应打开详情。",
+  "refs": [
+    "dm",
+    "comment",
+    "feed"
+  ],
+  "deps": [
+    "Avatar"
+  ],
+  "category": "信息展示",
+  "controls": {
+    "name": [
+      "名称",
+      "Mira"
+    ],
+    "note": [
+      "说明",
+      "今天 10:42"
+    ]
+  },
+  "exportName": "ListItem",
+  "scope": "基础列表的单行或双行列表项。",
+  "referenceType": "List",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "name",
+      "label": "名称",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "说明",
+      "type": "string"
+    },
+    {
+      "key": "src",
+      "label": "图片地址",
+      "type": "string"
+    },
+    {
+      "key": "action",
+      "label": "末端操作",
+      "type": "ReactNode"
+    },
+    {
+      "key": "onClick",
+      "label": "点击",
+      "type": "函数"
+    }
+  ],
+  "tokens": [],
+  "tokenRefs": [
+    "semantic.space.tight",
+    "semantic.font.caption"
+  ],
+  "example": "<ListItem name={title} note={time} action={<Bookmark />} onClick={open} />",
+  "visible": {
+    "icons": [],
+    "media": [
+      1
+    ]
+  },
+  "code": "export function Row({ name = 'Mira Rossi', note = '今天 · 10:42', index = 1, src, action, onClick }) {\n  return (\n    <div className=\"row\">\n      <button className=\"row grow\" onClick={onClick}>\n        <Avatar {...{ index, src }} size={38} />\n        <div>\n          <b>{name}</b>\n          {note && <div className=\"caption muted\">{note}</div>}\n        </div>\n      </button>\n      {action}\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Avatar.radius",
+    "semantic.space.tight",
+    "semantic.font.caption"
+  ],
+  "key": "instagram-h5/components/ListItem"
+}

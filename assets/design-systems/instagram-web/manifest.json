@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "id": "instagram-web",
+  "name": "Instagram Web",
+  "version": "0.1.0",
+  "kind": "legacy",
+  "description": "旧版表单样例，仅供参考。以深灰文字、蓝色主操作与圆角控件建立清晰的输入顺序。基于官网公开入口的样式，生成独立活动报名示例。仅供单页表单布局参考，未通过发布验收。",
+  "source": {
+    "url": "https://www.instagram.com/",
+    "catalog_id": "instagram-web",
+    "scope": "Web 观察稿。待补同端、同版品牌材料。",
+    "version": "0.1.0"
+  },
+  "guide": "GUIDE.md",
+  "targets": {
+    "reference": {
+      "files": {
+        "reference": "manifest.json",
+        "guide": "GUIDE.md"
+      },
+      "summary": "旧版表单样例，仅供参考。以深灰文字、蓝色主操作与圆角控件建立清晰的输入顺序。基于官网公开入口的样式，生成独立活动报名示例。仅供单页表单布局参考，未通过发布验收。"
+    }
+  },
+  "shared": {
+    "reference": "manifest.json",
+    "guide": "GUIDE.md"
+  },
+  "components": [],
+  "brand": {
+    "id": "instagram-web",
+    "version": "0.1.0",
+    "source": "https://www.instagram.com/",
+    "scope": "Web 观察稿。待补同端、同版品牌材料。",
+    "style": {
+      "format": "dsc.brand-style/v1",
+      "rules": [],
+      "evidence": [],
+      "gaps": [
+        "color",
+        "typography",
+        "voice",
+        "imagery"
+      ]
+    }
+  },
+  "caveats": [
+    "仅供旧版表单布局观察，未通过发布验收。",
+    "不提供 HTML 或 React 组件。请用目标项目的组件独立实现。"
+  ],
+  "reference": {
+    "topic": "表单报名",
+    "style": "以深灰文字、蓝色主操作与圆角控件建立清晰的输入顺序。基于官网公开入口的样式，生成独立活动报名示例。",
+    "fit": "仅供单页表单布局参考，未通过发布验收。",
+    "tokens": [
+      {
+        "name": "canvas",
+        "label": "canvas",
+        "value": "#ffffff"
+      },
+      {
+        "name": "ink",
+        "label": "ink",
+        "value": "#111112"
+      },
+      {
+        "name": "muted",
+        "label": "muted",
+        "value": "#686a6e"
+      },
+      {
+        "name": "surface",
+        "label": "surface",
+        "value": "#f0f2f5"
+      },
+      {
+        "name": "accent",
+        "label": "accent",
+        "value": "#4a5df9"
+      },
+      {
+        "name": "line",
+        "label": "line",
+        "value": "#dadce0"
+      },
+      {
+        "name": "overlay",
+        "label": "overlay",
+        "value": "#151516"
+      },
+      {
+        "name": "radius",
+        "label": "radius",
+        "value": 12
+      },
+      {
+        "name": "gap",
+        "label": "gap",
+        "value": 8
+      },
+      {
+        "name": "gutter",
+        "label": "gutter",
+        "value": 16
+      },
+      {
+        "name": "body",
+        "label": "body",
+        "value": 16
+      },
+      {
+        "name": "title",
+        "label": "title",
+        "value": 17
+      },
+      {
+        "name": "control",
+        "label": "control",
+        "value": 44
+      },
+      {
+        "name": "duration",
+        "label": "duration",
+        "value": 160
+      },
+      {
+        "name": "columns",
+        "label": "columns",
+        "value": 2
+      },
+      {
+        "name": "space",
+        "label": "space",
+        "value": 12
+      }
+    ],
+    "rules": [
+      {
+        "title": "集中输入",
+        "rule": "围绕一个任务排列输入与提交动作。"
+      },
+      {
+        "title": "字号层级",
+        "rule": "17px 标题，16px 输入。以大小和字重区分角色。"
+      }
+    ],
+    "interactions": []
+  },
+  "verification": "与 CC 参考目录核对。旧版观察稿。"
+}

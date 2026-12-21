@@ -1,0 +1,48 @@
+{
+  "id": "vinyl-preview",
+  "group": "Patterns",
+  "topic": "页面流程",
+  "title": "在上下文中试听音频",
+  "scope": "scene",
+  "method": "implementation",
+  "keywords": [
+    "音乐",
+    "音频",
+    "黑胶",
+    "试听"
+  ],
+  "links": [
+    "MusicCard",
+    "MusicMessage"
+  ],
+  "refs": [
+    "vinyl"
+  ],
+  "force": "local",
+  "basis": "用户图 2 与独立 H5 实现。私信卡片的方形封面叠在唱片前，暂停和转发分开。",
+  "when": "用户要试听一段内容且需要保留阅读上下文",
+  "rule": "把播放入口置于封面，分享入口独立，保留曲目说明。",
+  "except": "完整播放队列需要独立播放器，原生转速与时序未知。",
+  "verify": "分别触发播放、暂停与转发，确认操作相互独立。",
+  "evidence": [
+    {
+      "id": "vinyl",
+      "product": "instagram-h5",
+      "platform": "H5",
+      "version": "0.5.1",
+      "page": "vinyl",
+      "locator": "docs/MusicCard.json",
+      "observation": "用户图 2。私信中的唱片与方形封面叠放，暂停控件、两行文字与独立转发。播放速度未测。 封面、暂停、转发",
+      "sources": [
+        "ATT2",
+        "P",
+        "E",
+        "V"
+      ],
+      "sourceKind": "user-attachment",
+      "sourceVersion": null,
+      "sourceKey": "vinyl",
+      "sourceDigest": "d8264c5434e48872ebc1ce8a22b95ef3a2aa500c129d414d0533a5f5b28d2823"
+    }
+  ]
+}

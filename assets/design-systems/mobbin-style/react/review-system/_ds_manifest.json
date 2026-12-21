@@ -1,0 +1,998 @@
+{
+  "namespace": "ReviewSystem_4c5d34",
+  "components": [
+    {
+      "name": "Badge",
+      "sourcePath": "src/components/Badge.tsx",
+      "props": [
+        {
+          "name": "variant",
+          "values": [
+            "neutral",
+            "brand",
+            "success",
+            "warning",
+            "danger"
+          ]
+        },
+        {
+          "name": "onDismiss",
+          "type": "() => void"
+        },
+        {
+          "name": "dismissLabel",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "Button",
+      "sourcePath": "src/components/Button.tsx",
+      "props": [
+        {
+          "name": "variant",
+          "values": [
+            "primary",
+            "secondary",
+            "ghost",
+            "danger"
+          ]
+        },
+        {
+          "name": "size",
+          "values": [
+            "sm",
+            "md"
+          ]
+        },
+        {
+          "name": "loading",
+          "type": "boolean"
+        },
+        {
+          "name": "loadingLabel",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "IconButton",
+      "sourcePath": "src/components/Button.tsx",
+      "props": [
+        {
+          "name": "label",
+          "type": "string"
+        },
+        {
+          "name": "children",
+          "type": "React.ReactNode"
+        }
+      ]
+    },
+    {
+      "name": "Card",
+      "sourcePath": "src/components/Card.tsx",
+      "props": [
+        {
+          "name": "variant",
+          "values": [
+            "surface",
+            "outline"
+          ]
+        },
+        {
+          "name": "selected",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "CardHeader",
+      "sourcePath": "src/components/Card.tsx"
+    },
+    {
+      "name": "CardTitle",
+      "sourcePath": "src/components/Card.tsx"
+    },
+    {
+      "name": "CardDescription",
+      "sourcePath": "src/components/Card.tsx"
+    },
+    {
+      "name": "CardContent",
+      "sourcePath": "src/components/Card.tsx"
+    },
+    {
+      "name": "CardFooter",
+      "sourcePath": "src/components/Card.tsx"
+    },
+    {
+      "name": "Skeleton",
+      "sourcePath": "src/components/Card.tsx"
+    },
+    {
+      "name": "Header",
+      "sourcePath": "src/components/Header.tsx",
+      "props": [
+        {
+          "name": "brand",
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "brandHref",
+          "type": "string"
+        },
+        {
+          "name": "links",
+          "type": "HeaderLink[]"
+        },
+        {
+          "name": "actions",
+          "type": "React.ReactNode"
+        },
+        {
+          "name": "navigationLabel",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "Icon",
+      "sourcePath": "src/components/Icon.tsx",
+      "props": [
+        {
+          "name": "name",
+          "type": "IconName"
+        },
+        {
+          "name": "size",
+          "type": "number"
+        },
+        {
+          "name": "title",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "FeatureGrid",
+      "sourcePath": "src/components/Layouts.tsx"
+    },
+    {
+      "name": "FeatureTile",
+      "sourcePath": "src/components/Layouts.tsx",
+      "props": [
+        {
+          "name": "wide",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "FeatureSplit",
+      "sourcePath": "src/components/Layouts.tsx",
+      "props": [
+        {
+          "name": "reverse",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "StoryRail",
+      "sourcePath": "src/components/Layouts.tsx"
+    },
+    {
+      "name": "StoryCard",
+      "sourcePath": "src/components/Layouts.tsx"
+    },
+    {
+      "name": "HeroIntro",
+      "sourcePath": "src/components/Motion.tsx",
+      "props": [
+        {
+          "name": "replayKey",
+          "type": "string | number"
+        }
+      ]
+    },
+    {
+      "name": "HeroLine",
+      "sourcePath": "src/components/Motion.tsx"
+    },
+    {
+      "name": "HeroSupport",
+      "sourcePath": "src/components/Motion.tsx"
+    },
+    {
+      "name": "HeroIconSlot",
+      "sourcePath": "src/components/Motion.tsx",
+      "props": [
+        {
+          "name": "label",
+          "type": "string"
+        },
+        {
+          "name": "children",
+          "type": "React.ReactNode"
+        }
+      ]
+    },
+    {
+      "name": "Reveal",
+      "sourcePath": "src/components/Motion.tsx",
+      "props": [
+        {
+          "name": "delay",
+          "type": "number"
+        },
+        {
+          "name": "replayKey",
+          "type": "string | number"
+        }
+      ]
+    },
+    {
+      "name": "RevealGroup",
+      "sourcePath": "src/components/Motion.tsx",
+      "props": [
+        {
+          "name": "stagger",
+          "type": "number"
+        },
+        {
+          "name": "replayKey",
+          "type": "string | number"
+        }
+      ]
+    },
+    {
+      "name": "MotionDeck",
+      "sourcePath": "src/components/Motion.tsx",
+      "props": [
+        {
+          "name": "value",
+          "type": "string"
+        },
+        {
+          "name": "preset",
+          "values": [
+            "page",
+            "showcase"
+          ]
+        },
+        {
+          "name": "instant",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "MotionScene",
+      "sourcePath": "src/components/Motion.tsx",
+      "props": [
+        {
+          "name": "value",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "PageTransition",
+      "sourcePath": "src/components/Motion.tsx",
+      "props": [
+        {
+          "name": "pageKey",
+          "type": "string"
+        },
+        {
+          "name": "focusHeading",
+          "type": "boolean"
+        },
+        {
+          "name": "instant",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "LoadGate",
+      "sourcePath": "src/components/Motion.tsx",
+      "props": [
+        {
+          "name": "loading",
+          "type": "boolean"
+        },
+        {
+          "name": "label",
+          "type": "string"
+        },
+        {
+          "name": "maxWait",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "SearchInput",
+      "sourcePath": "src/components/SearchInput.tsx",
+      "props": [
+        {
+          "name": "label",
+          "type": "string"
+        },
+        {
+          "name": "hideLabel",
+          "type": "boolean"
+        },
+        {
+          "name": "value",
+          "type": "string"
+        },
+        {
+          "name": "defaultValue",
+          "type": "string"
+        },
+        {
+          "name": "onValueChange",
+          "type": "(value: string) => void"
+        },
+        {
+          "name": "onSearch",
+          "type": "(value: string) => void"
+        },
+        {
+          "name": "loading",
+          "type": "boolean"
+        },
+        {
+          "name": "error",
+          "type": "string"
+        },
+        {
+          "name": "hint",
+          "type": "string"
+        },
+        {
+          "name": "clearLabel",
+          "type": "string"
+        },
+        {
+          "name": "containerClassName",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "Tabs",
+      "sourcePath": "src/components/Tabs.tsx",
+      "props": [
+        {
+          "name": "value",
+          "type": "string"
+        },
+        {
+          "name": "defaultValue",
+          "type": "string"
+        },
+        {
+          "name": "onValueChange",
+          "type": "(value: string) => void"
+        },
+        {
+          "name": "activationMode",
+          "values": [
+            "automatic",
+            "manual"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TabsList",
+      "sourcePath": "src/components/Tabs.tsx",
+      "props": [
+        {
+          "name": "label",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "TabsTrigger",
+      "sourcePath": "src/components/Tabs.tsx",
+      "props": [
+        {
+          "name": "value",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "TabsPanel",
+      "sourcePath": "src/components/Tabs.tsx",
+      "props": [
+        {
+          "name": "value",
+          "type": "string"
+        }
+      ]
+    }
+  ],
+  "startingPoints": [],
+  "cards": [
+    {
+      "path": "src/components/Badge.card.html",
+      "group": "Components",
+      "viewport": "700x300",
+      "subtitle": "Independent React implementation with documented states",
+      "name": "Badge"
+    },
+    {
+      "path": "src/components/Button.card.html",
+      "group": "Components",
+      "viewport": "700x300",
+      "subtitle": "Independent React implementation with documented states",
+      "name": "Button"
+    },
+    {
+      "path": "src/components/Card.card.html",
+      "group": "Components",
+      "viewport": "700x300",
+      "subtitle": "Independent React implementation with documented states",
+      "name": "Card"
+    },
+    {
+      "path": "src/components/Header.card.html",
+      "group": "Components",
+      "viewport": "700x300",
+      "subtitle": "Independent React implementation with documented states",
+      "name": "Header"
+    },
+    {
+      "path": "src/components/Icon.card.html",
+      "group": "Components",
+      "viewport": "700x480",
+      "subtitle": "Independent React implementation with documented states",
+      "name": "Icon"
+    },
+    {
+      "path": "src/components/Motion.card.html",
+      "group": "Components",
+      "viewport": "900x700",
+      "subtitle": "Layouts, hero entry and controlled page transitions",
+      "name": "Motion"
+    },
+    {
+      "path": "src/components/SearchInput.card.html",
+      "group": "Components",
+      "viewport": "700x480",
+      "subtitle": "Independent React implementation with documented states",
+      "name": "SearchInput"
+    },
+    {
+      "path": "src/components/Tabs.card.html",
+      "group": "Components",
+      "viewport": "700x300",
+      "subtitle": "Independent React implementation with documented states",
+      "name": "Tabs"
+    },
+    {
+      "path": "guidelines/foundations.html",
+      "group": "Foundations",
+      "viewport": "700x240",
+      "subtitle": "Source-derived neutral palette and explicit system-font substitution",
+      "name": "Color & type"
+    }
+  ],
+  "globalCssPaths": [
+    "tokens/theme.css",
+    "src/components/components.css",
+    "src/motion/motion.css",
+    "styles.css"
+  ],
+  "tokens": [
+    {
+      "name": "--mb-white",
+      "value": "#fff",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-ink",
+      "value": "#141414",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-ink-hover",
+      "value": "#262626",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-gray-60",
+      "value": "#707070",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-gray-50",
+      "value": "#878787",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-blue",
+      "value": "#0066ff",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-gray-alpha-6",
+      "value": "rgb(64 64 64 / 6%)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-gray-alpha-8",
+      "value": "rgb(64 64 64 / 8%)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-bg",
+      "value": "var(--mb-white)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-surface",
+      "value": "var(--mb-gray-alpha-6)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-surface-hover",
+      "value": "var(--mb-gray-alpha-8)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-text",
+      "value": "var(--mb-ink)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-text-muted",
+      "value": "var(--mb-gray-60)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-border",
+      "value": "var(--mb-gray-alpha-8)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-action",
+      "value": "var(--mb-ink)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-action-hover",
+      "value": "var(--mb-ink-hover)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-on-action",
+      "value": "var(--mb-white)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-focus",
+      "value": "var(--mb-blue)",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-radius-pill",
+      "value": "9999px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-radius-card",
+      "value": "24px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-control-height",
+      "value": "44px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-control-padding",
+      "value": "16px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-duration",
+      "value": "150ms",
+      "kind": "other",
+      "definedIn": "tokens/theme.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-ease",
+      "value": "cubic-bezier(0, 0, .2, 1)",
+      "kind": "other",
+      "definedIn": "tokens/theme.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-shadow-menu",
+      "value": "0 8px 24px #0000001f",
+      "kind": "shadow",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-shadow-overlay",
+      "value": "0 12px 80px #00000029",
+      "kind": "shadow",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-font",
+      "value": "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif",
+      "kind": "font",
+      "definedIn": "tokens/theme.css",
+      "annotation": "font"
+    },
+    {
+      "name": "--mb-body-size",
+      "value": "16px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-body-leading",
+      "value": "22px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-body-weight",
+      "value": "456",
+      "kind": "font",
+      "definedIn": "tokens/theme.css",
+      "annotation": "font"
+    },
+    {
+      "name": "--mb-body-tracking",
+      "value": ".2px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-weight-bold",
+      "value": "600",
+      "kind": "font",
+      "definedIn": "tokens/theme.css",
+      "annotation": "font"
+    },
+    {
+      "name": "--mb-card-title-size",
+      "value": "20px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-card-title-leading",
+      "value": "26px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-card-title-weight",
+      "value": "600",
+      "kind": "font",
+      "definedIn": "tokens/theme.css",
+      "annotation": "font"
+    },
+    {
+      "name": "--mb-heading-size",
+      "value": "32px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-heading-leading",
+      "value": "36px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-hero-size",
+      "value": "44px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-hero-tracking",
+      "value": "-.4px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-page-gutter",
+      "value": "20px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-grid-gap",
+      "value": "20px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-page-max",
+      "value": "1728px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-success",
+      "value": "#17613c",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-success-bg",
+      "value": "#edf7f0",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-warning",
+      "value": "#76530b",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-warning-bg",
+      "value": "#fff5dc",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-danger",
+      "value": "#b42318",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-danger-hover",
+      "value": "#912018",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-danger-bg",
+      "value": "#fef0ee",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-brand-bg",
+      "value": "#edf4ff",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-brand-text",
+      "value": "#0056d6",
+      "kind": "color",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-control-height-sm",
+      "value": "36px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-disabled-opacity",
+      "value": ".45",
+      "kind": "other",
+      "definedIn": "tokens/theme.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-press-scale",
+      "value": ".98",
+      "kind": "other",
+      "definedIn": "tokens/theme.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-space-1",
+      "value": "4px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-space-2",
+      "value": "8px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-space-3",
+      "value": "12px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-space-4",
+      "value": "16px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-space-5",
+      "value": "20px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-space-6",
+      "value": "24px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-space-8",
+      "value": "32px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-space-10",
+      "value": "40px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-space-16",
+      "value": "64px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-hero-size",
+      "value": "60px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-hero-tracking",
+      "value": "-.6px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-heading-size",
+      "value": "44px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-heading-leading",
+      "value": "48px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-card-title-size",
+      "value": "24px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-card-title-leading",
+      "value": "30px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-card-title-weight",
+      "value": "652",
+      "kind": "font",
+      "definedIn": "tokens/theme.css",
+      "annotation": "font"
+    },
+    {
+      "name": "--mb-hero-size",
+      "value": "80px",
+      "kind": "spacing",
+      "definedIn": "tokens/theme.css"
+    },
+    {
+      "name": "--mb-motion-hero",
+      "value": "500ms",
+      "kind": "other",
+      "definedIn": "src/motion/motion.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-motion-stagger",
+      "value": "60ms",
+      "kind": "other",
+      "definedIn": "src/motion/motion.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-motion-reveal",
+      "value": "1000ms",
+      "kind": "other",
+      "definedIn": "src/motion/motion.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-motion-reveal-ease",
+      "value": "cubic-bezier(.19,1,.22,1)",
+      "kind": "other",
+      "definedIn": "src/motion/motion.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-motion-showcase",
+      "value": "500ms",
+      "kind": "other",
+      "definedIn": "src/motion/motion.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-motion-page",
+      "value": "360ms",
+      "kind": "other",
+      "definedIn": "src/motion/motion.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-motion-page-exit",
+      "value": "180ms",
+      "kind": "other",
+      "definedIn": "src/motion/motion.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-motion-loader-exit",
+      "value": "280ms",
+      "kind": "other",
+      "definedIn": "src/motion/motion.css",
+      "annotation": "other"
+    },
+    {
+      "name": "--mb-slot-index",
+      "value": "0",
+      "kind": "other",
+      "definedIn": "src/motion/motion.css",
+      "annotation": "other"
+    }
+  ],
+  "themes": [],
+  "fonts": [],
+  "brandFonts": [],
+  "source": "spa"
+}

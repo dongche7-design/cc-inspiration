@@ -1,0 +1,64 @@
+{
+  "id": "Photo",
+  "label": "图片",
+  "usage": "同组封面统一比例，传入外部图片与内容描述。",
+  "api": "src, alt, ratio",
+  "kind": "components",
+  "scenario": "重点在图片内容时使用，比例取决于同组图片的呈现方式。表达人物身份时用头像。",
+  "refs": [
+    "search",
+    "profile"
+  ],
+  "deps": [],
+  "category": "信息展示",
+  "controls": {
+    "index": [
+      "示例照片",
+      0,
+      0,
+      8
+    ],
+    "ratio": [
+      "宽高比",
+      [
+        "1",
+        "3/4",
+        "4/5",
+        "16/9"
+      ]
+    ]
+  },
+  "exportName": "Image",
+  "scope": "单张图片，裁切到指定宽高比。",
+  "referenceType": "Image",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "src",
+      "label": "图片地址",
+      "type": "string"
+    },
+    {
+      "key": "alt",
+      "label": "图片说明",
+      "type": "string"
+    },
+    {
+      "key": "ratio",
+      "label": "宽高比",
+      "type": "string"
+    }
+  ],
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Image src={src} alt={title} ratio=\"4/5\" />",
+  "visible": {
+    "icons": [],
+    "media": [
+      0
+    ]
+  },
+  "code": "export function Photo({ index = 0, src, alt = '海岸旅行', ratio = '1' }) {\n  return (\n    <div\n      className=\"pic\"\n      data-photo={src ? undefined : index % 9}\n      style={{ aspectRatio: ratio }}\n      role=\"img\"\n      aria-label={alt}\n    >\n      {src ? (\n        <img src={src} alt=\"\" />\n      ) : (\n        <div\n          style={{\n            backgroundPosition: (index % 3) * 50 + '% ' + (Math.floor(index / 3) % 3) * 50 + '%',\n          }}\n        />\n      )}\n    </div>\n  )\n}",
+  "bindings": [],
+  "key": "instagram-h5/components/Image"
+}

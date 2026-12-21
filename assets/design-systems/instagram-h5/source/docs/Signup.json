@@ -1,0 +1,45 @@
+{
+  "id": "Signup",
+  "label": "分步输入",
+  "usage": "先收集一项信息，再输入六位数字，演示无真实提交。",
+  "api": "",
+  "kind": "templates",
+  "scenario": "先收集一项信息，再输入六位数字，演示无真实提交。",
+  "refs": [
+    "join"
+  ],
+  "deps": [
+    "Form",
+    "Code",
+    "Button"
+  ],
+  "category": "新手引导",
+  "controls": {},
+  "exportName": "Signup",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Signup />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Signup() {\n  const [v, set] = state(false),\n    [s, code] = state(''),\n    [done, finish] = state(false)\n  return v ? (\n    <div className=\"pad stack\">\n      <h1>输入验证码</h1>\n      <Code onChange={code} />\n      <Button disabled={s.length !== 6} onClick={() => finish(true)}>\n        {done ? '已完成' : '下一步'}\n      </Button>\n    </div>\n  ) : (\n    <Form onSubmit={() => set(true)} />\n  )\n}",
+  "bindings": [
+    "component.Button.primary.fill",
+    "component.Button.accent.fill",
+    "component.Button.secondary.fill",
+    "component.Button.height",
+    "component.Button.radius",
+    "component.Button.compactRadius",
+    "semantic.color.text.inverse",
+    "semantic.weight.strong",
+    "component.Input.height",
+    "component.Input.radius",
+    "semantic.color.text.secondary",
+    "semantic.color.text.primary",
+    "semantic.size.field",
+    "semantic.radius.medium"
+  ],
+  "key": "instagram-h5/templates/Signup",
+  "thumb": "preview/Signup.webp"
+}

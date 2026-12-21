@@ -1,0 +1,380 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "src/components/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|onDismiss|dismissLabel|key|ref|className|style|children)$/]",
+        "message": "<Badge> doesn't accept that prop. Declared props: variant, onDismiss, dismissLabel."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Badge'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:neutral|brand|success|warning|danger)$/]",
+        "message": "<Badge> variant must be one of 'neutral' | 'brand' | 'success' | 'warning' | 'danger'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|loading|loadingLabel|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, size, loading, loadingLabel."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:primary|secondary|ghost|danger)$/]",
+        "message": "<Button> variant must be one of 'primary' | 'secondary' | 'ghost' | 'danger'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute[name.name='size'] > Literal[value!=/^(?:sm|md)$/]",
+        "message": "<Button> size must be one of 'sm' | 'md'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|selected|key|ref|className|style|children)$/]",
+        "message": "<Card> doesn't accept that prop. Declared props: variant, selected."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Card'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:surface|outline)$/]",
+        "message": "<Card> variant must be one of 'surface' | 'outline'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeatureSplit'] > JSXAttribute > JSXIdentifier[name!=/^(?:reverse|key|ref|className|style|children)$/]",
+        "message": "<FeatureSplit> doesn't accept that prop. Declared props: reverse."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='FeatureTile'] > JSXAttribute > JSXIdentifier[name!=/^(?:wide|key|ref|className|style|children)$/]",
+        "message": "<FeatureTile> doesn't accept that prop. Declared props: wide."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Header'] > JSXAttribute > JSXIdentifier[name!=/^(?:brand|brandHref|links|actions|navigationLabel|key|ref|className|style|children)$/]",
+        "message": "<Header> doesn't accept that prop. Declared props: brand, brandHref, links, actions, navigationLabel."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='HeroIconSlot'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|children|key|ref|className|style)$/]",
+        "message": "<HeroIconSlot> doesn't accept that prop. Declared props: label, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='HeroIntro'] > JSXAttribute > JSXIdentifier[name!=/^(?:replayKey|key|ref|className|style|children)$/]",
+        "message": "<HeroIntro> doesn't accept that prop. Declared props: replayKey."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Icon'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|size|title|key|ref|className|style|children)$/]",
+        "message": "<Icon> doesn't accept that prop. Declared props: name, size, title."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='IconButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|children|key|ref|className|style)$/]",
+        "message": "<IconButton> doesn't accept that prop. Declared props: label, children."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='LoadGate'] > JSXAttribute > JSXIdentifier[name!=/^(?:loading|label|maxWait|key|ref|className|style|children)$/]",
+        "message": "<LoadGate> doesn't accept that prop. Declared props: loading, label, maxWait."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MotionDeck'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|preset|instant|key|ref|className|style|children)$/]",
+        "message": "<MotionDeck> doesn't accept that prop. Declared props: value, preset, instant."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MotionDeck'] > JSXAttribute[name.name='preset'] > Literal[value!=/^(?:page|showcase)$/]",
+        "message": "<MotionDeck> preset must be one of 'page' | 'showcase'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MotionScene'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|key|ref|className|style|children)$/]",
+        "message": "<MotionScene> doesn't accept that prop. Declared props: value."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PageTransition'] > JSXAttribute > JSXIdentifier[name!=/^(?:pageKey|focusHeading|instant|key|ref|className|style|children)$/]",
+        "message": "<PageTransition> doesn't accept that prop. Declared props: pageKey, focusHeading, instant."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Reveal'] > JSXAttribute > JSXIdentifier[name!=/^(?:delay|replayKey|key|ref|className|style|children)$/]",
+        "message": "<Reveal> doesn't accept that prop. Declared props: delay, replayKey."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='RevealGroup'] > JSXAttribute > JSXIdentifier[name!=/^(?:stagger|replayKey|key|ref|className|style|children)$/]",
+        "message": "<RevealGroup> doesn't accept that prop. Declared props: stagger, replayKey."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SearchInput'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|hideLabel|value|defaultValue|onValueChange|onSearch|loading|error|hint|clearLabel|containerClassName|key|ref|className|style|children)$/]",
+        "message": "<SearchInput> doesn't accept that prop. Declared props: label, hideLabel, value, defaultValue, onValueChange, onSearch, loading, error, hint, clearLabel, containerClassName."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Tabs'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|defaultValue|onValueChange|activationMode|key|ref|className|style|children)$/]",
+        "message": "<Tabs> doesn't accept that prop. Declared props: value, defaultValue, onValueChange, activationMode."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Tabs'] > JSXAttribute[name.name='activationMode'] > Literal[value!=/^(?:automatic|manual)$/]",
+        "message": "<Tabs> activationMode must be one of 'automatic' | 'manual'."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='TabsList'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|key|ref|className|style|children)$/]",
+        "message": "<TabsList> doesn't accept that prop. Declared props: label."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='TabsPanel'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|key|ref|className|style|children)$/]",
+        "message": "<TabsPanel> doesn't accept that prop. Declared props: value."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='TabsTrigger'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|key|ref|className|style|children)$/]",
+        "message": "<TabsTrigger> doesn't accept that prop. Declared props: value."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "Badge": {
+        "replaces": []
+      },
+      "Button": {
+        "replaces": []
+      },
+      "Card": {
+        "replaces": []
+      },
+      "FeatureSplit": {
+        "replaces": []
+      },
+      "FeatureTile": {
+        "replaces": []
+      },
+      "Header": {
+        "replaces": []
+      },
+      "HeroIconSlot": {
+        "replaces": []
+      },
+      "HeroIntro": {
+        "replaces": []
+      },
+      "Icon": {
+        "replaces": []
+      },
+      "IconButton": {
+        "replaces": []
+      },
+      "LoadGate": {
+        "replaces": []
+      },
+      "MotionDeck": {
+        "replaces": []
+      },
+      "MotionScene": {
+        "replaces": []
+      },
+      "PageTransition": {
+        "replaces": []
+      },
+      "Reveal": {
+        "replaces": []
+      },
+      "RevealGroup": {
+        "replaces": []
+      },
+      "SearchInput": {
+        "replaces": []
+      },
+      "Tabs": {
+        "replaces": []
+      },
+      "TabsList": {
+        "replaces": []
+      },
+      "TabsPanel": {
+        "replaces": []
+      },
+      "TabsTrigger": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--mb-action",
+      "--mb-action-hover",
+      "--mb-bg",
+      "--mb-blue",
+      "--mb-body-leading",
+      "--mb-body-size",
+      "--mb-body-tracking",
+      "--mb-body-weight",
+      "--mb-border",
+      "--mb-brand-bg",
+      "--mb-brand-text",
+      "--mb-card-title-leading",
+      "--mb-card-title-leading",
+      "--mb-card-title-size",
+      "--mb-card-title-size",
+      "--mb-card-title-weight",
+      "--mb-card-title-weight",
+      "--mb-control-height",
+      "--mb-control-height-sm",
+      "--mb-control-padding",
+      "--mb-danger",
+      "--mb-danger-bg",
+      "--mb-danger-hover",
+      "--mb-disabled-opacity",
+      "--mb-duration",
+      "--mb-ease",
+      "--mb-focus",
+      "--mb-font",
+      "--mb-gray-50",
+      "--mb-gray-60",
+      "--mb-gray-alpha-6",
+      "--mb-gray-alpha-8",
+      "--mb-grid-gap",
+      "--mb-heading-leading",
+      "--mb-heading-leading",
+      "--mb-heading-size",
+      "--mb-heading-size",
+      "--mb-hero-size",
+      "--mb-hero-size",
+      "--mb-hero-size",
+      "--mb-hero-tracking",
+      "--mb-hero-tracking",
+      "--mb-ink",
+      "--mb-ink-hover",
+      "--mb-motion-hero",
+      "--mb-motion-loader-exit",
+      "--mb-motion-page",
+      "--mb-motion-page-exit",
+      "--mb-motion-reveal",
+      "--mb-motion-reveal-ease",
+      "--mb-motion-showcase",
+      "--mb-motion-stagger",
+      "--mb-on-action",
+      "--mb-page-gutter",
+      "--mb-page-max",
+      "--mb-press-scale",
+      "--mb-radius-card",
+      "--mb-radius-pill",
+      "--mb-shadow-menu",
+      "--mb-shadow-overlay",
+      "--mb-slot-index",
+      "--mb-space-1",
+      "--mb-space-10",
+      "--mb-space-16",
+      "--mb-space-2",
+      "--mb-space-3",
+      "--mb-space-4",
+      "--mb-space-5",
+      "--mb-space-6",
+      "--mb-space-8",
+      "--mb-success",
+      "--mb-success-bg",
+      "--mb-surface",
+      "--mb-surface-hover",
+      "--mb-text",
+      "--mb-text-muted",
+      "--mb-warning",
+      "--mb-warning-bg",
+      "--mb-weight-bold",
+      "--mb-white"
+    ],
+    "tokenKinds": {
+      "--mb-white": "color",
+      "--mb-ink": "color",
+      "--mb-ink-hover": "color",
+      "--mb-gray-60": "color",
+      "--mb-gray-50": "color",
+      "--mb-blue": "color",
+      "--mb-gray-alpha-6": "color",
+      "--mb-gray-alpha-8": "color",
+      "--mb-bg": "color",
+      "--mb-surface": "color",
+      "--mb-surface-hover": "color",
+      "--mb-text": "color",
+      "--mb-text-muted": "color",
+      "--mb-border": "color",
+      "--mb-action": "color",
+      "--mb-action-hover": "color",
+      "--mb-on-action": "color",
+      "--mb-focus": "color",
+      "--mb-radius-pill": "spacing",
+      "--mb-radius-card": "spacing",
+      "--mb-control-height": "spacing",
+      "--mb-control-padding": "spacing",
+      "--mb-duration": "other",
+      "--mb-ease": "other",
+      "--mb-shadow-menu": "shadow",
+      "--mb-shadow-overlay": "shadow",
+      "--mb-font": "font",
+      "--mb-body-size": "spacing",
+      "--mb-body-leading": "spacing",
+      "--mb-body-weight": "font",
+      "--mb-body-tracking": "spacing",
+      "--mb-weight-bold": "font",
+      "--mb-card-title-size": "spacing",
+      "--mb-card-title-leading": "spacing",
+      "--mb-card-title-weight": "font",
+      "--mb-heading-size": "spacing",
+      "--mb-heading-leading": "spacing",
+      "--mb-hero-size": "spacing",
+      "--mb-hero-tracking": "spacing",
+      "--mb-page-gutter": "spacing",
+      "--mb-grid-gap": "spacing",
+      "--mb-page-max": "spacing",
+      "--mb-success": "color",
+      "--mb-success-bg": "color",
+      "--mb-warning": "color",
+      "--mb-warning-bg": "color",
+      "--mb-danger": "color",
+      "--mb-danger-hover": "color",
+      "--mb-danger-bg": "color",
+      "--mb-brand-bg": "color",
+      "--mb-brand-text": "color",
+      "--mb-control-height-sm": "spacing",
+      "--mb-disabled-opacity": "other",
+      "--mb-press-scale": "other",
+      "--mb-space-1": "spacing",
+      "--mb-space-2": "spacing",
+      "--mb-space-3": "spacing",
+      "--mb-space-4": "spacing",
+      "--mb-space-5": "spacing",
+      "--mb-space-6": "spacing",
+      "--mb-space-8": "spacing",
+      "--mb-space-10": "spacing",
+      "--mb-space-16": "spacing",
+      "--mb-motion-hero": "other",
+      "--mb-motion-stagger": "other",
+      "--mb-motion-reveal": "other",
+      "--mb-motion-reveal-ease": "other",
+      "--mb-motion-showcase": "other",
+      "--mb-motion-page": "other",
+      "--mb-motion-page-exit": "other",
+      "--mb-motion-loader-exit": "other",
+      "--mb-slot-index": "other"
+    },
+    "fontFamilies": []
+  }
+}

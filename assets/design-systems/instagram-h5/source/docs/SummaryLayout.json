@@ -1,0 +1,51 @@
+{
+  "id": "SummaryLayout",
+  "exportName": "SummaryLayout",
+  "label": "数据总览",
+  "category": "数据分析",
+  "usage": "先读关键数据，再从占比切到明细。",
+  "scenario": "先读关键数据，再从占比切到明细。",
+  "api": "title, label, value, metrics",
+  "deps": [
+    "Stat",
+    "Tabs",
+    "Chart"
+  ],
+  "refs": [
+    "stats"
+  ],
+  "kind": "patterns",
+  "controls": {
+    "title": [
+      "标题",
+      "内容表现"
+    ],
+    "label": [
+      "标签",
+      "新访客"
+    ],
+    "value": [
+      "占比",
+      68,
+      0,
+      100
+    ]
+  },
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<SummaryLayout />",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function SummaryLayout({\n  title = '内容表现',\n  label = '新访客',\n  value = 68,\n  metrics = [\n    ['8,192', '浏览'],\n    ['623', '喜欢'],\n    ['42', '收藏'],\n  ],\n}) {\n  const [mode, select] = state(0)\n  return (\n    <div className=\"stack pad\">\n      <h1>{title}</h1>\n      <div className=\"stats row\">\n        {metrics.map(([value, label]) => (\n          <Stat key={label} {...{ value, label }} />\n        ))}\n      </div>\n      <Tabs items={['占比', '明细']} onSelect={select} />\n      {mode ? <Stat label={label} value={value + '%'} /> : <Chart label={label} value={value} />}\n    </div>\n  )\n}",
+  "bindings": [
+    "semantic.font.subtitle",
+    "semantic.font.caption",
+    "semantic.space.tight",
+    "semantic.radius.full",
+    "semantic.size.control"
+  ],
+  "key": "instagram-h5/patterns/SummaryLayout",
+  "thumb": "preview/SummaryLayout.webp"
+}

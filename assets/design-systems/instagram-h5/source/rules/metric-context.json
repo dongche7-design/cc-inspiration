@@ -1,0 +1,58 @@
+{
+  "id": "metric-context",
+  "group": "Foundations",
+  "topic": "内容",
+  "title": "数字与统计口径一起展示",
+  "scope": "pattern",
+  "method": "cross-page",
+  "keywords": [
+    "统计",
+    "数据",
+    "数字",
+    "占比"
+  ],
+  "links": [
+    "Stat",
+    "Chart",
+    "SummaryLayout",
+    "Insights"
+  ],
+  "refs": [
+    "profile",
+    "stats"
+  ],
+  "force": "recommended",
+  "basis": "个人资料有身份统计，洞察页展示互动统计和受众占比。",
+  "when": "同时阅读多个指标",
+  "rule": "数值紧邻指标名。占比补充比较对象和单位。",
+  "except": "分母不明确时先展示原数，不推算百分比。",
+  "verify": "逐个检查数值、名称和单位，确认不会被读成相邻指标。",
+  "evidence": [
+    {
+      "id": "profile",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "profile",
+      "locator": "reviews/instagram-ios/scenes.json#profile",
+      "observation": "身份统计、简介和相关操作置于作品之上。本人页有编辑分享，他人页有关注私信。 账号切换、头像、认证标记、统计项、简介链接、次操作按钮、关注按钮、推荐卡片、故事环、图标标签、媒体单元、空态插图、主操作按钮、底部导航",
+      "sources": [
+        "S",
+        "F"
+      ]
+    },
+    {
+      "id": "stats",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "stats",
+      "locator": "reviews/instagram-ios/scenes.json#stats",
+      "observation": "洞察页面有互动统计、受众标签和关注者占比。引导面板说明三类收益。 顶部导航、项目缩略图、统计项、图标标签、百分比条、信息按钮、底部面板、拖动柄、主操作按钮",
+      "sources": [
+        "S",
+        "B"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "homepage": "https://mobbin.com/homepage",
+  "capturedAt": "2026-12-04",
+  "method": "Public HTML/CSS/JS source inspection + live homepage DOM computed styles and screenshots; router exit timing is not claimed",
+  "sources": [
+    {
+      "file": "turbopack-1g5dsmd51hj9s.js",
+      "sha256": "076b08f4b9104ad4e16591cb3d005ddfdcbe28ccc553bd17bbde9b5c35fdf28b",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/turbopack-1g5dsmd51hj9s.js"
+    },
+    {
+      "file": "0z_gcfieivdk0.js",
+      "sha256": "e585db5850a06ef4c8d53d41462ceaab748579665707e68138fc59456c387c4a",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/0z_gcfieivdk0.js"
+    },
+    {
+      "file": "1lnxq14d6rp2p.js",
+      "sha256": "4772ac14705b08749fbcb722a331d2b3fdea47c37473851e98ea412eb5a7bc6c",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1lnxq14d6rp2p.js"
+    },
+    {
+      "file": "0qb084s0si8k1.js",
+      "sha256": "83565f07f804d6ad000d4088e5c9134968ebd4060452cfc1b0f688dd356bffda",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/0qb084s0si8k1.js"
+    },
+    {
+      "file": "0qj3ecqz__fed.js",
+      "sha256": "7738b894b96e9a3b39cdab8b72827a215df0072a93d5cf3cb6dd0f1c44afafc2",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/0qj3ecqz__fed.js"
+    },
+    {
+      "file": "3ajrmov2betsq.js",
+      "sha256": "d764889928d45de6420507ecb4174f15f405f6ad099f2e944c54af23f3779e42",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/3ajrmov2betsq.js"
+    },
+    {
+      "file": "22bl1ntc45j7a.js",
+      "sha256": "3e8c4b1ea2f05f7c3659cdbef8f32104ccfb651e6c16bc1ff0ae0cfc85e83fcf",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/22bl1ntc45j7a.js"
+    },
+    {
+      "file": "0c0hxoamwjsbw.js",
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/0c0hxoamwjsbw.js"
+    },
+    {
+      "file": "2otzwvzehfo-q.js",
+      "sha256": "97798c9777dd92565d27447d89011da954e64646fa4513992d3c88fd4f31914f",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/2otzwvzehfo-q.js"
+    },
+    {
+      "file": "0xqyn8hc8g_i9.js",
+      "sha256": "eb4b9566e307abc4a626ee3afb8655793453910a779a7f3b5f8783aaa36da502",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/0xqyn8hc8g_i9.js"
+    },
+    {
+      "file": "0nw3uwyb8k1aq.js",
+      "sha256": "2ba54be84123411e8ee5b2ae662f09e8d0707329d34e405c5f66329b8487472b",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/0nw3uwyb8k1aq.js"
+    },
+    {
+      "file": "0xc9ccp8rhvxd.js",
+      "sha256": "e7ae2acbffb6c1ba991007aae7f64efc5a8de0cb7831ba6d85b3e5f466013f3e",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/0xc9ccp8rhvxd.js"
+    },
+    {
+      "file": "3xaiarmoap96i.js",
+      "sha256": "13979b82f92572f3bf1cdfc05185b965dc73949d40eea7c6a432c16bb0e1ac68",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/3xaiarmoap96i.js"
+    },
+    {
+      "file": "homepage-1.css",
+      "sha256": "06e8b0364d5a795aa784a1b4fd6921e4ec4640759168f26fb2f485a68b5da346",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/16wj4yt_3ruaw.css"
+    },
+    {
+      "file": "homepage-0.css",
+      "sha256": "4415da3200df702f99be5590b7f226191646b5a85ad1ad4c993bbf3bee68c752",
+      "url": "https://mobbin.com/mobbin-marketing-pages/_next/static/immutable/chunks/1k6xfzf-m3k_2.css"
+    }
+  ]
+}

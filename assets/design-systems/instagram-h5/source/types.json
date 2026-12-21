@@ -1,0 +1,272 @@
+[
+  {
+    "id": "Button",
+    "exportName": "Button",
+    "label": "按钮",
+    "classification": "mapped",
+    "category": "操作",
+    "referenceType": "Button",
+    "scenario": "当用户需要读懂动作含义再做决定时，使用文字按钮。高频且含义明确的动作可用图标按钮。",
+    "tokenRefs": [
+      "component.Button.primary.fill",
+      "component.Button.accent.fill",
+      "component.Button.secondary.fill",
+      "component.Button.height",
+      "component.Button.radius",
+      "component.Button.compactRadius",
+      "semantic.color.text.inverse",
+      "semantic.weight.strong"
+    ]
+  },
+  {
+    "id": "Icon",
+    "exportName": "Icon",
+    "label": "图标图形",
+    "classification": "graphic",
+    "category": "图形素材",
+    "role": "graphic",
+    "scenario": "先看图形有没有独立动作。搜索框前的放大镜提示可以输入，文字旁的心形可以标识喜欢数量。需要点击时改用图标按钮。",
+    "tokenRefs": [
+      "component.Icon.size"
+    ]
+  },
+  {
+    "id": "IconButton",
+    "exportName": "IconButton",
+    "label": "图标按钮",
+    "classification": "extension",
+    "category": "操作",
+    "family": "IconButton",
+    "role": "action",
+    "referenceType": null,
+    "scenario": "关闭、返回、分享等单次操作只绑定点击。需要保留状态时传入 active，给按钮设置能读出动作的名称。",
+    "tokenRefs": [
+      "component.IconButton.height",
+      "component.Icon.size"
+    ]
+  },
+  {
+    "id": "Photo",
+    "exportName": "Image",
+    "label": "图片",
+    "classification": "mapped",
+    "category": "信息展示",
+    "referenceType": "Image",
+    "scenario": "重点在图片内容时使用，比例取决于同组图片的呈现方式。表达人物身份时用头像。",
+    "tokenRefs": []
+  },
+  {
+    "id": "Avatar",
+    "exportName": "Avatar",
+    "label": "头像",
+    "classification": "mapped",
+    "category": "信息展示",
+    "referenceType": "Avatar",
+    "scenario": "当人物或组织身份需要被快速识别时使用。图片旁保留可读名称。",
+    "tokenRefs": [
+      "component.Avatar.radius"
+    ]
+  },
+  {
+    "id": "Badge",
+    "exportName": "Badge",
+    "label": "徽标",
+    "classification": "mapped",
+    "category": "信息展示",
+    "referenceType": "Badge",
+    "scenario": "状态会影响用户下一步判断时使用。让用户在不辨别颜色的情况下也能读懂状态。",
+    "tokenRefs": [
+      "component.Badge.active",
+      "semantic.radius.full",
+      "semantic.font.caption"
+    ]
+  },
+  {
+    "id": "Stat",
+    "exportName": "Statistic",
+    "label": "统计数值",
+    "classification": "extension",
+    "category": "信息展示",
+    "referenceType": null,
+    "scenario": "展示一个可独立理解的数字时使用。多个数字并排时统一单位和标签位置。",
+    "tokenRefs": [
+      "semantic.font.subtitle",
+      "semantic.font.caption"
+    ]
+  },
+  {
+    "id": "Chart",
+    "exportName": "ProportionBar",
+    "label": "占比条",
+    "classification": "extension",
+    "category": "信息展示",
+    "referenceType": null,
+    "scenario": "需要比较部分和整体的关系时使用。只看绝对数量时用数据指标。",
+    "tokenRefs": [
+      "semantic.space.tight",
+      "semantic.radius.full"
+    ]
+  },
+  {
+    "id": "Reaction",
+    "exportName": "Reaction",
+    "label": "喜欢计数",
+    "classification": "variant",
+    "category": "操作",
+    "family": "IconButton",
+    "role": "counter",
+    "scenario": "用户能表达喜欢并看到总数时使用。再点一次撤销，图形与数字同步恢复。只展示数量时用静态图标和文字。",
+    "tokenRefs": [
+      "component.Reaction.active",
+      "component.IconButton.height",
+      "component.Icon.size"
+    ]
+  },
+  {
+    "id": "Bookmark",
+    "exportName": "Bookmark",
+    "label": "收藏按钮",
+    "classification": "variant",
+    "category": "操作",
+    "family": "IconButton",
+    "role": "toggle",
+    "scenario": "用户需要保存或移除个人标记时使用。仅切换自己的状态，保留原内容和浏览位置。",
+    "tokenRefs": [
+      "component.IconButton.height",
+      "component.Icon.size"
+    ]
+  },
+  {
+    "id": "Search",
+    "exportName": "SearchBar",
+    "label": "搜索框",
+    "classification": "mapped",
+    "category": "输入与筛选",
+    "referenceType": "SearchBar",
+    "scenario": "需要输入关键词筛选集合时使用。放大镜只提示输入用途。若点放大镜才开始搜索，把提交动作交给独立按钮。",
+    "tokenRefs": [
+      "component.SearchBar.fill",
+      "component.Icon.size",
+      "semantic.size.control",
+      "semantic.radius.full"
+    ]
+  },
+  {
+    "id": "Input",
+    "exportName": "Input",
+    "label": "文本输入框",
+    "classification": "mapped",
+    "category": "输入与筛选",
+    "referenceType": "Input",
+    "scenario": "录入一个需要保留或提交的字段时使用。即时查找现有内容时用搜索框。",
+    "tokenRefs": [
+      "component.Input.height",
+      "component.Input.radius",
+      "semantic.color.text.secondary",
+      "semantic.color.text.primary"
+    ]
+  },
+  {
+    "id": "Code",
+    "exportName": "CodeInput",
+    "label": "验证码输入框",
+    "classification": "extension",
+    "category": "输入与筛选",
+    "referenceType": null,
+    "scenario": "输入具有固定长度的数字串时使用。长度不固定时保留连续输入框。",
+    "tokenRefs": [
+      "semantic.size.field",
+      "semantic.radius.medium"
+    ]
+  },
+  {
+    "id": "Tabs",
+    "exportName": "Tabs",
+    "label": "选项卡",
+    "classification": "mapped",
+    "category": "导航与切换",
+    "referenceType": "Tabs",
+    "scenario": "用户在同一区域切换几种并列视图时使用。只改变结果范围时用筛选标签。",
+    "tokenRefs": [
+      "semantic.size.control"
+    ]
+  },
+  {
+    "id": "Topics",
+    "exportName": "Filter",
+    "label": "筛选",
+    "classification": "mapped",
+    "category": "输入与筛选",
+    "referenceType": "Filter",
+    "scenario": "用户需要快速缩小同一组结果时使用。保留默认或全部选项以便恢复。",
+    "tokenRefs": [
+      "semantic.color.surface.subtle",
+      "semantic.radius.full"
+    ]
+  },
+  {
+    "id": "Dots",
+    "exportName": "Indicator",
+    "label": "分页器",
+    "classification": "mapped",
+    "category": "导航与切换",
+    "referenceType": "Indicator",
+    "scenario": "用户在少量同类内容中逐项浏览时使用。需要按名称跳转时改用标签。",
+    "tokenRefs": [
+      "semantic.color.action.primary",
+      "semantic.color.text.secondary"
+    ]
+  },
+  {
+    "id": "Row",
+    "exportName": "ListItem",
+    "label": "列表项",
+    "classification": "mapped",
+    "category": "信息展示",
+    "referenceType": "List",
+    "scenario": "需要在多条对象之间比较或进入详情时使用。整行与末端操作分别响应，点击末端按钮不应打开详情。",
+    "tokenRefs": [
+      "semantic.space.tight",
+      "semantic.font.caption"
+    ]
+  },
+  {
+    "id": "Sheet",
+    "exportName": "BottomSheet",
+    "label": "半页弹窗",
+    "classification": "mapped",
+    "category": "浮层",
+    "referenceType": "BottomSheet",
+    "scenario": "用户完成一次短操作后还要回到原位置时使用。多步骤任务可单独成页。",
+    "tokenRefs": [
+      "component.BottomSheet.fill"
+    ]
+  },
+  {
+    "id": "NavBar",
+    "exportName": "BottomTab",
+    "label": "底部导航栏",
+    "classification": "mapped",
+    "category": "导航与切换",
+    "referenceType": "BottomTab",
+    "scenario": "在需要随时切换的顶层任务之间导航。局部视图切换使用分页标签。",
+    "tokenRefs": [
+      "semantic.radius.full",
+      "component.IconButton.height"
+    ]
+  },
+  {
+    "id": "Toolbar",
+    "exportName": "BottomBar",
+    "label": "底部功能栏",
+    "classification": "mapped",
+    "category": "操作",
+    "referenceType": "BottomBar",
+    "scenario": "需要在多种工具间反复切换时使用，例如裁剪、添加文字和调整滤镜。单个操作用一个按钮即可。",
+    "tokenRefs": [
+      "component.BottomBar.fill",
+      "component.Icon.size",
+      "semantic.color.text.inverse"
+    ]
+  }
+]

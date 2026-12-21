@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "mobbin-style",
+      "name": "Mobbin Style",
+      "aliases": [
+        "mobbin",
+        "mobin-style",
+        "Mobbin风格",
+        "Mobbin官网风格",
+        "mobbin-web",
+        "Mobbin Web 风格",
+        "摩比",
+        "摩比设计系统"
+      ],
+      "summary": "白底、近黑主操作、浅灰表面与柔和圆角，适合灵感 / 资源与产品站；包含 HTML、React/npm、功能模块布局与首屏 / 页面动效。",
+      "tags": [
+        "黑白",
+        "留白",
+        "极简",
+        "Design Token",
+        "HTML",
+        "React",
+        "npm",
+        "组件",
+        "图标",
+        "页面布局",
+        "动效",
+        "首屏",
+        "转场",
+        "loading",
+        "品牌风格",
+        "营销官网"
+      ],
+      "manifest": "assets/design-systems/mobbin-style/manifest.json",
+      "added_at": "2026-12-04",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "kind": "implementation",
+      "version": "1.1.0",
+      "skill": "mobbin-style",
+      "skill_entry": "assets/design-systems/mobbin-style/SKILL.md"
+    },
+    {
+      "id": "instagram-h5",
+      "name": "Instagram H5",
+      "aliases": [
+        "Instagram",
+        "IG",
+        "instagram-ios",
+        "Instagram 风格",
+        "Ins 风格"
+      ],
+      "version": "0.5.1",
+      "kind": "implementation",
+      "summary": "独立 React 19 实现，适合影像动态、作品网格和内容讨论。",
+      "tags": [
+        "影像社交",
+        "React",
+        "H5",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/instagram-h5/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "instagram-h5",
+      "skill_entry": "assets/design-systems/instagram-h5/SKILL.md"
+    },
+    {
+      "id": "duolingo-ios",
+      "name": "Duolingo iOS",
+      "aliases": [
+        "Duolingo",
+        "Duolingo风格",
+        "多邻国",
+        "多邻国风格"
+      ],
+      "version": "0.3.2",
+      "kind": "reference",
+      "summary": "研究参考。圆润粗体与厚底控件塑造按压感。绿色用于检查，章节和难度各有色彩。适合可判定对错、需要即时反馈的练习。开放式创作不宜强制评分。",
+      "tags": [
+        "语言学习",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/duolingo-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "duolingo-ios",
+      "skill_entry": "assets/design-systems/duolingo-ios/SKILL.md"
+    },
+    {
+      "id": "headspace-ios",
+      "name": "Headspace iOS",
+      "aliases": [
+        "Headspace",
+        "Headspace风格"
+      ],
+      "version": "0.4.0",
+      "kind": "reference",
+      "summary": "研究参考。暖黄与橙色大色块组织情绪，练习页弱化边框，用单一深色播放键聚焦。适合轻量练习、课程和沉浸播放，不适合密集数据面板。",
+      "tags": [
+        "冥想与睡眠",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/headspace-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "headspace-ios",
+      "skill_entry": "assets/design-systems/headspace-ios/SKILL.md"
+    },
+    {
+      "id": "turo-ios",
+      "name": "Turo iOS",
+      "aliases": [
+        "Turo",
+        "Turo风格"
+      ],
+      "version": "0.4.0",
+      "kind": "reference",
+      "summary": "研究参考。白底黑字，紫色集中于操作。大图承担识别，结果行把价格和条件分开。适合按时段比较非标供给、核对费用和跟踪预约。租客关注价格与取还，车主关注车辆、日历和经营指标。未验证支付流程。",
+      "tags": [
+        "出行租车",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/turo-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "turo-ios",
+      "skill_entry": "assets/design-systems/turo-ios/SKILL.md"
+    },
+    {
+      "id": "how-we-feel-ios",
+      "name": "How We Feel iOS",
+      "aliases": [
+        "How We Feel",
+        "How We Feel风格"
+      ],
+      "version": "0.4.0",
+      "kind": "reference",
+      "summary": "研究参考。黑底高反差，彩色环和有机形状承载情绪，衬线标题与控件形成反差。适合感受选择与个人回顾。颜色需要文字辅助，不承担医学判断。",
+      "tags": [
+        "情绪记录",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/how-we-feel-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "how-we-feel-ios",
+      "skill_entry": "assets/design-systems/how-we-feel-ios/SKILL.md"
+    },
+    {
+      "id": "ahead-ios",
+      "name": "Ahead iOS",
+      "aliases": [
+        "Ahead",
+        "Ahead风格"
+      ],
+      "version": "0.3.0",
+      "kind": "reference",
+      "summary": "研究参考。淡紫渐变衬托轻量提醒，路径页使用浅蓝场景和高对比紫色节点。适合短练习和循序解锁的任务，平级选项不应强加顺序。",
+      "tags": [
+        "习惯养成",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/ahead-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "ahead-ios",
+      "skill_entry": "assets/design-systems/ahead-ios/SKILL.md"
+    },
+    {
+      "id": "muse-ios",
+      "name": "Muse iOS",
+      "aliases": [
+        "Muse",
+        "Muse风格"
+      ],
+      "version": "0.4.0",
+      "kind": "reference",
+      "summary": "研究参考。浅灰画布叠白色圆角卡片，细阴影区分层级，蓝色标识确认和当前操作。适合需要上下文和用户确认的助手。实际交易需要单独实现权限、校验与审计。",
+      "tags": [
+        "AI 助手",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/muse-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "muse-ios",
+      "skill_entry": "assets/design-systems/muse-ios/SKILL.md"
+    },
+    {
+      "id": "savee-ios",
+      "name": "Savee iOS",
+      "aliases": [
+        "Savee",
+        "Savee风格"
+      ],
+      "version": "0.3.0",
+      "kind": "reference",
+      "summary": "研究参考。接近黑色的画布、极窄列间距和浮动导航。详情页将操作退到主图之后。适合先看图再做选择的收藏工具，无法从封面判断的对象须补标题。",
+      "tags": [
+        "灵感收藏",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/savee-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "savee-ios",
+      "skill_entry": "assets/design-systems/savee-ios/SKILL.md"
+    },
+    {
+      "id": "stoic-ios",
+      "name": "stoic. iOS",
+      "aliases": [
+        "stoic.",
+        "stoic.风格"
+      ],
+      "version": "0.3.0",
+      "kind": "reference",
+      "summary": "研究参考。纸灰背景、黑白反差、宽松留白。选中时反转整块颜色，插画只占一处。适合书写、回顾与短问答。多层导航和密集操作会破坏专注。",
+      "tags": [
+        "日记与反思",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/stoic-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "stoic-ios",
+      "skill_entry": "assets/design-systems/stoic-ios/SKILL.md"
+    },
+    {
+      "id": "bond-ios",
+      "name": "Bond iOS",
+      "aliases": [
+        "Bond",
+        "Bond风格"
+      ],
+      "version": "0.3.0",
+      "kind": "reference",
+      "summary": "研究参考。浅灰底和小块白色浮层留出呼吸空间，建议用轻量胶囊，关键决定用黑色实底。适合熟人协作和基于上下文的建议，私人内容需要明确权限。",
+      "tags": [
+        "好友互动",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/bond-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "bond-ios",
+      "skill_entry": "assets/design-systems/bond-ios/SKILL.md"
+    },
+    {
+      "id": "farfetch-ios",
+      "name": "FARFETCH iOS",
+      "aliases": [
+        "FARFETCH",
+        "FARFETCH风格"
+      ],
+      "version": "0.2.0",
+      "kind": "reference",
+      "summary": "研究参考。大写宽体标题与衬线导语建立杂志节奏，进入交易后切换为紧凑无衬线信息。大面积白底，黑色操作，促销信息局部用红。适合精品目录、策展和多规格选购。商品图与价格信息要齐备。涵盖订单确认与取消入口，未覆盖完整退货或暗色主题。",
+      "tags": [
+        "时尚电商",
+        "参考",
+        "iOS",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/farfetch-ios/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "farfetch-ios",
+      "skill_entry": "assets/design-systems/farfetch-ios/SKILL.md"
+    },
+    {
+      "id": "instagram-web",
+      "name": "Instagram Web",
+      "aliases": [
+        "Instagram 官网样例"
+      ],
+      "version": "0.1.0",
+      "kind": "legacy",
+      "summary": "旧版表单样例，仅供参考。以深灰文字、蓝色主操作与圆角控件建立清晰的输入顺序。基于官网公开入口的样式，生成独立活动报名示例。仅供单页表单布局参考，未通过发布验收。",
+      "tags": [
+        "表单报名",
+        "参考",
+        "Web",
+        "Token"
+      ],
+      "manifest": "assets/design-systems/instagram-web/manifest.json",
+      "added_at": "2026-12-17",
+      "updated_at": "2026-12-17",
+      "archived": false,
+      "skill": "instagram-web",
+      "skill_entry": "assets/design-systems/instagram-web/SKILL.md"
+    }
+  ]
+}

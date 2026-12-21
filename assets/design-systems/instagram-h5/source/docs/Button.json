@@ -1,0 +1,93 @@
+{
+  "id": "Button",
+  "label": "按钮",
+  "usage": "任务提交用主操作，行内强调用紧凑实色，同组低优先级用弱底。",
+  "api": "variant, disabled, onClick, children",
+  "kind": "components",
+  "scenario": "当用户需要读懂动作含义再做决定时，使用文字按钮。高频且含义明确的动作可用图标按钮。",
+  "refs": [
+    "join",
+    "profile"
+  ],
+  "deps": [],
+  "category": "操作",
+  "controls": {
+    "variant": [
+      "类型",
+      [
+        "primary",
+        "accent",
+        "secondary"
+      ]
+    ],
+    "children": [
+      "文字",
+      "继续"
+    ],
+    "disabled": [
+      "禁用",
+      false
+    ]
+  },
+  "exportName": "Button",
+  "scope": "主操作、强调和次操作按 variant 切换。",
+  "referenceType": "Button",
+  "classification": "mapped",
+  "properties": [
+    {
+      "key": "variant",
+      "label": "类型",
+      "type": "primary / accent / secondary"
+    },
+    {
+      "key": "disabled",
+      "label": "禁用",
+      "type": "boolean"
+    },
+    {
+      "key": "onClick",
+      "label": "点击",
+      "type": "函数"
+    },
+    {
+      "key": "children",
+      "label": "内容",
+      "type": "ReactNode"
+    }
+  ],
+  "tokens": [
+    "primary.fill",
+    "accent.fill",
+    "secondary.fill",
+    "height",
+    "radius",
+    "compactRadius"
+  ],
+  "tokenRefs": [
+    "component.Button.primary.fill",
+    "component.Button.accent.fill",
+    "component.Button.secondary.fill",
+    "component.Button.height",
+    "component.Button.radius",
+    "component.Button.compactRadius",
+    "semantic.color.text.inverse",
+    "semantic.weight.strong"
+  ],
+  "example": "<Button onClick={submit}>确定</Button>",
+  "visible": {
+    "icons": [],
+    "media": []
+  },
+  "code": "export function Button({ variant = 'primary', onClick, disabled, children = '继续' }) {\n  return (\n    <button className={'btn ' + variant} disabled={disabled} onClick={onClick}>\n      {children}\n    </button>\n  )\n}",
+  "bindings": [
+    "component.Button.primary.fill",
+    "component.Button.accent.fill",
+    "component.Button.secondary.fill",
+    "component.Button.height",
+    "component.Button.radius",
+    "component.Button.compactRadius",
+    "semantic.color.text.inverse",
+    "semantic.weight.strong"
+  ],
+  "key": "instagram-h5/components/Button"
+}

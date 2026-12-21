@@ -1,0 +1,4 @@
+interface:
+  display_name: "CC的灵感"
+  short_description: "查找参考网站与设计素材，或调用已收藏设计系统改造 HTML、开发 React 页面"
+  default_prompt: "使用 $cc-inspiration 展示我的灵感参考与设计系统，并按我的需求查找参考或调用对应系统。"

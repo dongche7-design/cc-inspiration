@@ -1,0 +1,141 @@
+{
+  "version": "1.1.0",
+  "sourceUrl": "https://mobbin.com/homepage",
+  "capturedAt": "2026-12-04",
+  "tokens": {
+    "hero.line.duration": {
+      "value": 500,
+      "unit": "ms",
+      "origin": "source",
+      "source": "1k6xfzf-m3k_2.css .heroTitleLine"
+    },
+    "hero.line.stagger": {
+      "value": 60,
+      "unit": "ms",
+      "origin": "source",
+      "source": "heroTitleLineSecond/Third delays 60/120ms"
+    },
+    "hero.support.delay": {
+      "value": 180,
+      "unit": "ms",
+      "origin": "source",
+      "source": "heroSupportingReveal"
+    },
+    "hero.blur": {
+      "value": 8,
+      "unit": "px",
+      "origin": "source",
+      "source": "titleReveal/supportingReveal keyframes"
+    },
+    "hero.icon.openDelay": {
+      "value": 1400,
+      "unit": "ms",
+      "origin": "source",
+      "source": "0qj3ecqz__fed.js HeroTextAnimation/v"
+    },
+    "hero.icon.openDuration": {
+      "value": 260,
+      "unit": "ms",
+      "origin": "source",
+      "source": "hero-slot-open"
+    },
+    "hero.icon.enterDelay": {
+      "value": 90,
+      "unit": "ms",
+      "origin": "source",
+      "source": "hero-slot-inner animationDelay"
+    },
+    "hero.icon.duration": {
+      "value": 440,
+      "unit": "ms",
+      "origin": "source",
+      "source": "0xqyn8hc8g_i9.js module590687"
+    },
+    "hero.icon.firstCycle": {
+      "value": 2540,
+      "unit": "ms",
+      "origin": "source",
+      "source": "HeroTextAnimation E useRef2540"
+    },
+    "hero.icon.cycleInterval": {
+      "value": 2040,
+      "unit": "ms",
+      "origin": "source",
+      "source": "440+1600"
+    },
+    "reveal.duration": {
+      "value": 1000,
+      "unit": "ms",
+      "origin": "source",
+      "source": "1lnxq14d6rp2p.js module673195"
+    },
+    "reveal.offset": {
+      "value": 24,
+      "unit": "px",
+      "origin": "source",
+      "source": "Reveal translateY24"
+    },
+    "reveal.threshold": {
+      "value": 0.2,
+      "origin": "source",
+      "source": "useRevealOnScroll IntersectionObserver"
+    },
+    "reveal.ease": {
+      "value": "cubic-bezier(0.19,1,0.22,1)",
+      "origin": "source",
+      "source": "ENTRANCE_EASE"
+    },
+    "showcase.duration": {
+      "value": 500,
+      "unit": "ms",
+      "origin": "source",
+      "source": "0qj3ecqz__fed.js N/b layer variants"
+    },
+    "showcase.offset": {
+      "value": 8,
+      "unit": "px",
+      "origin": "source",
+      "source": "incoming y8/outgoing y-8"
+    },
+    "showcase.restScale": {
+      "value": 0.98,
+      "origin": "source",
+      "source": "Animations card restScale"
+    },
+    "showcase.ease": {
+      "value": "cubic-bezier(0.22,1,0.36,1)",
+      "origin": "source",
+      "source": "N/y layer transition"
+    },
+    "page.enterDuration": {
+      "value": 360,
+      "unit": "ms",
+      "origin": "extension",
+      "source": "Reusable page-deck implementation; not verified Mobbin router timing"
+    },
+    "page.exitDuration": {
+      "value": 180,
+      "unit": "ms",
+      "origin": "extension",
+      "source": "Reusable page-deck implementation"
+    },
+    "page.offset": {
+      "value": 24,
+      "unit": "px",
+      "origin": "extension",
+      "source": "Reusable horizontal navigation continuity"
+    },
+    "loader.exitDuration": {
+      "value": 280,
+      "unit": "ms",
+      "origin": "extension",
+      "source": "Opt-in resource loading gate; not a claimed Mobbin full-screen loader"
+    },
+    "loader.maxWait": {
+      "value": 10000,
+      "unit": "ms",
+      "origin": "extension",
+      "source": "Prevent permanently blocked content"
+    }
+  }
+}

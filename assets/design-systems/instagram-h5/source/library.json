@@ -1,0 +1,1998 @@
+{
+  "version": "0.5.1",
+  "records": [
+    {
+      "id": "Button",
+      "key": "instagram-h5/components/Button",
+      "kind": "components",
+      "category": "操作",
+      "exportName": "Button",
+      "label": "按钮",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "join",
+        "profile"
+      ],
+      "api": "variant, disabled, onClick, children",
+      "scenario": "当用户需要读懂动作含义再做决定时，使用文字按钮。高频且含义明确的动作可用图标按钮。"
+    },
+    {
+      "id": "Icon",
+      "key": "instagram-h5/components/Icon",
+      "kind": "components",
+      "category": "图形素材",
+      "exportName": "Icon",
+      "label": "图标图形",
+      "bindings": [
+        "component.Icon.size"
+      ],
+      "visible": {
+        "icons": [
+          "heart",
+          "clock",
+          "lock"
+        ],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "feed"
+      ],
+      "api": "name, filled",
+      "scenario": "先看图形有没有独立动作。搜索框前的放大镜提示可以输入，文字旁的心形可以标识喜欢数量。需要点击时改用图标按钮。"
+    },
+    {
+      "id": "IconButton",
+      "key": "instagram-h5/components/IconButton",
+      "kind": "components",
+      "category": "操作",
+      "exportName": "IconButton",
+      "label": "图标按钮",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height"
+      ],
+      "visible": {
+        "icons": [
+          "x"
+        ],
+        "media": []
+      },
+      "deps": [
+        "Icon"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "api": "name, label, onClick, active, count, disabled",
+      "scenario": "关闭、返回、分享等单次操作只绑定点击。需要保留状态时传入 active，给按钮设置能读出动作的名称。"
+    },
+    {
+      "id": "Photo",
+      "key": "instagram-h5/components/Image",
+      "kind": "components",
+      "category": "信息展示",
+      "exportName": "Image",
+      "label": "图片",
+      "bindings": [],
+      "visible": {
+        "icons": [],
+        "media": [
+          0
+        ]
+      },
+      "deps": [],
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "api": "src, alt, ratio",
+      "scenario": "重点在图片内容时使用，比例取决于同组图片的呈现方式。表达人物身份时用头像。"
+    },
+    {
+      "id": "Avatar",
+      "key": "instagram-h5/components/Avatar",
+      "kind": "components",
+      "category": "信息展示",
+      "exportName": "Avatar",
+      "label": "头像",
+      "bindings": [
+        "component.Avatar.radius"
+      ],
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "deps": [
+        "Photo"
+      ],
+      "refs": [
+        "profile",
+        "feed"
+      ],
+      "api": "src, alt, size, ring",
+      "scenario": "当人物或组织身份需要被快速识别时使用。图片旁保留可读名称。"
+    },
+    {
+      "id": "Badge",
+      "key": "instagram-h5/components/Badge",
+      "kind": "components",
+      "category": "信息展示",
+      "exportName": "Badge",
+      "label": "徽标",
+      "bindings": [
+        "component.Badge.active",
+        "semantic.radius.full",
+        "semantic.font.caption"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "live"
+      ],
+      "api": "children",
+      "scenario": "状态会影响用户下一步判断时使用。让用户在不辨别颜色的情况下也能读懂状态。"
+    },
+    {
+      "id": "Stat",
+      "key": "instagram-h5/components/Statistic",
+      "kind": "components",
+      "category": "信息展示",
+      "exportName": "Statistic",
+      "label": "统计数值",
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "stats",
+        "profile"
+      ],
+      "api": "value, label",
+      "scenario": "展示一个可独立理解的数字时使用。多个数字并排时统一单位和标签位置。"
+    },
+    {
+      "id": "Chart",
+      "key": "instagram-h5/components/ProportionBar",
+      "kind": "components",
+      "category": "信息展示",
+      "exportName": "ProportionBar",
+      "label": "占比条",
+      "bindings": [
+        "semantic.space.tight",
+        "semantic.radius.full"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "stats"
+      ],
+      "api": "value, label",
+      "scenario": "需要比较部分和整体的关系时使用。只看绝对数量时用数据指标。"
+    },
+    {
+      "id": "Reaction",
+      "key": "instagram-h5/components/Reaction",
+      "kind": "components",
+      "category": "操作",
+      "exportName": "Reaction",
+      "label": "喜欢计数",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "visible": {
+        "icons": [
+          "heart"
+        ],
+        "media": []
+      },
+      "deps": [
+        "IconButton"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "api": "initial, onChange",
+      "scenario": "用户能表达喜欢并看到总数时使用。再点一次撤销，图形与数字同步恢复。只展示数量时用静态图标和文字。"
+    },
+    {
+      "id": "Bookmark",
+      "key": "instagram-h5/components/Bookmark",
+      "kind": "components",
+      "category": "操作",
+      "exportName": "Bookmark",
+      "label": "收藏按钮",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height"
+      ],
+      "visible": {
+        "icons": [
+          "bookmark"
+        ],
+        "media": []
+      },
+      "deps": [
+        "IconButton"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "api": "onChange",
+      "scenario": "用户需要保存或移除个人标记时使用。仅切换自己的状态，保留原内容和浏览位置。"
+    },
+    {
+      "id": "Search",
+      "key": "instagram-h5/components/SearchBar",
+      "kind": "components",
+      "category": "输入与筛选",
+      "exportName": "SearchBar",
+      "label": "搜索框",
+      "bindings": [
+        "component.Icon.size",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full"
+      ],
+      "visible": {
+        "icons": [
+          "search"
+        ],
+        "media": []
+      },
+      "deps": [
+        "Icon"
+      ],
+      "refs": [
+        "search",
+        "dm",
+        "settings"
+      ],
+      "api": "placeholder, onChange",
+      "scenario": "需要输入关键词筛选集合时使用。放大镜只提示输入用途。若点放大镜才开始搜索，把提交动作交给独立按钮。"
+    },
+    {
+      "id": "Input",
+      "key": "instagram-h5/components/Input",
+      "kind": "components",
+      "category": "输入与筛选",
+      "exportName": "Input",
+      "label": "文本输入框",
+      "bindings": [
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "join",
+        "login"
+      ],
+      "api": "label, type, onChange",
+      "scenario": "录入一个需要保留或提交的字段时使用。即时查找现有内容时用搜索框。"
+    },
+    {
+      "id": "Code",
+      "key": "instagram-h5/components/CodeInput",
+      "kind": "components",
+      "category": "输入与筛选",
+      "exportName": "CodeInput",
+      "label": "验证码输入框",
+      "bindings": [
+        "semantic.size.field",
+        "semantic.radius.medium"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "join"
+      ],
+      "api": "length, onChange",
+      "scenario": "输入具有固定长度的数字串时使用。长度不固定时保留连续输入框。"
+    },
+    {
+      "id": "Tabs",
+      "key": "instagram-h5/components/Tabs",
+      "kind": "components",
+      "category": "导航与切换",
+      "exportName": "Tabs",
+      "label": "选项卡",
+      "bindings": [
+        "semantic.size.control"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "profile",
+        "reels",
+        "stats"
+      ],
+      "api": "items, active, onSelect",
+      "scenario": "用户在同一区域切换几种并列视图时使用。只改变结果范围时用筛选标签。"
+    },
+    {
+      "id": "Topics",
+      "key": "instagram-h5/components/Filter",
+      "kind": "components",
+      "category": "输入与筛选",
+      "exportName": "Filter",
+      "label": "筛选",
+      "bindings": [
+        "semantic.size.control",
+        "semantic.color.surface.subtle",
+        "semantic.radius.full"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [
+        "Tabs"
+      ],
+      "refs": [
+        "search"
+      ],
+      "api": "items, onSelect",
+      "scenario": "用户需要快速缩小同一组结果时使用。保留默认或全部选项以便恢复。"
+    },
+    {
+      "id": "Dots",
+      "key": "instagram-h5/components/Indicator",
+      "kind": "components",
+      "category": "导航与切换",
+      "exportName": "Indicator",
+      "label": "分页器",
+      "bindings": [
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "feed"
+      ],
+      "api": "count, active, onSelect",
+      "scenario": "用户在少量同类内容中逐项浏览时使用。需要按名称跳转时改用标签。"
+    },
+    {
+      "id": "Row",
+      "key": "instagram-h5/components/ListItem",
+      "kind": "components",
+      "category": "信息展示",
+      "exportName": "ListItem",
+      "label": "列表项",
+      "bindings": [
+        "component.Avatar.radius",
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "deps": [
+        "Avatar"
+      ],
+      "refs": [
+        "dm",
+        "comment",
+        "feed"
+      ],
+      "api": "name, note, src, action, onClick",
+      "scenario": "需要在多条对象之间比较或进入详情时使用。整行与末端操作分别响应，点击末端按钮不应打开详情。"
+    },
+    {
+      "id": "Sheet",
+      "key": "instagram-h5/components/BottomSheet",
+      "kind": "components",
+      "category": "浮层",
+      "exportName": "BottomSheet",
+      "label": "半页弹窗",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.BottomSheet.fill"
+      ],
+      "visible": {
+        "icons": [
+          "x"
+        ],
+        "media": []
+      },
+      "deps": [
+        "IconButton"
+      ],
+      "refs": [
+        "comment",
+        "stats"
+      ],
+      "api": "title, onClose, children",
+      "scenario": "用户完成一次短操作后还要回到原位置时使用。多步骤任务可单独成页。"
+    },
+    {
+      "id": "NavBar",
+      "key": "instagram-h5/components/BottomTab",
+      "kind": "components",
+      "category": "导航与切换",
+      "exportName": "BottomTab",
+      "label": "底部导航栏",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "semantic.radius.full"
+      ],
+      "visible": {
+        "icons": [
+          "house",
+          "clapperboard",
+          "send",
+          "search",
+          "circle-user-round"
+        ],
+        "media": []
+      },
+      "deps": [
+        "IconButton"
+      ],
+      "refs": [
+        "feed",
+        "reels",
+        "search",
+        "profile",
+        "dm"
+      ],
+      "api": "items, active, onSelect",
+      "scenario": "在需要随时切换的顶层任务之间导航。局部视图切换使用分页标签。"
+    },
+    {
+      "id": "Toolbar",
+      "key": "instagram-h5/components/BottomBar",
+      "kind": "components",
+      "category": "操作",
+      "exportName": "BottomBar",
+      "label": "底部功能栏",
+      "bindings": [
+        "component.Icon.size",
+        "component.BottomBar.fill",
+        "semantic.color.text.inverse"
+      ],
+      "visible": {
+        "icons": [
+          "music",
+          "type",
+          "layers",
+          "sliders-horizontal"
+        ],
+        "media": []
+      },
+      "deps": [
+        "Icon"
+      ],
+      "refs": [
+        "creator"
+      ],
+      "api": "items, onSelect",
+      "scenario": "需要在多种工具间反复切换时使用，例如裁剪、添加文字和调整滤镜。单个操作用一个按钮即可。"
+    },
+    {
+      "id": "MusicCard",
+      "key": "instagram-h5/modules/MusicCard",
+      "kind": "modules",
+      "category": "内容浏览",
+      "exportName": "MusicCard",
+      "label": "黑胶音乐卡",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.MusicCard.radius",
+        "component.MusicCard.caption",
+        "component.MusicCard.action"
+      ],
+      "visible": {
+        "icons": [
+          "send"
+        ],
+        "media": [
+          0
+        ]
+      },
+      "deps": [
+        "Photo",
+        "IconButton"
+      ],
+      "refs": [
+        "vinyl"
+      ],
+      "api": "audioSrc, cover, title, subtitle, onShare",
+      "scenario": "在阅读和对话中试听短音频，封套控制播放，转发独立响应。转速和声音为 H5 示例。",
+      "thumb": "preview/MusicCard.webp"
+    },
+    {
+      "id": "EmptyState",
+      "key": "instagram-h5/modules/EmptyState",
+      "kind": "modules",
+      "category": "反馈与操作",
+      "exportName": "EmptyState",
+      "label": "线性图标空状态",
+      "bindings": [
+        "component.EmptyState.title",
+        "component.EmptyState.description",
+        "component.EmptyState.stroke"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [],
+      "refs": [
+        "empty-data",
+        "empty-history"
+      ],
+      "api": "variant, title, description",
+      "scenario": "集合暂无记录或数据尚未就绪时使用，保留上层导航，说明产生内容的条件。",
+      "thumb": "preview/EmptyState.webp"
+    },
+    {
+      "id": "Post",
+      "key": "instagram-h5/modules/Post",
+      "kind": "modules",
+      "category": "内容浏览",
+      "exportName": "Post",
+      "label": "图文内容块",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "visible": {
+        "icons": [
+          "ellipsis",
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1,
+          0
+        ]
+      },
+      "deps": [
+        "Row",
+        "Carousel",
+        "Actions",
+        "Icon"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "api": "author, text, items, onComment, onOpen",
+      "scenario": "纵向阅读单条详情，头部标识来源，图片区下方紧邻操作与描述。",
+      "thumb": "preview/Post.webp"
+    },
+    {
+      "id": "Stories",
+      "key": "instagram-h5/modules/Stories",
+      "kind": "modules",
+      "category": "内容浏览",
+      "exportName": "Stories",
+      "label": "横向头像栏",
+      "bindings": [
+        "component.Avatar.radius"
+      ],
+      "visible": {
+        "icons": [],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "deps": [
+        "Avatar"
+      ],
+      "refs": [
+        "feed",
+        "profile",
+        "dm"
+      ],
+      "api": "items, onOpen",
+      "scenario": "并排展示可横滑的入口，适合联系人或创作者。",
+      "thumb": "preview/Stories.webp"
+    },
+    {
+      "id": "Carousel",
+      "key": "instagram-h5/modules/Carousel",
+      "kind": "modules",
+      "category": "内容浏览",
+      "exportName": "Carousel",
+      "label": "多图轮播",
+      "bindings": [
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary"
+      ],
+      "visible": {
+        "icons": [],
+        "media": [
+          0
+        ]
+      },
+      "deps": [
+        "Photo",
+        "Dots"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "api": "items, ratio",
+      "scenario": "同一对象的多个视角，点击前进或通过圆点定位。",
+      "thumb": "preview/Carousel.webp"
+    },
+    {
+      "id": "Actions",
+      "key": "instagram-h5/modules/Actions",
+      "kind": "modules",
+      "category": "反馈与操作",
+      "exportName": "Actions",
+      "label": "内容操作栏",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": []
+      },
+      "deps": [
+        "Reaction",
+        "IconButton",
+        "Bookmark"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "api": "onComment, onShare",
+      "scenario": "公开反馈在主侧，私人收藏移至末端。",
+      "thumb": "preview/Actions.webp"
+    },
+    {
+      "id": "Grid",
+      "key": "instagram-h5/modules/Grid",
+      "kind": "modules",
+      "category": "内容浏览",
+      "exportName": "Grid",
+      "label": "三列媒体网格",
+      "bindings": [],
+      "visible": {
+        "icons": [],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "deps": [
+        "Photo"
+      ],
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "api": "items, onOpen",
+      "scenario": "浏览相互独立的视觉对象，点击进入单项。",
+      "thumb": "preview/Grid.webp"
+    },
+    {
+      "id": "ProfileHeader",
+      "key": "instagram-h5/modules/ProfileHeader",
+      "kind": "modules",
+      "category": "身份与联系",
+      "exportName": "ProfileHeader",
+      "label": "身份与统计",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Avatar.radius",
+        "semantic.font.subtitle",
+        "semantic.font.caption"
+      ],
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "deps": [
+        "Avatar",
+        "Stat",
+        "Button"
+      ],
+      "refs": [
+        "profile"
+      ],
+      "api": "name, bio, stats, onMessage",
+      "scenario": "先识别主体和影响力，再决定是否建立联系。",
+      "thumb": "preview/ProfileHeader.webp"
+    },
+    {
+      "id": "Composer",
+      "key": "instagram-h5/modules/Composer",
+      "kind": "modules",
+      "category": "反馈与操作",
+      "exportName": "Composer",
+      "label": "行内发送区",
+      "bindings": [
+        "component.Icon.size",
+        "component.Avatar.radius"
+      ],
+      "visible": {
+        "icons": [],
+        "media": [
+          1
+        ]
+      },
+      "deps": [
+        "Avatar",
+        "Icon"
+      ],
+      "refs": [
+        "comment",
+        "live"
+      ],
+      "api": "placeholder, onSend",
+      "scenario": "在当前上下文补充短文本，内容非空才显示发送。",
+      "thumb": "preview/Composer.webp"
+    },
+    {
+      "id": "Comments",
+      "key": "instagram-h5/modules/Comments",
+      "kind": "modules",
+      "category": "反馈与操作",
+      "exportName": "Comments",
+      "label": "讨论面板",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "visible": {
+        "icons": [
+          "heart"
+        ],
+        "media": [
+          0,
+          1
+        ]
+      },
+      "deps": [
+        "Sheet",
+        "Row",
+        "Reaction",
+        "Composer"
+      ],
+      "refs": [
+        "comment"
+      ],
+      "api": "title, initial, onClose",
+      "scenario": "保留原内容，读取回复、输入、发送后原位更新。",
+      "thumb": "preview/Comments.webp"
+    },
+    {
+      "id": "MessageList",
+      "key": "instagram-h5/modules/MessageList",
+      "kind": "modules",
+      "category": "身份与联系",
+      "exportName": "MessageList",
+      "label": "会话列表",
+      "bindings": [
+        "component.Icon.size",
+        "component.Avatar.radius",
+        "semantic.space.tight",
+        "semantic.font.caption"
+      ],
+      "visible": {
+        "icons": [
+          "video"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "deps": [
+        "Row",
+        "Icon"
+      ],
+      "refs": [
+        "dm"
+      ],
+      "api": "items, onOpen",
+      "scenario": "按对象组织多条摘要，点击整行进入详情。",
+      "thumb": "preview/MessageList.webp"
+    },
+    {
+      "id": "Rail",
+      "key": "instagram-h5/modules/Rail",
+      "kind": "modules",
+      "category": "反馈与操作",
+      "exportName": "Rail",
+      "label": "悬浮操作列",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "bookmark"
+        ],
+        "media": []
+      },
+      "deps": [
+        "Reaction",
+        "IconButton",
+        "Bookmark"
+      ],
+      "refs": [
+        "reels"
+      ],
+      "api": "onComment",
+      "scenario": "沉浸阅读时把常用操作收在画面一侧。",
+      "thumb": "preview/Rail.webp"
+    },
+    {
+      "id": "Form",
+      "key": "instagram-h5/modules/Form",
+      "kind": "modules",
+      "category": "任务流程",
+      "exportName": "Form",
+      "label": "单任务表单",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [
+        "Input",
+        "Button"
+      ],
+      "refs": [
+        "join",
+        "login"
+      ],
+      "api": "title, label, action, onSubmit",
+      "scenario": "一次聚焦一个字段，填写后通过主操作推进。",
+      "thumb": "preview/Form.webp"
+    },
+    {
+      "id": "MusicMessage",
+      "key": "instagram-h5/templates/MusicMessage",
+      "kind": "templates",
+      "category": "私信",
+      "exportName": "MusicMessage",
+      "label": "私信音乐分享",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.MusicCard.radius",
+        "component.MusicCard.caption",
+        "component.MusicCard.action"
+      ],
+      "visible": {
+        "icons": [
+          "send"
+        ],
+        "media": [
+          1,
+          0
+        ]
+      },
+      "deps": [
+        "MusicCard",
+        "Avatar"
+      ],
+      "refs": [
+        "vinyl",
+        "dm"
+      ],
+      "api": "",
+      "scenario": "在对话中试听和转发音频，示例不发送真实消息。",
+      "thumb": "preview/MusicMessage.webp"
+    },
+    {
+      "id": "CommentHistory",
+      "key": "instagram-h5/templates/CommentHistory",
+      "kind": "templates",
+      "category": "个人主页",
+      "exportName": "CommentHistory",
+      "label": "评论记录",
+      "bindings": [
+        "semantic.size.control",
+        "component.EmptyState.title",
+        "component.EmptyState.description",
+        "component.EmptyState.stroke"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [
+        "EmptyState",
+        "Tabs"
+      ],
+      "refs": [
+        "empty-history"
+      ],
+      "api": "",
+      "scenario": "通过标签切换评论方向，在空内容区说明记录来源。",
+      "thumb": "preview/CommentHistory.webp"
+    },
+    {
+      "id": "Feed",
+      "key": "instagram-h5/templates/Feed",
+      "kind": "templates",
+      "category": "首页",
+      "exportName": "Feed",
+      "label": "动态首页",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill",
+        "semantic.radius.full"
+      ],
+      "visible": {
+        "icons": [
+          "plus",
+          "heart",
+          "ellipsis",
+          "message-circle",
+          "send",
+          "bookmark",
+          "house",
+          "clapperboard",
+          "search",
+          "circle-user-round"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "deps": [
+        "Stories",
+        "Post",
+        "Comments",
+        "Story",
+        "NavBar"
+      ],
+      "refs": [
+        "feed"
+      ],
+      "api": "title, open",
+      "scenario": "连续浏览内容，试试切图、喜欢与评论。",
+      "thumb": "preview/Feed.webp"
+    },
+    {
+      "id": "Profile",
+      "key": "instagram-h5/templates/Profile",
+      "kind": "templates",
+      "category": "个人主页",
+      "exportName": "Profile",
+      "label": "个人主页",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "component.Reaction.active",
+        "semantic.size.control",
+        "semantic.radius.full"
+      ],
+      "visible": {
+        "icons": [
+          "plus",
+          "menu",
+          "house",
+          "clapperboard",
+          "send",
+          "search",
+          "circle-user-round"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "deps": [
+        "ProfileHeader",
+        "Stories",
+        "Tabs",
+        "Grid",
+        "Story",
+        "NavBar"
+      ],
+      "refs": [
+        "profile"
+      ],
+      "api": "title, open",
+      "scenario": "查看主体、切换内容分类，再打开单个作品。",
+      "thumb": "preview/Profile.webp"
+    },
+    {
+      "id": "Explore",
+      "key": "instagram-h5/templates/Explore",
+      "kind": "templates",
+      "category": "搜索",
+      "exportName": "Explore",
+      "label": "搜索与发现",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.color.surface.subtle"
+      ],
+      "visible": {
+        "icons": [
+          "search",
+          "house",
+          "clapperboard",
+          "send",
+          "circle-user-round"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "deps": [
+        "Search",
+        "Topics",
+        "Grid",
+        "Story",
+        "NavBar"
+      ],
+      "refs": [
+        "search"
+      ],
+      "api": "",
+      "scenario": "探索内容池，输入旅行或美食可缩小集合。",
+      "thumb": "preview/Explore.webp"
+    },
+    {
+      "id": "Reels",
+      "key": "instagram-h5/templates/Reels",
+      "kind": "templates",
+      "category": "短视频",
+      "exportName": "Reels",
+      "label": "沉浸浏览",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.size.control",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill",
+        "semantic.radius.full"
+      ],
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "bookmark",
+          "house",
+          "clapperboard",
+          "send",
+          "search",
+          "circle-user-round"
+        ],
+        "media": [
+          3,
+          1
+        ]
+      },
+      "deps": [
+        "Photo",
+        "Tabs",
+        "Rail",
+        "Row",
+        "Comments",
+        "NavBar"
+      ],
+      "refs": [
+        "reels"
+      ],
+      "api": "",
+      "scenario": "单项占满视野，点击图片切换，右侧操作。",
+      "thumb": "preview/Reels.webp"
+    },
+    {
+      "id": "Inbox",
+      "key": "instagram-h5/templates/Inbox",
+      "kind": "templates",
+      "category": "私信",
+      "exportName": "Inbox",
+      "label": "消息收件箱",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "visible": {
+        "icons": [
+          "square-pen",
+          "search",
+          "video",
+          "house",
+          "clapperboard",
+          "send",
+          "circle-user-round"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "deps": [
+        "Stories",
+        "Search",
+        "MessageList",
+        "Comments",
+        "NavBar"
+      ],
+      "refs": [
+        "dm"
+      ],
+      "api": "title",
+      "scenario": "检索联系人并进入会话。",
+      "thumb": "preview/Inbox.webp"
+    },
+    {
+      "id": "Discussion",
+      "key": "instagram-h5/templates/Discussion",
+      "kind": "templates",
+      "category": "首页",
+      "exportName": "Discussion",
+      "label": "内容评论",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill",
+        "semantic.radius.full"
+      ],
+      "visible": {
+        "icons": [
+          "plus",
+          "heart",
+          "ellipsis",
+          "message-circle",
+          "send",
+          "bookmark",
+          "x"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "deps": [
+        "Feed"
+      ],
+      "refs": [
+        "comment",
+        "feed"
+      ],
+      "api": "",
+      "scenario": "在详情之上查看讨论，输入文字发送。",
+      "thumb": "preview/Discussion.webp"
+    },
+    {
+      "id": "Story",
+      "key": "instagram-h5/templates/Story",
+      "kind": "templates",
+      "category": "首页",
+      "exportName": "Story",
+      "label": "全屏故事",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Reaction.active"
+      ],
+      "visible": {
+        "icons": [
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1
+        ]
+      },
+      "deps": [
+        "Photo",
+        "Actions"
+      ],
+      "refs": [
+        "story"
+      ],
+      "api": "index, name, onClose",
+      "scenario": "连续切换单项，图像上叠加身份与操作。",
+      "thumb": "preview/Story.webp"
+    },
+    {
+      "id": "Editor",
+      "key": "instagram-h5/templates/Editor",
+      "kind": "templates",
+      "category": "创作与分析",
+      "exportName": "Editor",
+      "label": "媒体编辑",
+      "bindings": [
+        "component.Icon.size",
+        "component.BottomBar.fill",
+        "semantic.color.text.inverse"
+      ],
+      "visible": {
+        "icons": [
+          "music",
+          "type",
+          "layers",
+          "sliders-horizontal"
+        ],
+        "media": [
+          0
+        ]
+      },
+      "deps": [
+        "Photo",
+        "Toolbar"
+      ],
+      "refs": [
+        "creator"
+      ],
+      "api": "",
+      "scenario": "画布下方选择工具，照片变化仅示意选择反馈。",
+      "thumb": "preview/Editor.webp"
+    },
+    {
+      "id": "Signup",
+      "key": "instagram-h5/templates/Signup",
+      "kind": "templates",
+      "category": "新手引导",
+      "exportName": "Signup",
+      "label": "分步输入",
+      "bindings": [
+        "component.Button.primary.fill",
+        "component.Button.accent.fill",
+        "component.Button.secondary.fill",
+        "component.Button.height",
+        "component.Button.radius",
+        "component.Button.compactRadius",
+        "semantic.color.text.inverse",
+        "semantic.weight.strong",
+        "component.Input.height",
+        "component.Input.radius",
+        "semantic.color.text.secondary",
+        "semantic.color.text.primary",
+        "semantic.size.field",
+        "semantic.radius.medium"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [
+        "Form",
+        "Code",
+        "Button"
+      ],
+      "refs": [
+        "join"
+      ],
+      "api": "",
+      "scenario": "先收集一项信息，再输入六位数字，演示无真实提交。",
+      "thumb": "preview/Signup.webp"
+    },
+    {
+      "id": "Insights",
+      "key": "instagram-h5/templates/Insights",
+      "kind": "templates",
+      "category": "创作与分析",
+      "exportName": "Insights",
+      "label": "数据概览",
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "semantic.space.tight",
+        "semantic.radius.full",
+        "semantic.size.control"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [
+        "Stat",
+        "Tabs",
+        "Chart"
+      ],
+      "refs": [
+        "stats"
+      ],
+      "api": "",
+      "scenario": "先看汇总数据，再切换维度查看占比。",
+      "thumb": "preview/Insights.webp"
+    },
+    {
+      "id": "StreamLayout",
+      "key": "instagram-h5/patterns/StreamLayout",
+      "kind": "patterns",
+      "category": "连续阅读",
+      "exportName": "StreamLayout",
+      "label": "图文信息流",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.Reaction.active",
+        "semantic.color.action.primary",
+        "semantic.color.text.secondary",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "visible": {
+        "icons": [
+          "ellipsis",
+          "heart",
+          "message-circle",
+          "send",
+          "bookmark"
+        ],
+        "media": [
+          1,
+          3,
+          4,
+          2,
+          6,
+          5,
+          8,
+          7,
+          0
+        ]
+      },
+      "deps": [
+        "Stories",
+        "Post",
+        "Comments",
+        "Story"
+      ],
+      "refs": [
+        "feed",
+        "comment"
+      ],
+      "api": "title, author, caption, items",
+      "scenario": "在内容流中浏览来源、切换多图并打开评论。",
+      "thumb": "preview/StreamLayout.webp"
+    },
+    {
+      "id": "GalleryLayout",
+      "key": "instagram-h5/patterns/GalleryLayout",
+      "kind": "patterns",
+      "category": "探索与查找",
+      "exportName": "GalleryLayout",
+      "label": "可筛选图库",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.color.surface.subtle",
+        "component.BottomSheet.fill"
+      ],
+      "visible": {
+        "icons": [
+          "search"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "deps": [
+        "Search",
+        "Topics",
+        "Grid",
+        "Sheet",
+        "Photo"
+      ],
+      "refs": [
+        "search",
+        "profile"
+      ],
+      "api": "title, placeholder, items",
+      "scenario": "通过搜索和单选标签缩小集合，点击封面查看单项。",
+      "thumb": "preview/GalleryLayout.webp"
+    },
+    {
+      "id": "DirectoryLayout",
+      "key": "instagram-h5/patterns/DirectoryLayout",
+      "kind": "patterns",
+      "category": "探索与查找",
+      "exportName": "DirectoryLayout",
+      "label": "可收藏列表",
+      "bindings": [
+        "component.Icon.size",
+        "component.IconButton.height",
+        "component.Avatar.radius",
+        "component.SearchBar.fill",
+        "semantic.size.control",
+        "semantic.radius.full",
+        "semantic.space.tight",
+        "semantic.font.caption",
+        "component.BottomSheet.fill"
+      ],
+      "visible": {
+        "icons": [
+          "search",
+          "bookmark"
+        ],
+        "media": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "deps": [
+        "Search",
+        "Row",
+        "Bookmark",
+        "Sheet",
+        "Photo"
+      ],
+      "refs": [
+        "dm",
+        "feed"
+      ],
+      "api": "title, placeholder, items",
+      "scenario": "按名称查找对象，独立收藏，选择一行展开详情。",
+      "thumb": "preview/DirectoryLayout.webp"
+    },
+    {
+      "id": "SummaryLayout",
+      "key": "instagram-h5/patterns/SummaryLayout",
+      "kind": "patterns",
+      "category": "数据分析",
+      "exportName": "SummaryLayout",
+      "label": "数据总览",
+      "bindings": [
+        "semantic.font.subtitle",
+        "semantic.font.caption",
+        "semantic.space.tight",
+        "semantic.radius.full",
+        "semantic.size.control"
+      ],
+      "visible": {
+        "icons": [],
+        "media": []
+      },
+      "deps": [
+        "Stat",
+        "Tabs",
+        "Chart"
+      ],
+      "refs": [
+        "stats"
+      ],
+      "api": "title, label, value, metrics",
+      "scenario": "先读关键数据，再从占比切到明细。",
+      "thumb": "preview/SummaryLayout.webp"
+    }
+  ],
+  "media": [
+    {
+      "id": "demo-coast",
+      "index": 0,
+      "label": "海岸村落",
+      "group": "旅行风景",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-coast.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-portrait",
+      "index": 1,
+      "label": "旅行人像",
+      "group": "人物头像",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-portrait.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-breakfast",
+      "index": 2,
+      "label": "咖啡早餐",
+      "group": "生活记录",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-breakfast.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-sailboat",
+      "index": 3,
+      "label": "海上帆船",
+      "group": "旅行风景",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-sailboat.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-dog",
+      "index": 4,
+      "label": "金毛犬",
+      "group": "生活记录",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-dog.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-arches",
+      "index": 5,
+      "label": "庭院拱廊",
+      "group": "城市建筑",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-arches.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-lighthouse",
+      "index": 6,
+      "label": "日落灯塔",
+      "group": "旅行风景",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-lighthouse.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-car",
+      "index": 7,
+      "label": "街边汽车",
+      "group": "城市建筑",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-car.webp",
+      "width": 400,
+      "height": 400
+    },
+    {
+      "id": "demo-cherries",
+      "index": 8,
+      "label": "新鲜樱桃",
+      "group": "生活记录",
+      "source": "AI 生成 · DSC 示例照片",
+      "file": "preview/demo-cherries.webp",
+      "width": 400,
+      "height": 400
+    }
+  ],
+  "iconList": [
+    {
+      "name": "send",
+      "label": "发送",
+      "group": "互动与关系"
+    },
+    {
+      "name": "x",
+      "label": "关闭",
+      "group": "通用操作"
+    },
+    {
+      "name": "plus",
+      "label": "新增",
+      "group": "通用操作"
+    },
+    {
+      "name": "ellipsis",
+      "label": "更多",
+      "group": "通用操作"
+    },
+    {
+      "name": "heart",
+      "label": "喜欢",
+      "group": "互动与关系"
+    },
+    {
+      "name": "search",
+      "label": "搜索",
+      "group": "通用操作"
+    },
+    {
+      "name": "arrow-left",
+      "label": "返回",
+      "group": "导航与方向"
+    },
+    {
+      "name": "clapperboard",
+      "label": "短视频",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "repeat-2",
+      "label": "转发",
+      "group": "互动与关系"
+    },
+    {
+      "name": "house",
+      "label": "首页",
+      "group": "导航与方向"
+    },
+    {
+      "name": "eye-off",
+      "label": "隐藏密码",
+      "group": "通用操作"
+    },
+    {
+      "name": "message-circle",
+      "label": "评论",
+      "group": "互动与关系"
+    },
+    {
+      "name": "bookmark",
+      "label": "收藏",
+      "group": "互动与关系"
+    },
+    {
+      "name": "sliders-horizontal",
+      "label": "筛选",
+      "group": "通用操作"
+    },
+    {
+      "name": "chevron-down",
+      "label": "展开",
+      "group": "导航与方向"
+    },
+    {
+      "name": "chevron-right",
+      "label": "进入",
+      "group": "导航与方向"
+    },
+    {
+      "name": "check",
+      "label": "勾选",
+      "group": "通用操作"
+    },
+    {
+      "name": "plus-circle",
+      "label": "添加",
+      "group": "通用操作"
+    },
+    {
+      "name": "volume-x",
+      "label": "静音",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "circle-user-round",
+      "label": "账户",
+      "group": "互动与关系"
+    },
+    {
+      "name": "at-sign",
+      "label": "提及",
+      "group": "互动与关系"
+    },
+    {
+      "name": "music",
+      "label": "音频",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "type",
+      "label": "文字",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "layers",
+      "label": "叠加",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "arrow-right",
+      "label": "下一步",
+      "group": "导航与方向"
+    },
+    {
+      "name": "mic",
+      "label": "麦克风",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "video",
+      "label": "摄像",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "refresh-cw",
+      "label": "翻转",
+      "group": "通用操作"
+    },
+    {
+      "name": "smile",
+      "label": "表情",
+      "group": "互动与关系"
+    },
+    {
+      "name": "users",
+      "label": "观众",
+      "group": "互动与关系"
+    },
+    {
+      "name": "arrow-up",
+      "label": "提交",
+      "group": "导航与方向"
+    },
+    {
+      "name": "square-pen",
+      "label": "写消息",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "phone",
+      "label": "通话",
+      "group": "创作与媒体"
+    },
+    {
+      "name": "thumbs-up",
+      "label": "赞同",
+      "group": "互动与关系"
+    },
+    {
+      "name": "thumbs-down",
+      "label": "不赞同",
+      "group": "互动与关系"
+    },
+    {
+      "name": "menu",
+      "label": "菜单",
+      "group": "导航与方向"
+    },
+    {
+      "name": "grid-3x3",
+      "label": "网格",
+      "group": "导航与方向"
+    },
+    {
+      "name": "user-round-plus",
+      "label": "添加用户",
+      "group": "互动与关系"
+    },
+    {
+      "name": "trending-up",
+      "label": "洞察",
+      "group": "数据与活动"
+    },
+    {
+      "name": "info",
+      "label": "信息",
+      "group": "通用操作"
+    },
+    {
+      "name": "archive",
+      "label": "归档",
+      "group": "通用操作"
+    },
+    {
+      "name": "activity",
+      "label": "活动",
+      "group": "数据与活动"
+    },
+    {
+      "name": "bell",
+      "label": "通知",
+      "group": "互动与关系"
+    },
+    {
+      "name": "clock",
+      "label": "时间",
+      "group": "通用操作"
+    },
+    {
+      "name": "lock",
+      "label": "隐私",
+      "group": "通用操作"
+    },
+    {
+      "name": "user-round-x",
+      "label": "屏蔽",
+      "group": "互动与关系"
+    }
+  ]
+}

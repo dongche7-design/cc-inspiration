@@ -1,0 +1,56 @@
+{
+  "id": "Explore",
+  "label": "搜索与发现",
+  "usage": "探索内容池，输入旅行或美食可缩小集合。",
+  "api": "",
+  "kind": "templates",
+  "scenario": "探索内容池，输入旅行或美食可缩小集合。",
+  "refs": [
+    "search"
+  ],
+  "deps": [
+    "Search",
+    "Topics",
+    "Grid",
+    "Story",
+    "NavBar"
+  ],
+  "category": "搜索",
+  "controls": {},
+  "exportName": "Explore",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Explore />",
+  "visible": {
+    "icons": [
+      "search",
+      "house",
+      "clapperboard",
+      "send",
+      "circle-user-round"
+    ],
+    "media": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "code": "export function Explore() {\n  const [q, find] = state(''),\n    [v, set] = state(0),\n    names = [\n      '海岸 旅行',\n      '摄影 人像',\n      '美食 咖啡',\n      '航海 自然',\n      '宠物',\n      '建筑',\n      '自然 灯塔',\n      '汽车',\n      '美食 水果',\n    ]\n  let items = names.map((alt, index) => ({ alt, index })).filter((x) => x.alt.includes(q.trim()))\n  return (\n    <>\n      <div className=\"pad stack\">\n        <Search placeholder=\"搜索美食、旅行、建筑\" onChange={find} />\n        <Topics onSelect={set} />\n      </div>\n      {q ? (\n        items.length ? (\n          <Gallery items={items} />\n        ) : (\n          <div className=\"pad\">没有匹配结果</div>\n        )\n      ) : (\n        <Gallery start={[0, 3, 2, 5, 6][v]} />\n      )}\n    </>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Reaction.active",
+    "component.SearchBar.fill",
+    "semantic.size.control",
+    "semantic.radius.full",
+    "semantic.color.surface.subtle"
+  ],
+  "key": "instagram-h5/templates/Explore",
+  "thumb": "preview/Explore.webp"
+}

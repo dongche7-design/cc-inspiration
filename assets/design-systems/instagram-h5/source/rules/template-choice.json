@@ -1,0 +1,77 @@
+{
+  "id": "template-choice",
+  "group": "Patterns",
+  "topic": "模板",
+  "title": "按阅读方式选择布局",
+  "scope": "pattern",
+  "method": "implementation",
+  "keywords": [
+    "画廊",
+    "图库",
+    "信息流",
+    "模板",
+    "目录",
+    "清单"
+  ],
+  "links": [
+    "GalleryLayout",
+    "StreamLayout",
+    "DirectoryLayout",
+    "Stories",
+    "Post"
+  ],
+  "refs": [
+    "search",
+    "feed",
+    "dm"
+  ],
+  "force": "recommended",
+  "basis": "view.jsx 提供网格、纵向内容和列表三种独立布局，示例过滤逻辑仅用于演示。",
+  "when": "需要用自己的数据生成集合页",
+  "rule": "视觉并览选 GalleryLayout，逐项阅读选 StreamLayout，按名称定位选 DirectoryLayout。",
+  "except": "正文前置、折叠或横滑要按需求重组。",
+  "verify": "替换示例数据后逐项检查标题、检索和打开对象是否一致。",
+  "evidence": [
+    {
+      "id": "search",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "search",
+      "locator": "reviews/instagram-ios/scenes.json#search",
+      "observation": "首页 → 探索，搜索框和兴趣标签位于三列媒体网格之上。搜索时出现历史、加载和建议。 搜索框、清空输入、取消链接、筛选标签、添加角标、媒体单元、操作计数、骨架占位、搜索建议行、底部导航",
+      "sources": [
+        "F",
+        "C"
+      ]
+    },
+    {
+      "id": "feed",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "feed",
+      "locator": "reviews/instagram-ios/scenes.json#feed",
+      "observation": "顶部创建与通知，故事行横向排列。帖子内容与悬浮底栏共存。 顶部导航、头像、故事环、添加角标、未读圆点、关注按钮、更多操作、帖子容器、页码圆点、点赞按钮、操作计数、收藏按钮、音量按钮、底部导航",
+      "sources": [
+        "S",
+        "C",
+        "L"
+      ]
+    },
+    {
+      "id": "dm",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "dm",
+      "locator": "reviews/instagram-ios/scenes.json#dm",
+      "observation": "地图介绍出现后展示消息、请求和分组。账号标题、搜索、便签与消息列表纵向排列。 账号切换、新消息入口、搜索框、头像、头像堆叠、在线标记、未读圆点、便签气泡、筛选标签、消息行、呼叫按钮、引导浮层、主操作按钮、底部导航",
+      "sources": [
+        "S",
+        "F",
+        "B"
+      ]
+    }
+  ]
+}

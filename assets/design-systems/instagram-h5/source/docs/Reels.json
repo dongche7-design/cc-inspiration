@@ -1,0 +1,55 @@
+{
+  "id": "Reels",
+  "label": "沉浸浏览",
+  "usage": "单项占满视野，点击图片切换，右侧操作。",
+  "api": "",
+  "kind": "templates",
+  "scenario": "单项占满视野，点击图片切换，右侧操作。",
+  "refs": [
+    "reels"
+  ],
+  "deps": [
+    "Photo",
+    "Tabs",
+    "Rail",
+    "Row",
+    "Comments",
+    "NavBar"
+  ],
+  "category": "短视频",
+  "controls": {},
+  "exportName": "Reels",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Reels />",
+  "visible": {
+    "icons": [
+      "heart",
+      "message-circle",
+      "bookmark",
+      "house",
+      "clapperboard",
+      "send",
+      "search",
+      "circle-user-round"
+    ],
+    "media": [
+      3,
+      1
+    ]
+  },
+  "code": "export function Reels() {\n  const [show, set] = state(false),\n    [i, next] = state(0)\n  return (\n    <div className=\"story\">\n      <button className=\"frame\" aria-label=\"下一条\" onClick={() => next((i + 1) % 9)}>\n        <Photo index={[3, 1, 6, 7, 5, 0, 2, 4, 8][i]} ratio=\"9/19\" />\n      </button>\n      <div className=\"float pad\">\n        <Tabs items={['Reels', '好友']} onSelect={(v) => next(v)} />\n      </div>\n      <div className=\"bottom pad\">\n        <Rail onComment={() => set(true)} />\n        <Row name=\"mira.rossi\" note=\"♫  Original audio\" />\n      </div>\n      {show && (\n        <Cover onClose={() => set(false)}>\n          <Comments onClose={() => set(false)} />\n        </Cover>\n      )}\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Avatar.radius",
+    "component.Reaction.active",
+    "semantic.size.control",
+    "semantic.space.tight",
+    "semantic.font.caption",
+    "component.BottomSheet.fill",
+    "semantic.radius.full"
+  ],
+  "key": "instagram-h5/templates/Reels",
+  "thumb": "preview/Reels.webp"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "StreamLayout",
+  "exportName": "StreamLayout",
+  "label": "图文信息流",
+  "category": "连续阅读",
+  "usage": "在内容流中浏览来源、切换多图并打开评论。",
+  "scenario": "在内容流中浏览来源、切换多图并打开评论。",
+  "api": "title, author, caption, items",
+  "deps": [
+    "Stories",
+    "Post",
+    "Comments",
+    "Story"
+  ],
+  "refs": [
+    "feed",
+    "comment"
+  ],
+  "kind": "patterns",
+  "controls": {
+    "title": [
+      "标题",
+      "旅行日记"
+    ],
+    "author": [
+      "作者",
+      "Mira"
+    ],
+    "caption": [
+      "正文",
+      "海岸线上的夏日"
+    ]
+  },
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<StreamLayout />",
+  "visible": {
+    "icons": [
+      "ellipsis",
+      "heart",
+      "message-circle",
+      "send",
+      "bookmark"
+    ],
+    "media": [
+      1,
+      3,
+      4,
+      2,
+      6,
+      5,
+      8,
+      7,
+      0
+    ]
+  },
+  "code": "export function StreamLayout({\n  title = '旅行日记',\n  author = 'Mira',\n  caption = '海岸线上的夏日',\n  items = [0, 3, 6],\n}) {\n  const [show, set] = state(false),\n    [story, open] = state(null)\n  return (\n    <>\n      <h1 className=\"pad\">{title}</h1>\n      <Stories onOpen={open} />\n      <Post author={author} text={caption} items={items} onComment={() => set(true)} />\n      {show && (\n        <Cover onClose={() => set(false)}>\n          <Comments onClose={() => set(false)} />\n        </Cover>\n      )}\n      {story && <Story index={story.index} name={story.name} onClose={() => open(null)} />}\n    </>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.IconButton.height",
+    "component.Avatar.radius",
+    "component.Reaction.active",
+    "semantic.color.action.primary",
+    "semantic.color.text.secondary",
+    "semantic.space.tight",
+    "semantic.font.caption",
+    "component.BottomSheet.fill"
+  ],
+  "key": "instagram-h5/patterns/StreamLayout",
+  "thumb": "preview/StreamLayout.webp"
+}

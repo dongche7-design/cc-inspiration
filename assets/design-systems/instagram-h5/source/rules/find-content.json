@@ -1,0 +1,75 @@
+{
+  "id": "find-content",
+  "group": "UX",
+  "topic": "UX",
+  "title": "按查找目标组织浏览入口",
+  "scope": "pattern",
+  "method": "cross-page",
+  "keywords": [
+    "搜索",
+    "检索",
+    "查找",
+    "筛选",
+    "发现"
+  ],
+  "links": [
+    "Search",
+    "Topics",
+    "Grid",
+    "MessageList",
+    "Explore",
+    "Inbox"
+  ],
+  "refs": [
+    "search",
+    "dm",
+    "settings"
+  ],
+  "force": "recommended",
+  "basis": "发现、消息和设置中都能查找，承载结果的网格、会话和分组各不相同。",
+  "when": "需要在一组对象中查找或缩小范围",
+  "rule": "明确目标时提供文本搜索。探索时可组合主题筛选与可浏览的结果。",
+  "except": "结果以文字为主时用列表，保留可辨认的主标题。",
+  "verify": "清空查询后可恢复列表，无匹配时能修改条件。",
+  "evidence": [
+    {
+      "id": "search",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "search",
+      "locator": "reviews/instagram-ios/scenes.json#search",
+      "observation": "首页 → 探索，搜索框和兴趣标签位于三列媒体网格之上。搜索时出现历史、加载和建议。 搜索框、清空输入、取消链接、筛选标签、添加角标、媒体单元、操作计数、骨架占位、搜索建议行、底部导航",
+      "sources": [
+        "F",
+        "C"
+      ]
+    },
+    {
+      "id": "dm",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "dm",
+      "locator": "reviews/instagram-ios/scenes.json#dm",
+      "observation": "地图介绍出现后展示消息、请求和分组。账号标题、搜索、便签与消息列表纵向排列。 账号切换、新消息入口、搜索框、头像、头像堆叠、在线标记、未读圆点、便签气泡、筛选标签、消息行、呼叫按钮、引导浮层、主操作按钮、底部导航",
+      "sources": [
+        "S",
+        "F",
+        "B"
+      ]
+    },
+    {
+      "id": "settings",
+      "product": "instagram-ios",
+      "platform": "iOS",
+      "version": "c859e2b7-3ce2-470f-abf8-3554c03d0f7f",
+      "page": "settings",
+      "locator": "reviews/instagram-ios/scenes.json#settings",
+      "observation": "个人资料进入设置，搜索框后按账户、使用方式、隐私与权限分区。 顶部导航、搜索框、分区标题、设置行、尾部状态、分隔线",
+      "sources": [
+        "F"
+      ]
+    }
+  ]
+}

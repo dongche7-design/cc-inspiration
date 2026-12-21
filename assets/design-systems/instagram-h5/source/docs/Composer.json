@@ -1,0 +1,40 @@
+{
+  "id": "Composer",
+  "label": "行内发送区",
+  "usage": "在当前上下文补充短文本，内容非空才显示发送。",
+  "api": "placeholder, onSend",
+  "kind": "modules",
+  "scenario": "在当前上下文补充短文本，内容非空才显示发送。",
+  "refs": [
+    "comment",
+    "live"
+  ],
+  "deps": [
+    "Avatar",
+    "Icon"
+  ],
+  "category": "反馈与操作",
+  "controls": {
+    "placeholder": [
+      "提示",
+      "添加评论…"
+    ]
+  },
+  "exportName": "Composer",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<Composer />",
+  "visible": {
+    "icons": [],
+    "media": [
+      1
+    ]
+  },
+  "code": "export function Composer({ placeholder = '添加评论…', onSend }) {\n  const [v, set] = state('')\n  return (\n    <form\n      className=\"row\"\n      onSubmit={(e) => {\n        e.preventDefault()\n        if (v.trim()) {\n          onSend?.(v)\n          set('')\n        }\n      }}\n    >\n      <Avatar size={34} />\n      <input\n        aria-label={placeholder}\n        placeholder={placeholder}\n        value={v}\n        onChange={(e) => set(e.target.value)}\n      />\n      {v.trim() && (\n        <button aria-label=\"发送\">\n          <Icon name=\"arrow-up\" />\n        </button>\n      )}\n    </form>\n  )\n}",
+  "bindings": [
+    "component.Icon.size",
+    "component.Avatar.radius"
+  ],
+  "key": "instagram-h5/modules/Composer",
+  "thumb": "preview/Composer.webp"
+}

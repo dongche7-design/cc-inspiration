@@ -1,0 +1,575 @@
+[
+  {
+    "id": "vinyl-preview",
+    "group": "Patterns",
+    "topic": "页面流程",
+    "title": "在上下文中试听音频",
+    "scope": "scene",
+    "method": "implementation",
+    "keywords": [
+      "音乐",
+      "音频",
+      "黑胶",
+      "试听"
+    ],
+    "links": [
+      "MusicCard",
+      "MusicMessage"
+    ],
+    "refs": [
+      "vinyl"
+    ],
+    "force": "local",
+    "basis": "用户图 2 与独立 H5 实现。私信卡片的方形封面叠在唱片前，暂停和转发分开。",
+    "when": "用户要试听一段内容且需要保留阅读上下文",
+    "rule": "把播放入口置于封面，分享入口独立，保留曲目说明。",
+    "except": "完整播放队列需要独立播放器，原生转速与时序未知。",
+    "verify": "分别触发播放、暂停与转发，确认操作相互独立。"
+  },
+  {
+    "id": "empty-region",
+    "group": "Foundations",
+    "topic": "内容",
+    "title": "让空状态说明内容从何而来",
+    "scope": "scene",
+    "method": "implementation",
+    "keywords": [
+      "空态",
+      "无记录",
+      "线性图标",
+      "空状态"
+    ],
+    "links": [
+      "EmptyState",
+      "CommentHistory"
+    ],
+    "refs": [
+      "empty-data",
+      "empty-history"
+    ],
+    "force": "local",
+    "basis": "用户图 3、4 与独立 H5 实现。统计与评论记录均保留上层工具，内容区以线性图形、标题、说明居中呈现。",
+    "when": "当前区域没有记录或需要等待数据",
+    "rule": "以相关的线性图形定位对象，标题说明状态，短说明解释内容何时出现。",
+    "except": "有明确创建动作时可另设功能引导，不将首次引导一律视为空态。",
+    "verify": "检查切换标签仍可用，图标对应当前对象，辅助文案解释来源。"
+  },
+  {
+    "id": "media-first",
+    "group": "主题风格",
+    "topic": "主题风格",
+    "title": "让影像成为浏览主体",
+    "scope": "product",
+    "method": "cross-page",
+    "keywords": [
+      "图片",
+      "图片墙",
+      "封面",
+      "媒体",
+      "影像"
+    ],
+    "links": [
+      "Post",
+      "Grid",
+      "Photo"
+    ],
+    "refs": [
+      "feed",
+      "search",
+      "profile"
+    ],
+    "force": "recommended",
+    "basis": "动态流以帖子为单元，发现页使用媒体网格，个人页将作品放在身份信息下方。",
+    "when": "主要任务是浏览图片或作品",
+    "rule": "同组封面保持一致的裁切方式。把作者、说明和操作放在对应媒体附近。",
+    "except": "需要逐项比较参数时，优先展示差异字段。",
+    "verify": "替换为竖图和横图，主体仍可识别，说明与图片一一对应。"
+  },
+  {
+    "id": "action-level",
+    "group": "设计原则",
+    "topic": "设计原则",
+    "title": "区分内容操作与全局导航",
+    "scope": "product",
+    "method": "cross-page",
+    "keywords": [
+      "操作层级",
+      "底栏",
+      "顶层",
+      "反馈"
+    ],
+    "links": [
+      "Actions",
+      "NavBar",
+      "Rail"
+    ],
+    "refs": [
+      "feed",
+      "reels"
+    ],
+    "force": "recommended",
+    "basis": "动态页和短视频都有底部导航，单项反馈靠近帖子或呈现在媒体右侧。",
+    "when": "同屏存在跨页面入口和单项动作",
+    "rule": "固定顶层导航位置，把对单项的操作留在内容区。",
+    "except": "仅更改当前列表排序时使用局部控件。",
+    "verify": "对第二条内容反馈，第一条状态和底部选中项保持不变。"
+  },
+  {
+    "id": "find-content",
+    "group": "UX",
+    "topic": "UX",
+    "title": "按查找目标组织浏览入口",
+    "scope": "pattern",
+    "method": "cross-page",
+    "keywords": [
+      "搜索",
+      "检索",
+      "查找",
+      "筛选",
+      "发现"
+    ],
+    "links": [
+      "Search",
+      "Topics",
+      "Grid",
+      "MessageList",
+      "Explore",
+      "Inbox"
+    ],
+    "refs": [
+      "search",
+      "dm",
+      "settings"
+    ],
+    "force": "recommended",
+    "basis": "发现、消息和设置中都能查找，承载结果的网格、会话和分组各不相同。",
+    "when": "需要在一组对象中查找或缩小范围",
+    "rule": "明确目标时提供文本搜索。探索时可组合主题筛选与可浏览的结果。",
+    "except": "结果以文字为主时用列表，保留可辨认的主标题。",
+    "verify": "清空查询后可恢复列表，无匹配时能修改条件。"
+  },
+  {
+    "id": "task-depth",
+    "group": "UX",
+    "topic": "UX",
+    "title": "按任务长度决定是否离开原页",
+    "scope": "pattern",
+    "method": "cross-page",
+    "keywords": [
+      "弹层",
+      "评论",
+      "回复",
+      "表单",
+      "分步"
+    ],
+    "links": [
+      "Sheet",
+      "Comments",
+      "Signup",
+      "Form",
+      "Input",
+      "Code",
+      "Discussion"
+    ],
+    "refs": [
+      "comment",
+      "join"
+    ],
+    "force": "recommended",
+    "basis": "评论在底部面板内展开和发送，注册按多个页面推进。",
+    "when": "从详情进入补充输入任务",
+    "rule": "短回复在原内容上打开面板。需要分步校验时按步骤展开，每步保留明确的推进动作。",
+    "except": "复杂表单不要塞入半高面板。",
+    "verify": "取消短任务能回到原内容，长任务能辨认当前输入和下一步。"
+  },
+  {
+    "id": "metric-context",
+    "group": "Foundations",
+    "topic": "内容",
+    "title": "数字与统计口径一起展示",
+    "scope": "pattern",
+    "method": "cross-page",
+    "keywords": [
+      "统计",
+      "数据",
+      "数字",
+      "占比"
+    ],
+    "links": [
+      "Stat",
+      "Chart",
+      "SummaryLayout",
+      "Insights"
+    ],
+    "refs": [
+      "profile",
+      "stats"
+    ],
+    "force": "recommended",
+    "basis": "个人资料有身份统计，洞察页展示互动统计和受众占比。",
+    "when": "同时阅读多个指标",
+    "rule": "数值紧邻指标名。占比补充比较对象和单位。",
+    "except": "分母不明确时先展示原数，不推算百分比。",
+    "verify": "逐个检查数值、名称和单位，确认不会被读成相邻指标。"
+  },
+  {
+    "id": "immersive-tools",
+    "group": "Foundations",
+    "topic": "布局",
+    "title": "将工具留在媒体边缘",
+    "scope": "pattern",
+    "method": "cross-page",
+    "keywords": [
+      "全屏",
+      "沉浸",
+      "工具栏",
+      "侧栏"
+    ],
+    "links": [
+      "Toolbar",
+      "Rail",
+      "Reels",
+      "Editor",
+      "Story"
+    ],
+    "refs": [
+      "creator",
+      "reels",
+      "story"
+    ],
+    "force": "recommended",
+    "basis": "编辑工具位于画布下方，短视频动作在右侧，故事操作靠下。",
+    "when": "媒体占据主要视口且需要随时操作",
+    "rule": "为工具预留稳定边缘，集中编辑工具可排在底部，少量即时反馈可沿侧边排列。",
+    "except": "与字幕、系统手势区或折痕冲突时调整位置。",
+    "verify": "切换媒体和设备后主体可见，所有工具均可点到。"
+  },
+  {
+    "id": "text-tone",
+    "group": "Foundations",
+    "topic": "视觉",
+    "title": "用文字角色控制强调程度",
+    "scope": "pattern",
+    "method": "cross-page",
+    "keywords": [
+      "字号",
+      "字重",
+      "文字",
+      "颜色",
+      "标题",
+      "对比"
+    ],
+    "links": [
+      "Row",
+      "Form",
+      "Button"
+    ],
+    "refs": [
+      "join",
+      "feed"
+    ],
+    "force": "recommended",
+    "basis": "roles.js 记录加入和动态样本的标题、正文与说明笔画。字号及色值为 H5 近似映射。",
+    "when": "浅色背景下需要区分主体与辅助信息",
+    "rule": "主信息用 semantic.color.text.primary，说明与时间用 semantic.color.text.secondary。用字重区分同字号层级。",
+    "except": "反白容器另查 semantic.color.text.inverse，重要状态不可仅靠弱色表达。",
+    "verify": "替换长标题与时间后，能读清主体和辅助信息，变量均解析到当前主题。"
+  },
+  {
+    "id": "motion-feedback",
+    "group": "Foundations",
+    "topic": "动效",
+    "title": "让反馈在减少动态效果时仍然可辨",
+    "scope": "component",
+    "method": "implementation",
+    "keywords": [
+      "动画",
+      "动效",
+      "过渡",
+      "减少动态"
+    ],
+    "links": [
+      "Reaction",
+      "Sheet"
+    ],
+    "refs": [
+      "feed",
+      "comment"
+    ],
+    "force": "recommended",
+    "basis": "style.css 中 dsc-heart 和 dsc-slide 仅在 no-preference 生效。样本只能支持操作与面板场景。",
+    "when": "喜欢状态改变或在遮罩内打开面板",
+    "rule": "保留选中图形、计数或最终面板位置，动画只补充变化过程。",
+    "except": "未取得原生曲线，不能把演示时长当成实测值。",
+    "verify": "开启减少动态效果后，图形和计数仍切换，面板可直接操作。"
+  },
+  {
+    "id": "access-name",
+    "group": "Foundations",
+    "topic": "可访问性",
+    "title": "为纯图标操作提供可读名称",
+    "scope": "component",
+    "method": "implementation",
+    "keywords": [
+      "无障碍",
+      "键盘",
+      "可访问",
+      "读屏"
+    ],
+    "links": [
+      "IconButton",
+      "Reaction",
+      "Bookmark"
+    ],
+    "refs": [
+      "feed"
+    ],
+    "force": "recommended",
+    "basis": "view.jsx 的 IconButton 使用 button、aria-label 和可选 aria-pressed。",
+    "when": "操作没有可见文字",
+    "rule": "用动作名称标注按钮。切换型按钮同步选中状态。",
+    "except": "一次性操作省略 active，装饰图形不创建独立焦点。",
+    "verify": "用键盘聚焦并触发，检查可访问名称和切换状态。"
+  },
+  {
+    "id": "icon-target",
+    "group": "Foundations",
+    "topic": "热区",
+    "title": "分别控制图形尺寸和按钮热区",
+    "scope": "component",
+    "method": "implementation",
+    "keywords": [
+      "热区",
+      "点击范围",
+      "误触",
+      "尺寸"
+    ],
+    "links": [
+      "IconButton"
+    ],
+    "refs": [
+      "feed"
+    ],
+    "force": "recommended",
+    "basis": "style.css 分别使用 component.Icon.size 与 component.IconButton.height，按钮另有最小宽度。",
+    "when": "紧凑区域需放置纯图标按钮",
+    "rule": "用按钮承载点击范围，图形在内部居中。",
+    "except": "带计数时允许宽度增长，不直接套用纯图形宽度。",
+    "verify": "点击图形外、按钮内的区域仍触发该动作，邻近按钮没有重叠。"
+  },
+  {
+    "id": "identity-state",
+    "group": "Identity",
+    "topic": "识别",
+    "title": "分开表达身份与临时状态",
+    "scope": "pattern",
+    "method": "cross-page",
+    "keywords": [
+      "身份",
+      "头像",
+      "在线",
+      "标记",
+      "状态"
+    ],
+    "links": [
+      "Avatar",
+      "Badge",
+      "ProfileHeader",
+      "Profile",
+      "MessageList"
+    ],
+    "refs": [
+      "profile",
+      "dm",
+      "live"
+    ],
+    "force": "recommended",
+    "basis": "个人页有头像和认证标记，消息列表有在线与未读标记，直播展示进行状态。",
+    "when": "对象身份和当前状态同时出现",
+    "rule": "用头像和名称识别对象。在线、未读或进行中等短期状态单独展示。",
+    "except": "认证含义和授予条件需要业务依据，不从图形推断身份。",
+    "verify": "状态消失后对象仍可识别，身份和状态不会相互覆盖。"
+  },
+  {
+    "id": "icon-intent",
+    "group": "Components",
+    "topic": "组件选型",
+    "title": "先判断是否可操作，再选择图形",
+    "scope": "component",
+    "method": "implementation",
+    "keywords": [
+      "图标",
+      "心形",
+      "爱心",
+      "仅展示",
+      "按钮"
+    ],
+    "links": [
+      "Icon",
+      "IconButton",
+      "Reaction",
+      "Bookmark"
+    ],
+    "refs": [
+      "feed"
+    ],
+    "force": "recommended",
+    "basis": "动态样本包含点赞、计数和收藏。view.jsx 将 Icon 标记为 aria-hidden，两个切换变体复用 IconButton。",
+    "when": "需要用图形提示信息或触发动作",
+    "rule": "仅展示用 Icon。执行动作选 IconButton，再按含义选择图形。",
+    "except": "图形所在容器不能决定行为。需要说明后果时用文字按钮。",
+    "verify": "装饰图形不可聚焦，可操作图形只对应一个按钮。"
+  },
+  {
+    "id": "toggle-count",
+    "group": "Components",
+    "topic": "组件选型",
+    "title": "区分计数反馈和个人标记",
+    "scope": "component",
+    "method": "implementation",
+    "keywords": [
+      "喜欢",
+      "点赞",
+      "计数",
+      "收藏",
+      "书签"
+    ],
+    "links": [
+      "Reaction",
+      "Bookmark"
+    ],
+    "refs": [
+      "feed"
+    ],
+    "force": "recommended",
+    "basis": "view.jsx 的 Reaction 更新选中态与数量，Bookmark 只切换标记。",
+    "when": "动作可撤销，界面需要反映当前状态",
+    "rule": "反馈与总数联动时选 Reaction，个人标记用 Bookmark。",
+    "except": "持久化和失败回滚需接入业务逻辑。",
+    "verify": "连续切换两次恢复初始状态，个人标记不改变公开计数。"
+  },
+  {
+    "id": "switch-scope",
+    "group": "Components",
+    "topic": "组件选型",
+    "title": "按切换范围选择控件",
+    "scope": "component",
+    "method": "cross-page",
+    "keywords": [
+      "标签",
+      "筛选",
+      "选项卡",
+      "导航"
+    ],
+    "links": [
+      "Topics",
+      "Tabs",
+      "NavBar"
+    ],
+    "refs": [
+      "search",
+      "reels",
+      "dm"
+    ],
+    "force": "recommended",
+    "basis": "发现页有筛选标签，短视频有顶部切换，两者与消息页均保留顶层导航。",
+    "when": "需要在多个选项间切换",
+    "rule": "同一集合过滤用筛选标签，当前区域切换视图用分页标签，跨顶层任务用底部导航。",
+    "except": "一次性命令使用按钮。",
+    "verify": "切换当前区域时底部导航选中项不变。"
+  },
+  {
+    "id": "media-collection",
+    "group": "Patterns",
+    "topic": "模块组合",
+    "title": "区分多个对象和一组多图",
+    "scope": "pattern",
+    "method": "implementation",
+    "keywords": [
+      "多图",
+      "相册",
+      "网格",
+      "轮播",
+      "分页",
+      "横滑"
+    ],
+    "links": [
+      "Grid",
+      "Carousel",
+      "Dots"
+    ],
+    "refs": [
+      "search",
+      "feed"
+    ],
+    "force": "recommended",
+    "basis": "发现页展示三列媒体，动态页有页码圆点。view.jsx 的 Carousel 支持点图和圆点切换。",
+    "when": "多张媒体需要组织为浏览单元",
+    "rule": "多个独立对象用网格。同一对象的多图用轮播并同步当前位置。",
+    "except": "横滑手势需额外实现。单图不展示分页指示。",
+    "verify": "切换图片后选中圆点同步，切换对象时分页状态不串用。"
+  },
+  {
+    "id": "template-choice",
+    "group": "Patterns",
+    "topic": "模板",
+    "title": "按阅读方式选择布局",
+    "scope": "pattern",
+    "method": "implementation",
+    "keywords": [
+      "画廊",
+      "图库",
+      "信息流",
+      "模板",
+      "目录",
+      "清单"
+    ],
+    "links": [
+      "GalleryLayout",
+      "StreamLayout",
+      "DirectoryLayout",
+      "Stories",
+      "Post"
+    ],
+    "refs": [
+      "search",
+      "feed",
+      "dm"
+    ],
+    "force": "recommended",
+    "basis": "view.jsx 提供网格、纵向内容和列表三种独立布局，示例过滤逻辑仅用于演示。",
+    "when": "需要用自己的数据生成集合页",
+    "rule": "视觉并览选 GalleryLayout，逐项阅读选 StreamLayout，按名称定位选 DirectoryLayout。",
+    "except": "正文前置、折叠或横滑要按需求重组。",
+    "verify": "替换示例数据后逐项检查标题、检索和打开对象是否一致。"
+  },
+  {
+    "id": "reply-flow",
+    "group": "Patterns",
+    "topic": "页面流程",
+    "title": "从详情进入讨论并完成回复",
+    "scope": "scene",
+    "method": "observed",
+    "keywords": [
+      "评论",
+      "回复",
+      "发送",
+      "讨论"
+    ],
+    "links": [
+      "Feed",
+      "Comments",
+      "Composer",
+      "Discussion"
+    ],
+    "refs": [
+      "comment"
+    ],
+    "force": "local",
+    "basis": "评论入口进入带遮罩的半高面板，可展开并输入发送。",
+    "when": "当前任务是在内容详情中补充回复",
+    "rule": "保持讨论对象可识别，在面板内排列回复列表和输入区。",
+    "except": "原生拖动阈值与键盘避让参数未测得。",
+    "verify": "检查进入、输入、发送和退出，确认回复归到当前对象。"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "id": "ProfileHeader",
+  "label": "身份与统计",
+  "usage": "先识别主体和影响力，再决定是否建立联系。",
+  "api": "name, bio, stats, onMessage",
+  "kind": "modules",
+  "scenario": "先识别主体和影响力，再决定是否建立联系。",
+  "refs": [
+    "profile"
+  ],
+  "deps": [
+    "Avatar",
+    "Stat",
+    "Button"
+  ],
+  "category": "身份与联系",
+  "controls": {
+    "name": [
+      "名称",
+      "Mira Rossi"
+    ],
+    "bio": [
+      "介绍",
+      "Visual diary · Italy"
+    ]
+  },
+  "exportName": "ProfileHeader",
+  "tokens": [],
+  "tokenRefs": [],
+  "example": "<ProfileHeader />",
+  "visible": {
+    "icons": [],
+    "media": [
+      1
+    ]
+  },
+  "code": "export function ProfileHeader({\n  name = 'Mira Rossi',\n  bio = 'Visual diary · Italy',\n  stats = [\n    [126, '作品'],\n    ['18.4K', '粉丝'],\n    [312, '关注'],\n  ],\n  onMessage,\n}) {\n  let [v, set] = state(false)\n  return (\n    <div className=\"pad stack\">\n      <div className=\"row stats\">\n        <Avatar size={84} ring />\n        {stats.map(([value, label]) => (\n          <Stat key={label} {...{ value, label }} />\n        ))}\n      </div>\n      <div>\n        <b>{name}</b>\n        <div>{bio}</div>\n      </div>\n      <div className=\"row\">\n        <Button variant={v ? 'secondary' : 'accent'} onClick={() => set(!v)}>\n          {v ? '已关注' : '关注'}\n        </Button>\n        <Button variant=\"secondary\" onClick={onMessage}>\n          发消息\n        </Button>\n      </div>\n    </div>\n  )\n}",
+  "bindings": [
+    "component.Button.primary.fill",
+    "component.Button.accent.fill",
+    "component.Button.secondary.fill",
+    "component.Button.height",
+    "component.Button.radius",
+    "component.Button.compactRadius",
+    "semantic.color.text.inverse",
+    "semantic.weight.strong",
+    "component.Avatar.radius",
+    "semantic.font.subtitle",
+    "semantic.font.caption"
+  ],
+  "key": "instagram-h5/modules/ProfileHeader",
+  "thumb": "preview/ProfileHeader.webp"
+}

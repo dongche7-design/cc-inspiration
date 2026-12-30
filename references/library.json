@@ -19,7 +19,7 @@
       ],
       "user_notes": "CC 认为这个站点不错，要求加入“CC的灵感”初始收藏。",
       "added_at": "2026-12-03",
-      "updated_at": "2026-12-06",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-06",
       "verification": "source-read",
       "source_note": "依据官方首页与 MCP 文档中的取样范围、检索工具及规范输出。",
@@ -30,6 +30,11 @@
           "label": "MCP 说明",
           "url": "https://emblematic.dev/agents"
         }
+      ],
+      "also_in": [
+        "brand-sites",
+        "design-analysis",
+        "guidelines"
       ]
     },
     {
@@ -54,7 +59,7 @@
       ],
       "user_notes": "CC 认为这个站点不错，要求加入“CC的灵感”初始收藏。",
       "added_at": "2026-12-03",
-      "updated_at": "2026-12-06",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-06",
       "verification": "source-read",
       "source_note": "已核对 iOS 最新收录入口及 Mobbin 官网对真实产品屏幕与流程的说明。",
@@ -65,6 +70,9 @@
           "label": "Mobbin 首页",
           "url": "https://mobbin.com/"
         }
+      ],
+      "also_in": [
+        "brand-sites"
       ]
     },
     {
@@ -83,13 +91,16 @@
         "网站参考"
       ],
       "user_notes": "CC 认为这个站点也不错，指定收藏 Pixel 字体入口。",
-      "updated_at": "2026-12-06",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-03",
       "verification": "source-read",
       "source_note": "已读取 Vercel 官方字体页：包含 Sans、Serif、Mono、Pixel，交互字形检查、字号与字距预览和字体获取入口；未实测预览操作或下载。",
       "archived": false,
       "added_at": "2026-12-03",
-      "category": "typography"
+      "category": "typography",
+      "also_in": [
+        "brand-sites"
+      ]
     },
     {
       "id": "recent-design",
@@ -133,7 +144,7 @@
         "DESIGN.md",
         "MCP"
       ],
-      "updated_at": "2026-12-06",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-06",
       "verification": "tested",
       "source_note": "已核对官网与 MCP 说明，并通过 MCP 验证过网站与作品区块检索。",
@@ -142,6 +153,9 @@
           "label": "MCP 接入说明",
           "url": "https://curated.design/mcp/#connect"
         }
+      ],
+      "also_in": [
+        "brand-sites"
       ]
     },
     {
@@ -162,10 +176,13 @@
         "付费墙",
         "截图"
       ],
-      "updated_at": "2026-12-06",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-06",
       "verification": "source-read",
-      "source_note": "已读取 Mobbin MCP 官方产品页；当前官网标注适用于 Pro 和 Team，能力依据公开说明。"
+      "source_note": "已读取 Mobbin MCP 官方产品页；当前官网标注适用于 Pro 和 Team，能力依据公开说明。",
+      "also_in": [
+        "brand-sites"
+      ]
     },
     {
       "id": "motionsites",
@@ -185,7 +202,7 @@
         "3D",
         "网页提示词"
       ],
-      "updated_at": "2026-12-06",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-06",
       "verification": "source-read",
       "source_note": "已读取官方中文站点库的公开内容与页面说明；部分案例聚焦单个首屏。",
@@ -194,6 +211,9 @@
           "label": "按动效浏览",
           "url": "https://motionsites.org/motion"
         }
+      ],
+      "also_in": [
+        "visual-reference"
       ]
     },
     {
@@ -343,10 +363,10 @@
       "verified_at": "2026-12-12",
       "source_note": "已读取官方首页公开内容；这是官网参考页面，并非可直接下载的模板。",
       "type": "website",
-      "category": "templates",
+      "category": "brand-sites",
       "user_notes": "CC 在本轮明确要求加入灵感库。",
       "added_at": "2026-12-12",
-      "updated_at": "2026-12-12",
+      "updated_at": "2026-12-30",
       "archived": false
     },
     {
@@ -387,14 +407,17 @@
         "语音反馈",
         "功能引导"
       ],
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-13",
       "verification": "source-read",
       "source_note": "已读取 Google Design 官方文章 Illustrating the Gemini App，内容包含渐变、基础形态、定向动效与功能引导；这是设计案例文章，未提取或注册为可调用设计系统。",
       "archived": false,
       "id": "google-design-gemini-visual-design",
       "added_at": "2026-12-13",
-      "user_notes": "CC 指定加入灵感收藏。"
+      "user_notes": "CC 指定加入灵感收藏。",
+      "also_in": [
+        "micro-interactions"
+      ]
     },
     {
       "id": "deck-gallery-mcp",
@@ -421,11 +444,14 @@
       ],
       "user_notes": "CC 在灵感收藏上下文中提供该入口并询问是否已收录。",
       "added_at": "2026-12-13",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-13",
       "verification": "source-read",
       "source_note": "已读取官方 MCP 介绍与 FAQ；连接器返回结构、设计原则和链接，不返回幻灯片图片；本轮仅收藏，未连接账号或实测 MCP。",
-      "archived": false
+      "archived": false,
+      "also_in": [
+        "brand-sites"
+      ]
     },
     {
       "id": "krea-ai",
@@ -456,16 +482,19 @@
       ],
       "user_notes": "CC 提供 onboarding 指向 files 的入口，询问是否已收录；主入口采用官网并保留原链接。",
       "added_at": "2026-12-13",
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-13",
       "verification": "source-read",
       "source_note": "已读取官网公开功能介绍；原始 onboarding 链接未能直接读取，未登录、生成素材或实测付费功能。",
-      "archived": false
+      "archived": false,
+      "also_in": [
+        "brand-sites"
+      ]
     },
     {
       "name": "Krea Bots",
       "type": "website",
-      "category": "ai-creative-tools",
+      "category": "product-flows",
       "entry": "https://www.krea.ai/bots",
       "summary": "以有分工和记忆的 AI 队友呈现创意团队协作，适合参考多 Agent 任务交接、项目与工作区记忆及创意工作流的产品设计。",
       "tags": [
@@ -484,20 +513,23 @@
           "url": "https://www.krea.ai/"
         }
       ],
-      "updated_at": "2026-12-13",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-13",
       "verification": "source-read",
       "source_note": "已读取 Krea Bots 官方页面及 FAQ，描述角色分工、Bot 交接、排期和 craft/project/workspace 三层记忆；这些为官网说明，未登录或实测。",
       "archived": false,
       "id": "krea-bots",
       "added_at": "2026-12-13",
-      "user_notes": "CC 在灵感收藏上下文中提供 Bots 专题页；与 Krea 综合工具入口分别收录。"
+      "user_notes": "CC 在灵感收藏上下文中提供 Bots 专题页；与 Krea 综合工具入口分别收录。",
+      "also_in": [
+        "brand-sites"
+      ]
     },
     {
       "id": "apple-human-interface-guidelines",
       "name": "Apple Human Interface Guidelines（HIG）",
       "type": "website",
-      "category": "visual-reference",
+      "category": "guidelines",
       "entry": "https://developer.apple.com/design/human-interface-guidelines/",
       "summary": "Apple 官方汇集各平台的布局、材质、组件和无障碍规范，适合设计或评审 iOS、iPadOS 与 macOS 界面时查阅。",
       "tags": [
@@ -521,7 +553,7 @@
       ],
       "user_notes": "",
       "added_at": "2026-12-21",
-      "updated_at": "2026-12-21",
+      "updated_at": "2026-12-30",
       "verified_at": "2026-12-21",
       "verification": "source-read",
       "source_note": "已读取 Apple Developer 的 HIG 官方目录并核对相关文档入口。",
@@ -598,17 +630,199 @@
       "skill": "liquid-glass-web",
       "skill_entry": "assets/design-skills/liquid-glass-web/SKILL.md",
       "preview": "assets/design-skills/liquid-glass-web/assets/pc-liquid-glass.html"
+    },
+    {
+      "id": "streamline",
+      "name": "Streamline",
+      "type": "website",
+      "entry": "https://www.streamlinehq.com/",
+      "summary": "可按图标家族和应用场景浏览素材，适合为界面、图表和演示文稿挑选风格一致的图标。",
+      "tags": [
+        "图标库",
+        "SVG",
+        "PNG",
+        "插画",
+        "MCP"
+      ],
+      "user_notes": "以 www 图标库为主入口，重点看丰富的图标系列。",
+      "added_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "source-read",
+      "source_note": "已读取所列官方页面，未实测工具或接入。",
+      "archived": false,
+      "category": "icons",
+      "links": [
+        {
+          "label": "AI 接入 · MCP",
+          "url": "https://www.streamlinehq.com/mcp"
+        }
+      ],
+      "also_in": [
+        "brand-sites"
+      ]
+    },
+    {
+      "id": "motionsites-ai-outfit-carousel",
+      "name": "MotionSites.ai · Trylook",
+      "type": "website",
+      "entry": "https://motionsites.ai/design/outfit-carousel",
+      "summary": "以街头服饰网站模板为例，适合参考穿搭轮播与商品展示的布局。",
+      "tags": [
+        "Outfit",
+        "Carousel",
+        "轮播",
+        "穿搭",
+        "动效"
+      ],
+      "user_notes": "保留 Outfit Carousel 具体案例。",
+      "added_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "source-read",
+      "source_note": "已读取所列官方页面，未实测工具或接入。",
+      "archived": false,
+      "category": "web-motion",
+      "also_in": [
+        "templates"
+      ]
+    },
+    {
+      "id": "laundry-motion",
+      "name": "Laundry Studio",
+      "type": "website",
+      "entry": "https://www.laundry.studio/motion-design-branding",
+      "summary": "集中展示 Samsung、Meta 等品牌项目，适合比较品牌视觉如何延伸到动态画面。",
+      "tags": [
+        "品牌动效",
+        "视频",
+        "动画",
+        "Motion",
+        "Branding"
+      ],
+      "user_notes": "",
+      "added_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "source-read",
+      "source_note": "已读取所列官方页面，未实测工具或接入。",
+      "archived": false,
+      "category": "video",
+      "also_in": [
+        "portfolio-sites"
+      ]
+    },
+    {
+      "id": "adobe-spectrum-updates",
+      "name": "Adobe Spectrum · What’s New",
+      "type": "website",
+      "entry": "https://spectrum.adobe.com/getting-started/whats-new",
+      "summary": "按版本展示设计系统更新，适合参考如何组织变更说明和规范入口。",
+      "tags": [
+        "设计系统",
+        "版本更新",
+        "更新日志"
+      ],
+      "user_notes": "",
+      "added_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "source-read",
+      "source_note": "已读取所列官方页面，未实测工具或接入。",
+      "archived": false,
+      "category": "guidelines"
+    },
+    {
+      "id": "ordinary-folk",
+      "name": "Ordinary Folk · Featured",
+      "type": "website",
+      "entry": "https://www.ordinaryfolk.co/#featured",
+      "summary": "精选动画工作室项目，适合找动画节奏、视觉叙事和作品集编排参考。",
+      "tags": [
+        "视频",
+        "动效",
+        "动画",
+        "作品集"
+      ],
+      "user_notes": "",
+      "added_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "source-read",
+      "source_note": "已读取所列官方页面，未实测工具或接入。",
+      "archived": false,
+      "category": "video",
+      "also_in": [
+        "portfolio-sites"
+      ]
+    },
+    {
+      "id": "aiux-playground-kits",
+      "name": "AI UX Playground · Kits",
+      "type": "website",
+      "entry": "https://aiuxplayground.com/kits",
+      "summary": "汇集面向 AI 原型的 UI 套件，适合为 AI 产品界面选取起步模板。",
+      "tags": [
+        "AI",
+        "UX",
+        "UI",
+        "Kit",
+        "AI",
+        "原型",
+        "Vibe",
+        "Coding"
+      ],
+      "user_notes": "",
+      "added_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "verified_at": "2026-12-30",
+      "verification": "source-read",
+      "source_note": "已读取所列官方页面，未实测工具或接入。",
+      "archived": false,
+      "category": "product-flows",
+      "also_in": [
+        "templates"
+      ]
     }
   ],
   "categories": {
-    "visual-reference": "视觉灵感与网页规范",
+    "visual-reference": "网页与视觉案例",
     "product-flows": "产品界面与流程",
-    "web-motion": "H5 与整页动效",
+    "web-motion": "网页动效",
     "micro-interactions": "组件动效与微交互",
     "skill-marketplaces": "Skill 与插件市场",
     "typography": "字体与排版",
     "templates": "页面与工程模板",
     "presentation-reference": "演示文稿与提案",
-    "ai-creative-tools": "AI 视觉创作工具"
+    "ai-creative-tools": "AI 视觉创作工具",
+    "video": "视频与品牌动画",
+    "icons": "图标与插画",
+    "guidelines": "设计系统与规范",
+    "brand-sites": "产品官网与 AI 接入",
+    "portfolio-sites": "工作室与作品展示",
+    "design-analysis": "风格提取与分析"
+  },
+  "groups": {
+    "找灵感与案例": [
+      "product-flows",
+      "visual-reference",
+      "web-motion",
+      "micro-interactions",
+      "video",
+      "guidelines",
+      "presentation-reference",
+      "icons",
+      "typography",
+      "templates"
+    ],
+    "看网站本身的设计": [
+      "brand-sites",
+      "portfolio-sites",
+      "skill-marketplaces"
+    ],
+    "用设计工具": [
+      "ai-creative-tools",
+      "design-analysis"
+    ]
   }
 }

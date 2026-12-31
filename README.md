@@ -14,13 +14,13 @@
 
 - “CC 的灵感都有什么？”按当前安装版本列出灵感资源和设计 Skill。
 - “帮我找品牌动画案例。”也可以按产品界面、网站本身的设计或设计工具查找。
-- “用 CC 的灵感里的 PC Glass，帮我做个网页导航。”
-- “用 PC Glass 帮我改一下这个导航。”把现有页面或文件一起给 Codex 就行。
+- “用 CC 的灵感里的 Liquid Glass，帮我做个网页导航。”
+- “用 Liquid Glass 帮我改一下这个导航。”把现有页面或文件一起给 Codex 就行。
 - “用 SwiftUI liquid-glass 给我的 iPhone 播放器做个工具栏。”
-- “用摩比的风格改一下这个 HTML。”
+- “用 mobbin 的风格改一下这个 HTML。”
 - “我想做个记录心情的页面，帮我从 CC 的灵感里挑个合适的风格。”
 
-PC Glass 是 PC Liquid glass 的简称，默认用 CC 调好的 gentpan 手感：点击后导航才切换，拖动时滑块拉长，松手后轻轻回弹。[离线样例](assets/design-skills/liquid-glass-web/assets/pc-liquid-glass.html) · [手感参数](assets/design-skills/liquid-glass-web/references/cc-default.md)
+Liquid Glass 是 PC Liquid glass 的简称，默认用 CC 调好的 gentpan 手感：点击后导航才切换，拖动时滑块拉长，松手后轻轻回弹。[离线样例](assets/design-skills/liquid-glass-web/assets/pc-liquid-glass.html) · [手感参数](assets/design-skills/liquid-glass-web/references/cc-default.md)
 
 [查看全部 15 个设计 Skill 的来源和版本](references/sources.md)
 
